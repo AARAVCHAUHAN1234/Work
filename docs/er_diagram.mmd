@@ -1,0 +1,57 @@
+erDiagram
+    DIM_EMPLOYEE ||--|| FACT_EMPLOYMENT : "1:1 employee grain"
+    DIM_DEPARTMENT ||--o{ FACT_EMPLOYMENT : "1:N assigned to"
+    DIM_JOB_ROLE ||--o{ FACT_EMPLOYMENT : "1:N holds role"
+    DIM_MANAGER ||--o{ FACT_EMPLOYMENT : "1:N supervises"
+    DIM_CAMPUS ||--o{ FACT_EMPLOYMENT : "1:N located at"
+    DIM_DATE ||--o{ FACT_EMPLOYMENT : "hire_date_key"
+    DIM_DATE ||--o{ FACT_EMPLOYMENT : "termination_date_key"
+    DIM_EMPLOYMENT_STATUS ||--o{ FACT_EMPLOYMENT : "1:N status"
+    DIM_EXIT_REASON ||--o{ FACT_EMPLOYMENT : "0..1 exit reason"
+
+    DIM_EMPLOYEE ||--o{ FACT_ENGAGEMENT : "1:N annual surveys"
+    DIM_DEPARTMENT ||--o{ FACT_ENGAGEMENT : "1:N dept context"
+
+    DIM_EMPLOYEE ||--o{ FACT_PERFORMANCE : "1:N annual reviews"
+    DIM_DEPARTMENT ||--o{ FACT_PERFORMANCE : "1:N dept context"
+
+    FACT_EMPLOYMENT {
+        NUMBER employment_key PK
+        VARCHAR2 employee_id FK
+        VARCHAR2 department_id FK
+        VARCHAR2 job_role_id FK
+        VARCHAR2 manager_id FK
+        NUMBER campus_id FK
+        NUMBER hire_date_key FK
+        NUMBER termination_date_key FK
+        NUMBER status_id FK
+        NUMBER exit_reason_id FK
+        NUMBER tenure_years
+        NUMBER monthly_income
+        NUMBER compa_ratio
+        NUMBER attrition_flag
+        NUMBER overtime_flag
+    }
+
+    FACT_ENGAGEMENT {
+        VARCHAR2 survey_id PK
+        VARCHAR2 employee_id FK
+        VARCHAR2 department_id FK
+        NUMBER survey_year
+        NUMBER job_satisfaction
+        NUMBER work_life_balance
+        NUMBER environment_satisfaction
+        NUMBER manager_relationship
+        NUMBER engagement_score
+    }
+
+    FACT_PERFORMANCE {
+        VARCHAR2 review_id PK
+        VARCHAR2 employee_id FK
+        VARCHAR2 department_id FK
+        NUMBER review_year
+        NUMBER performance_rating
+        NUMBER goals_achieved_pct
+        NUMBER training_hours
+        NUMBER promoted_flag
+    }

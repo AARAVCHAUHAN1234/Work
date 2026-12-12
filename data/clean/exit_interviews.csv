@@ -1,0 +1,2828 @@
+exit_id,employee_id,exit_date,primary_reason,secondary_reason,would_recommend_employer,notice_period_days
+EXIT_00001,EMP_00006,2025-02-16,Work-Life Balance,Retirement,No,90
+EXIT_00002,EMP_00007,2025-08-12,Retirement,Work-Life Balance,No,30
+EXIT_00003,EMP_00013,2025-11-25,Academic Workload,Personal Reasons,No,45
+EXIT_00004,EMP_00015,2025-01-26,Manager Issues,Work-Life Balance,No,30
+EXIT_00005,EMP_00016,2024-12-07,Contract End,,Yes,30
+EXIT_00006,EMP_00029,2025-01-19,Contract End,Higher Studies,Yes,45
+EXIT_00007,EMP_00030,2025-07-17,Better Compensation,Academic Workload,No,30
+EXIT_00008,EMP_00034,2024-09-03,Manager Issues,Relocation,No,30
+EXIT_00009,EMP_00035,2024-07-02,Better Compensation,Academic Workload,No,30
+EXIT_00010,EMP_00038,2025-11-13,Better Compensation,Relocation,Yes,15
+EXIT_00011,EMP_00040,2022-05-05,Academic Workload,Contract End,No,30
+EXIT_00012,EMP_00043,2023-12-31,Better Compensation,Work-Life Balance,Yes,30
+EXIT_00013,EMP_00046,2023-06-04,Contract End,Personal Reasons,Yes,30
+EXIT_00014,EMP_00056,2021-07-21,Retirement,Manager Issues,No,90
+EXIT_00015,EMP_00058,2025-12-14,Manager Issues,Higher Studies,No,30
+EXIT_00016,EMP_00060,2023-11-15,Manager Issues,Relocation,No,90
+EXIT_00017,EMP_00062,2023-10-23,Career Growth,,Yes,15
+EXIT_00018,EMP_00063,2021-12-03,Higher Studies,Better Compensation,No,45
+EXIT_00019,EMP_00065,2025-02-12,Academic Workload,,No,15
+EXIT_00020,EMP_00068,2025-07-26,Academic Workload,Career Growth,No,90
+EXIT_00021,EMP_00069,2025-12-25,Better Compensation,Retirement,Yes,30
+EXIT_00022,EMP_00073,2024-01-09,Better Compensation,Contract End,Yes,30
+EXIT_00023,EMP_00075,2025-12-19,Manager Issues,Career Growth,No,30
+EXIT_00024,EMP_00079,2022-06-11,Career Growth,,No,45
+EXIT_00025,EMP_00083,2023-09-13,Relocation,,Yes,30
+EXIT_00026,EMP_00087,2024-10-25,Manager Issues,Work-Life Balance,No,60
+EXIT_00027,EMP_00089,2025-04-04,Career Growth,Academic Workload,Yes,45
+EXIT_00028,EMP_00090,2024-01-21,Better Compensation,Contract End,Yes,30
+EXIT_00029,EMP_00091,2024-06-25,Manager Issues,Personal Reasons,Yes,60
+EXIT_00030,EMP_00094,2021-06-11,Relocation,Work-Life Balance,Yes,45
+EXIT_00031,EMP_00095,2022-12-13,Manager Issues,Academic Workload,Yes,30
+EXIT_00032,EMP_00096,2025-05-23,Academic Workload,Retirement,Yes,60
+EXIT_00033,EMP_00098,2021-07-19,Academic Workload,,Yes,90
+EXIT_00034,EMP_00100,2021-12-15,Higher Studies,Manager Issues,Yes,60
+EXIT_00035,EMP_00101,2021-07-19,Better Compensation,Career Growth,No,30
+EXIT_00036,EMP_00112,2025-11-09,Manager Issues,,No,15
+EXIT_00037,EMP_00118,2025-02-24,Contract End,Relocation,Yes,45
+EXIT_00038,EMP_00120,2021-09-19,Career Growth,,Yes,90
+EXIT_00039,EMP_00127,2025-07-19,Manager Issues,Higher Studies,No,15
+EXIT_00040,EMP_00128,2021-06-05,Better Compensation,Career Growth,Yes,45
+EXIT_00041,EMP_00129,2023-06-26,Manager Issues,Academic Workload,No,60
+EXIT_00042,EMP_00135,2022-08-05,Relocation,,Yes,45
+EXIT_00043,EMP_00136,2023-09-15,Academic Workload,Retirement,No,30
+EXIT_00044,EMP_00137,2024-07-23,Academic Workload,Personal Reasons,No,30
+EXIT_00045,EMP_00138,2023-12-25,Contract End,Work-Life Balance,Yes,30
+EXIT_00046,EMP_00141,2025-01-11,Contract End,Higher Studies,Yes,90
+EXIT_00047,EMP_00146,2021-08-14,Career Growth,Work-Life Balance,Yes,30
+EXIT_00048,EMP_00151,2025-06-05,Better Compensation,Academic Workload,Yes,30
+EXIT_00049,EMP_00152,2021-08-02,Academic Workload,,Yes,90
+EXIT_00050,EMP_00155,2022-07-28,Manager Issues,,No,60
+EXIT_00051,EMP_00156,2025-08-02,Relocation,,No,60
+EXIT_00052,EMP_00157,2025-07-03,Better Compensation,Relocation,Yes,30
+EXIT_00053,EMP_00158,2025-12-03,Work-Life Balance,Higher Studies,Yes,60
+EXIT_00054,EMP_00161,2025-08-27,Manager Issues,,No,30
+EXIT_00055,EMP_00165,2024-03-25,Work-Life Balance,Relocation,Yes,45
+EXIT_00056,EMP_00169,2023-03-27,Better Compensation,,No,90
+EXIT_00057,EMP_00171,2024-04-23,Academic Workload,,Yes,90
+EXIT_00058,EMP_00172,2022-02-20,Retirement,Contract End,Yes,30
+EXIT_00059,EMP_00177,2024-08-22,Relocation,,Yes,30
+EXIT_00060,EMP_00180,2022-07-10,Career Growth,Higher Studies,No,30
+EXIT_00061,EMP_00182,2023-11-11,Better Compensation,,No,30
+EXIT_00062,EMP_00184,2024-03-17,Work-Life Balance,Retirement,Yes,30
+EXIT_00063,EMP_00186,2024-08-22,Contract End,,Yes,90
+EXIT_00064,EMP_00189,2025-06-06,Contract End,Better Compensation,Yes,45
+EXIT_00065,EMP_00191,2023-01-05,Contract End,Academic Workload,Yes,45
+EXIT_00066,EMP_00192,2022-01-08,Manager Issues,Work-Life Balance,No,90
+EXIT_00067,EMP_00194,2025-06-12,Contract End,Retirement,No,30
+EXIT_00068,EMP_00195,2023-06-22,Higher Studies,Contract End,Yes,45
+EXIT_00069,EMP_00196,2021-08-13,Academic Workload,,No,15
+EXIT_00070,EMP_00198,2025-09-22,Manager Issues,Contract End,No,45
+EXIT_00071,EMP_00200,2021-08-17,Academic Workload,,No,30
+EXIT_00072,EMP_00201,2021-05-27,Relocation,Work-Life Balance,Yes,15
+EXIT_00073,EMP_00203,2024-06-14,Contract End,Academic Workload,Yes,30
+EXIT_00074,EMP_00204,2025-07-18,Contract End,Retirement,Yes,90
+EXIT_00075,EMP_00206,2024-08-16,Better Compensation,,Yes,45
+EXIT_00076,EMP_00207,2024-04-13,Better Compensation,,Yes,60
+EXIT_00077,EMP_00218,2023-11-03,Relocation,Academic Workload,Yes,60
+EXIT_00078,EMP_00225,2022-08-01,Better Compensation,Manager Issues,Yes,30
+EXIT_00079,EMP_00226,2025-08-14,Better Compensation,Career Growth,Yes,45
+EXIT_00080,EMP_00230,2024-08-18,Better Compensation,Relocation,Yes,45
+EXIT_00081,EMP_00232,2021-08-24,Contract End,,Yes,30
+EXIT_00082,EMP_00233,2023-06-21,Better Compensation,,Yes,15
+EXIT_00083,EMP_00237,2021-03-07,Work-Life Balance,Manager Issues,Yes,30
+EXIT_00084,EMP_00241,2024-07-19,Contract End,Work-Life Balance,Yes,90
+EXIT_00085,EMP_00242,2021-11-08,Better Compensation,Work-Life Balance,No,60
+EXIT_00086,EMP_00244,2025-11-24,Relocation,,No,45
+EXIT_00087,EMP_00249,2024-08-28,Relocation,Academic Workload,Yes,60
+EXIT_00088,EMP_00251,2025-08-07,Manager Issues,Contract End,No,30
+EXIT_00089,EMP_00257,2024-01-08,Better Compensation,,No,60
+EXIT_00090,EMP_00259,2023-07-23,Academic Workload,Relocation,No,30
+EXIT_00091,EMP_00266,2024-12-04,Relocation,Retirement,Yes,30
+EXIT_00092,EMP_00267,2021-06-21,Manager Issues,Contract End,No,90
+EXIT_00093,EMP_00269,2023-08-23,Contract End,Retirement,Yes,30
+EXIT_00094,EMP_00270,2022-07-21,Manager Issues,Better Compensation,No,30
+EXIT_00095,EMP_00278,2021-11-12,Better Compensation,Contract End,No,30
+EXIT_00096,EMP_00281,2022-06-13,Better Compensation,Retirement,Yes,60
+EXIT_00097,EMP_00295,2021-12-14,Retirement,,Yes,15
+EXIT_00098,EMP_00299,2024-06-13,Higher Studies,Manager Issues,No,30
+EXIT_00099,EMP_00302,2025-07-06,Manager Issues,Relocation,No,30
+EXIT_00100,EMP_00308,2025-12-15,Career Growth,Relocation,Yes,30
+EXIT_00101,EMP_00310,2025-06-03,Manager Issues,,Yes,15
+EXIT_00102,EMP_00311,2023-02-12,Retirement,,Yes,60
+EXIT_00103,EMP_00312,2024-11-05,Better Compensation,,Yes,15
+EXIT_00104,EMP_00313,2025-12-11,Higher Studies,,No,60
+EXIT_00105,EMP_00314,2025-09-22,Academic Workload,,No,15
+EXIT_00106,EMP_00316,2025-07-21,Career Growth,,Yes,30
+EXIT_00107,EMP_00317,2023-10-29,Better Compensation,,Yes,60
+EXIT_00108,EMP_00327,2023-01-21,Career Growth,,No,30
+EXIT_00109,EMP_00330,2025-05-01,Retirement,,Yes,90
+EXIT_00110,EMP_00332,2025-12-07,Better Compensation,Work-Life Balance,Yes,45
+EXIT_00111,EMP_00339,2025-09-17,Contract End,Higher Studies,Yes,90
+EXIT_00112,EMP_00345,2024-06-28,Career Growth,Retirement,Yes,90
+EXIT_00113,EMP_00346,2025-03-13,Retirement,,No,30
+EXIT_00114,EMP_00349,2025-09-06,Career Growth,Relocation,Yes,60
+EXIT_00115,EMP_00354,2023-09-12,Contract End,,Yes,45
+EXIT_00116,EMP_00363,2023-07-01,Work-Life Balance,,No,60
+EXIT_00117,EMP_00364,2022-06-23,Manager Issues,,No,30
+EXIT_00118,EMP_00366,2022-08-12,Higher Studies,Contract End,No,30
+EXIT_00119,EMP_00373,2025-07-04,Academic Workload,Relocation,No,30
+EXIT_00120,EMP_00374,2023-11-15,Better Compensation,Career Growth,Yes,15
+EXIT_00121,EMP_00376,2024-01-13,Manager Issues,Relocation,No,90
+EXIT_00122,EMP_00377,2025-06-27,Academic Workload,,Yes,45
+EXIT_00123,EMP_00378,2025-12-06,Academic Workload,Contract End,No,30
+EXIT_00124,EMP_00380,2024-12-26,Work-Life Balance,Higher Studies,No,15
+EXIT_00125,EMP_00381,2025-06-16,Contract End,Higher Studies,Yes,45
+EXIT_00126,EMP_00384,2024-06-07,Higher Studies,,Yes,30
+EXIT_00127,EMP_00385,2025-07-02,Manager Issues,Contract End,No,45
+EXIT_00128,EMP_00386,2023-01-01,Retirement,Personal Reasons,No,30
+EXIT_00129,EMP_00387,2025-06-21,Academic Workload,Work-Life Balance,No,45
+EXIT_00130,EMP_00388,2025-12-16,Career Growth,,Yes,30
+EXIT_00131,EMP_00389,2025-06-15,Relocation,Manager Issues,Yes,90
+EXIT_00132,EMP_00390,2022-07-07,Retirement,,Yes,45
+EXIT_00133,EMP_00391,2025-08-21,Contract End,Higher Studies,No,60
+EXIT_00134,EMP_00392,2025-07-26,Academic Workload,,No,90
+EXIT_00135,EMP_00393,2024-07-02,Academic Workload,,No,30
+EXIT_00136,EMP_00395,2022-12-21,Better Compensation,Manager Issues,No,30
+EXIT_00137,EMP_00398,2025-02-11,Work-Life Balance,Manager Issues,Yes,30
+EXIT_00138,EMP_00402,2025-11-01,Work-Life Balance,Personal Reasons,Yes,45
+EXIT_00139,EMP_00404,2024-10-12,Retirement,Better Compensation,No,15
+EXIT_00140,EMP_00405,2024-09-16,Contract End,,No,45
+EXIT_00141,EMP_00410,2024-07-14,Career Growth,Manager Issues,No,30
+EXIT_00142,EMP_00414,2022-08-05,Better Compensation,,Yes,90
+EXIT_00143,EMP_00415,2021-06-21,Contract End,,Yes,90
+EXIT_00144,EMP_00424,2024-02-12,Manager Issues,Academic Workload,No,30
+EXIT_00145,EMP_00431,2021-06-28,Relocation,Career Growth,Yes,60
+EXIT_00146,EMP_00438,2023-06-02,Better Compensation,Career Growth,Yes,60
+EXIT_00147,EMP_00439,2024-09-08,Contract End,Better Compensation,Yes,30
+EXIT_00148,EMP_00443,2024-07-15,Higher Studies,Contract End,No,45
+EXIT_00149,EMP_00444,2023-08-05,Career Growth,Personal Reasons,No,30
+EXIT_00150,EMP_00445,2024-06-05,Career Growth,Academic Workload,Yes,60
+EXIT_00151,EMP_00448,2025-05-08,Work-Life Balance,Academic Workload,Yes,30
+EXIT_00152,EMP_00450,2024-01-22,Retirement,Better Compensation,Yes,30
+EXIT_00153,EMP_00454,2022-08-20,Academic Workload,Retirement,Yes,90
+EXIT_00154,EMP_00466,2025-01-26,Better Compensation,Personal Reasons,Yes,60
+EXIT_00155,EMP_00467,2021-06-24,Contract End,,Yes,30
+EXIT_00156,EMP_00468,2025-07-14,Contract End,Relocation,Yes,15
+EXIT_00157,EMP_00471,2023-10-10,Retirement,,Yes,60
+EXIT_00158,EMP_00473,2023-12-23,Career Growth,Higher Studies,Yes,60
+EXIT_00159,EMP_00474,2024-09-06,Relocation,Work-Life Balance,Yes,15
+EXIT_00160,EMP_00477,2021-09-03,Contract End,,Yes,30
+EXIT_00161,EMP_00478,2024-10-18,Relocation,Contract End,Yes,45
+EXIT_00162,EMP_00482,2025-07-22,Higher Studies,Manager Issues,Yes,60
+EXIT_00163,EMP_00485,2025-07-01,Contract End,Personal Reasons,Yes,30
+EXIT_00164,EMP_00486,2025-12-19,Higher Studies,Manager Issues,Yes,15
+EXIT_00165,EMP_00487,2025-06-18,Manager Issues,,Yes,90
+EXIT_00166,EMP_00488,2022-01-25,Work-Life Balance,Manager Issues,No,60
+EXIT_00167,EMP_00492,2021-01-25,Better Compensation,Retirement,Yes,30
+EXIT_00168,EMP_00493,2025-12-27,Manager Issues,,No,45
+EXIT_00169,EMP_00495,2024-07-02,Higher Studies,Manager Issues,No,30
+EXIT_00170,EMP_00497,2024-01-10,Academic Workload,,No,15
+EXIT_00171,EMP_00499,2025-12-18,Academic Workload,Manager Issues,No,30
+EXIT_00172,EMP_00507,2022-06-20,Career Growth,,Yes,30
+EXIT_00173,EMP_00510,2025-08-11,Better Compensation,,Yes,15
+EXIT_00174,EMP_00514,2022-06-08,Relocation,Academic Workload,Yes,90
+EXIT_00175,EMP_00520,2025-04-26,Work-Life Balance,Retirement,Yes,60
+EXIT_00176,EMP_00526,2021-06-21,Academic Workload,,No,30
+EXIT_00177,EMP_00528,2025-08-14,Contract End,Academic Workload,Yes,60
+EXIT_00178,EMP_00530,2025-10-21,Manager Issues,,No,45
+EXIT_00179,EMP_00531,2025-02-06,Academic Workload,Higher Studies,No,45
+EXIT_00180,EMP_00532,2025-12-04,Better Compensation,Contract End,Yes,30
+EXIT_00181,EMP_00538,2023-07-13,Retirement,Manager Issues,Yes,30
+EXIT_00182,EMP_00539,2024-01-28,Better Compensation,Higher Studies,No,60
+EXIT_00183,EMP_00546,2023-10-25,Relocation,,Yes,60
+EXIT_00184,EMP_00557,2024-11-18,Manager Issues,Work-Life Balance,No,90
+EXIT_00185,EMP_00558,2025-01-08,Retirement,Contract End,No,30
+EXIT_00186,EMP_00561,2022-01-04,Academic Workload,Personal Reasons,No,30
+EXIT_00187,EMP_00562,2023-03-05,Manager Issues,Academic Workload,Yes,60
+EXIT_00188,EMP_00568,2021-01-18,Contract End,Better Compensation,Yes,45
+EXIT_00189,EMP_00578,2021-08-03,Academic Workload,,Yes,30
+EXIT_00190,EMP_00583,2023-12-09,Career Growth,,Yes,30
+EXIT_00191,EMP_00585,2024-07-17,Better Compensation,Manager Issues,No,60
+EXIT_00192,EMP_00586,2021-08-20,Work-Life Balance,,Yes,15
+EXIT_00193,EMP_00590,2025-06-20,Work-Life Balance,,Yes,30
+EXIT_00194,EMP_00593,2024-08-03,Higher Studies,Relocation,Yes,30
+EXIT_00195,EMP_00600,2022-08-13,Better Compensation,,Yes,15
+EXIT_00196,EMP_00602,2023-12-12,Career Growth,,Yes,30
+EXIT_00197,EMP_00603,2024-12-04,Higher Studies,Manager Issues,No,45
+EXIT_00198,EMP_00604,2021-08-19,Manager Issues,Personal Reasons,No,90
+EXIT_00199,EMP_00605,2025-06-01,Better Compensation,Personal Reasons,Yes,45
+EXIT_00200,EMP_00606,2024-06-08,Relocation,,No,60
+EXIT_00201,EMP_00608,2023-05-11,Manager Issues,Work-Life Balance,No,45
+EXIT_00202,EMP_00612,2025-06-25,Work-Life Balance,,Yes,30
+EXIT_00203,EMP_00614,2023-06-20,Career Growth,Manager Issues,No,45
+EXIT_00204,EMP_00622,2023-10-28,Contract End,Relocation,No,60
+EXIT_00205,EMP_00623,2025-11-22,Better Compensation,Work-Life Balance,No,15
+EXIT_00206,EMP_00624,2025-08-02,Higher Studies,,No,30
+EXIT_00207,EMP_00631,2024-11-27,Academic Workload,Better Compensation,No,15
+EXIT_00208,EMP_00633,2023-07-06,Higher Studies,,Yes,60
+EXIT_00209,EMP_00635,2025-08-26,Relocation,,No,30
+EXIT_00210,EMP_00646,2024-07-12,Contract End,Personal Reasons,No,30
+EXIT_00211,EMP_00647,2021-08-06,Relocation,Higher Studies,No,60
+EXIT_00212,EMP_00648,2022-06-26,Better Compensation,,Yes,30
+EXIT_00213,EMP_00649,2025-05-03,Work-Life Balance,Better Compensation,Yes,30
+EXIT_00214,EMP_00650,2023-09-06,Manager Issues,Work-Life Balance,No,30
+EXIT_00215,EMP_00652,2024-02-13,Retirement,Better Compensation,No,30
+EXIT_00216,EMP_00659,2025-05-05,Retirement,Personal Reasons,Yes,45
+EXIT_00217,EMP_00660,2025-06-27,Academic Workload,,No,60
+EXIT_00218,EMP_00666,2025-06-08,Manager Issues,Better Compensation,No,15
+EXIT_00219,EMP_00674,2025-04-16,Better Compensation,Manager Issues,Yes,60
+EXIT_00220,EMP_00676,2023-10-18,Work-Life Balance,Higher Studies,Yes,60
+EXIT_00221,EMP_00678,2024-12-08,Career Growth,Retirement,No,45
+EXIT_00222,EMP_00682,2025-03-24,Manager Issues,Better Compensation,No,90
+EXIT_00223,EMP_00683,2021-01-13,Relocation,Career Growth,Yes,15
+EXIT_00224,EMP_00684,2025-04-07,Manager Issues,,No,30
+EXIT_00225,EMP_00685,2024-04-12,Retirement,Higher Studies,No,60
+EXIT_00226,EMP_00687,2025-03-13,Academic Workload,,No,30
+EXIT_00227,EMP_00691,2025-06-05,Work-Life Balance,Career Growth,Yes,45
+EXIT_00228,EMP_00694,2021-12-13,Higher Studies,,Yes,45
+EXIT_00229,EMP_00695,2023-01-03,Relocation,,Yes,30
+EXIT_00230,EMP_00696,2025-06-05,Manager Issues,Higher Studies,No,60
+EXIT_00231,EMP_00702,2022-01-10,Academic Workload,Better Compensation,No,90
+EXIT_00232,EMP_00703,2024-02-07,Career Growth,Higher Studies,No,30
+EXIT_00233,EMP_00707,2025-11-28,Better Compensation,,Yes,30
+EXIT_00234,EMP_00716,2023-06-15,Better Compensation,Higher Studies,Yes,30
+EXIT_00235,EMP_00720,2025-12-29,Academic Workload,,No,60
+EXIT_00236,EMP_00722,2024-08-05,Better Compensation,,No,30
+EXIT_00237,EMP_00725,2024-06-11,Academic Workload,Better Compensation,Yes,15
+EXIT_00238,EMP_00733,2023-01-20,Contract End,Personal Reasons,Yes,30
+EXIT_00239,EMP_00734,2025-06-06,Higher Studies,,No,30
+EXIT_00240,EMP_00736,2024-10-06,Career Growth,Personal Reasons,Yes,60
+EXIT_00241,EMP_00737,2023-08-15,Work-Life Balance,Manager Issues,Yes,60
+EXIT_00242,EMP_00738,2025-12-19,Higher Studies,,Yes,30
+EXIT_00243,EMP_00743,2023-05-05,Retirement,Work-Life Balance,Yes,45
+EXIT_00244,EMP_00745,2024-08-22,Relocation,Career Growth,Yes,45
+EXIT_00245,EMP_00746,2025-01-09,Work-Life Balance,Better Compensation,Yes,30
+EXIT_00246,EMP_00747,2025-06-27,Higher Studies,Work-Life Balance,Yes,30
+EXIT_00247,EMP_00748,2025-12-05,Retirement,Personal Reasons,Yes,30
+EXIT_00248,EMP_00750,2022-12-17,Relocation,Work-Life Balance,Yes,30
+EXIT_00249,EMP_00751,2023-11-06,Better Compensation,Career Growth,No,60
+EXIT_00250,EMP_00756,2022-07-16,Academic Workload,,Yes,30
+EXIT_00251,EMP_00757,2022-10-22,Manager Issues,Better Compensation,No,15
+EXIT_00252,EMP_00759,2024-08-02,Better Compensation,,Yes,90
+EXIT_00253,EMP_00761,2021-04-22,Work-Life Balance,Manager Issues,Yes,30
+EXIT_00254,EMP_00767,2024-12-15,Academic Workload,Career Growth,No,15
+EXIT_00255,EMP_00771,2023-02-02,Manager Issues,,No,60
+EXIT_00256,EMP_00780,2023-12-13,Better Compensation,,No,60
+EXIT_00257,EMP_00783,2025-08-14,Career Growth,,Yes,30
+EXIT_00258,EMP_00789,2025-07-14,Better Compensation,,Yes,30
+EXIT_00259,EMP_00794,2023-07-25,Academic Workload,,No,90
+EXIT_00260,EMP_00795,2025-09-01,Higher Studies,Career Growth,Yes,30
+EXIT_00261,EMP_00798,2025-01-07,Retirement,Career Growth,Yes,30
+EXIT_00262,EMP_00800,2021-12-20,Academic Workload,Work-Life Balance,No,30
+EXIT_00263,EMP_00801,2024-05-28,Better Compensation,Higher Studies,No,30
+EXIT_00264,EMP_00804,2025-05-12,Career Growth,Work-Life Balance,No,30
+EXIT_00265,EMP_00806,2025-09-16,Work-Life Balance,,No,30
+EXIT_00266,EMP_00808,2024-11-11,Manager Issues,,No,15
+EXIT_00267,EMP_00811,2023-12-13,Work-Life Balance,Academic Workload,No,45
+EXIT_00268,EMP_00814,2021-08-18,Higher Studies,Retirement,No,30
+EXIT_00269,EMP_00818,2025-09-18,Career Growth,Retirement,Yes,30
+EXIT_00270,EMP_00819,2021-01-13,Higher Studies,Personal Reasons,No,30
+EXIT_00271,EMP_00820,2022-06-11,Manager Issues,Retirement,No,45
+EXIT_00272,EMP_00821,2021-07-22,Manager Issues,Higher Studies,No,30
+EXIT_00273,EMP_00823,2025-11-14,Relocation,,No,30
+EXIT_00274,EMP_00824,2023-02-28,Academic Workload,,No,30
+EXIT_00275,EMP_00825,2022-12-06,Better Compensation,Work-Life Balance,No,90
+EXIT_00276,EMP_00829,2025-01-01,Relocation,Higher Studies,Yes,45
+EXIT_00277,EMP_00832,2025-06-05,Manager Issues,,No,30
+EXIT_00278,EMP_00835,2023-12-21,Academic Workload,Personal Reasons,No,30
+EXIT_00279,EMP_00842,2025-12-28,Retirement,Higher Studies,Yes,45
+EXIT_00280,EMP_00845,2024-12-02,Manager Issues,Retirement,Yes,60
+EXIT_00281,EMP_00846,2021-06-07,Better Compensation,Higher Studies,Yes,60
+EXIT_00282,EMP_00852,2025-11-14,Manager Issues,Academic Workload,No,60
+EXIT_00283,EMP_00854,2023-05-14,Retirement,Career Growth,No,15
+EXIT_00284,EMP_00856,2024-08-13,Contract End,Work-Life Balance,Yes,60
+EXIT_00285,EMP_00863,2025-09-23,Contract End,Academic Workload,No,60
+EXIT_00286,EMP_00865,2025-08-04,Work-Life Balance,,No,45
+EXIT_00287,EMP_00867,2024-01-24,Manager Issues,,Yes,30
+EXIT_00288,EMP_00869,2021-08-09,Work-Life Balance,Manager Issues,Yes,30
+EXIT_00289,EMP_00871,2024-06-03,Contract End,Higher Studies,No,45
+EXIT_00290,EMP_00875,2025-07-19,Academic Workload,,No,30
+EXIT_00291,EMP_00878,2023-07-12,Relocation,Academic Workload,Yes,45
+EXIT_00292,EMP_00890,2024-05-04,Manager Issues,,No,30
+EXIT_00293,EMP_00893,2022-12-01,Manager Issues,Retirement,Yes,15
+EXIT_00294,EMP_00894,2025-08-02,Contract End,,Yes,45
+EXIT_00295,EMP_00897,2023-06-08,Better Compensation,Relocation,Yes,60
+EXIT_00296,EMP_00900,2022-07-23,Contract End,,No,30
+EXIT_00297,EMP_00901,2025-02-23,Work-Life Balance,Better Compensation,No,60
+EXIT_00298,EMP_00905,2023-06-20,Retirement,,No,30
+EXIT_00299,EMP_00910,2023-07-01,Contract End,Work-Life Balance,Yes,30
+EXIT_00300,EMP_00918,2025-07-05,Work-Life Balance,Contract End,No,15
+EXIT_00301,EMP_00928,2025-06-27,Career Growth,,No,45
+EXIT_00302,EMP_00929,2023-10-06,Career Growth,,Yes,60
+EXIT_00303,EMP_00931,2022-09-17,Career Growth,Retirement,No,45
+EXIT_00304,EMP_00933,2025-07-12,Higher Studies,Work-Life Balance,Yes,15
+EXIT_00305,EMP_00936,2025-12-09,Higher Studies,Better Compensation,Yes,30
+EXIT_00306,EMP_00940,2024-02-25,Contract End,Retirement,Yes,90
+EXIT_00307,EMP_00943,2022-01-21,Retirement,,No,45
+EXIT_00308,EMP_00947,2025-12-13,Retirement,Career Growth,No,45
+EXIT_00309,EMP_00948,2025-07-15,Contract End,,Yes,60
+EXIT_00310,EMP_00951,2025-09-14,Relocation,,Yes,45
+EXIT_00311,EMP_00954,2024-05-22,Better Compensation,,Yes,30
+EXIT_00312,EMP_00957,2024-10-19,Career Growth,,No,30
+EXIT_00313,EMP_00961,2023-12-05,Manager Issues,Academic Workload,No,45
+EXIT_00314,EMP_00964,2021-01-26,Manager Issues,Personal Reasons,No,30
+EXIT_00315,EMP_00966,2023-06-09,Higher Studies,Work-Life Balance,No,15
+EXIT_00316,EMP_00971,2025-02-23,Retirement,Contract End,Yes,30
+EXIT_00317,EMP_00973,2021-09-24,Higher Studies,Academic Workload,Yes,60
+EXIT_00318,EMP_00982,2024-01-07,Better Compensation,,No,60
+EXIT_00319,EMP_00984,2023-12-14,Better Compensation,,Yes,90
+EXIT_00320,EMP_00985,2025-12-16,Contract End,,No,30
+EXIT_00321,EMP_00991,2022-08-12,Relocation,,Yes,45
+EXIT_00322,EMP_00994,2025-09-01,Better Compensation,,Yes,60
+EXIT_00323,EMP_00997,2023-01-16,Retirement,Academic Workload,Yes,60
+EXIT_00324,EMP_01004,2023-02-09,Academic Workload,,No,45
+EXIT_00325,EMP_01008,2023-01-17,Contract End,Personal Reasons,No,30
+EXIT_00326,EMP_01011,2025-08-13,Better Compensation,Career Growth,Yes,15
+EXIT_00327,EMP_01016,2024-07-01,Manager Issues,Career Growth,No,30
+EXIT_00328,EMP_01017,2022-06-28,Contract End,Personal Reasons,No,30
+EXIT_00329,EMP_01018,2025-07-28,Manager Issues,Higher Studies,No,90
+EXIT_00330,EMP_01028,2025-02-28,Better Compensation,Work-Life Balance,Yes,30
+EXIT_00331,EMP_01030,2021-06-12,Better Compensation,Contract End,Yes,90
+EXIT_00332,EMP_01031,2021-06-20,Academic Workload,,No,30
+EXIT_00333,EMP_01034,2023-01-05,Career Growth,Academic Workload,No,30
+EXIT_00334,EMP_01043,2025-11-26,Academic Workload,Personal Reasons,No,60
+EXIT_00335,EMP_01044,2021-05-17,Contract End,Work-Life Balance,Yes,30
+EXIT_00336,EMP_01050,2021-01-08,Academic Workload,Work-Life Balance,No,30
+EXIT_00337,EMP_01052,2022-06-20,Better Compensation,Contract End,No,90
+EXIT_00338,EMP_01053,2025-12-16,Contract End,Career Growth,Yes,60
+EXIT_00339,EMP_01060,2023-01-12,Contract End,Personal Reasons,Yes,90
+EXIT_00340,EMP_01063,2023-02-24,Work-Life Balance,Higher Studies,Yes,15
+EXIT_00341,EMP_01064,2025-10-05,Manager Issues,Personal Reasons,No,90
+EXIT_00342,EMP_01069,2021-05-01,Better Compensation,Career Growth,Yes,30
+EXIT_00343,EMP_01071,2024-12-27,Relocation,,Yes,30
+EXIT_00344,EMP_01073,2023-07-11,Academic Workload,Work-Life Balance,No,45
+EXIT_00345,EMP_01077,2024-06-25,Manager Issues,Retirement,No,15
+EXIT_00346,EMP_01080,2024-07-21,Academic Workload,Retirement,No,30
+EXIT_00347,EMP_01084,2023-06-14,Career Growth,Higher Studies,Yes,60
+EXIT_00348,EMP_01086,2024-07-09,Contract End,Career Growth,Yes,30
+EXIT_00349,EMP_01093,2023-06-28,Contract End,Better Compensation,Yes,60
+EXIT_00350,EMP_01095,2024-12-15,Manager Issues,,No,30
+EXIT_00351,EMP_01097,2024-06-11,Better Compensation,Retirement,Yes,90
+EXIT_00352,EMP_01098,2023-11-17,Manager Issues,,No,30
+EXIT_00353,EMP_01105,2023-04-07,Better Compensation,Manager Issues,Yes,30
+EXIT_00354,EMP_01106,2025-12-18,Work-Life Balance,Contract End,No,90
+EXIT_00355,EMP_01107,2024-07-12,Manager Issues,Contract End,No,90
+EXIT_00356,EMP_01112,2025-08-14,Manager Issues,Personal Reasons,Yes,60
+EXIT_00357,EMP_01115,2023-06-25,Manager Issues,Personal Reasons,No,30
+EXIT_00358,EMP_01118,2025-01-21,Manager Issues,Work-Life Balance,Yes,45
+EXIT_00359,EMP_01130,2022-01-21,Academic Workload,Contract End,Yes,15
+EXIT_00360,EMP_01133,2021-08-09,Higher Studies,Career Growth,Yes,30
+EXIT_00361,EMP_01135,2021-07-08,Contract End,,Yes,60
+EXIT_00362,EMP_01137,2025-07-06,Academic Workload,Contract End,No,30
+EXIT_00363,EMP_01139,2025-04-17,Academic Workload,Higher Studies,No,15
+EXIT_00364,EMP_01140,2024-05-21,Manager Issues,Academic Workload,Yes,90
+EXIT_00365,EMP_01141,2022-02-17,Work-Life Balance,Relocation,Yes,30
+EXIT_00366,EMP_01144,2025-06-03,Better Compensation,Retirement,Yes,30
+EXIT_00367,EMP_01150,2022-11-28,Manager Issues,Relocation,No,60
+EXIT_00368,EMP_01153,2025-12-20,Manager Issues,Better Compensation,No,15
+EXIT_00369,EMP_01157,2025-12-03,Contract End,,Yes,15
+EXIT_00370,EMP_01164,2021-02-23,Career Growth,,Yes,45
+EXIT_00371,EMP_01170,2021-03-19,Relocation,Manager Issues,Yes,90
+EXIT_00372,EMP_01182,2021-02-08,Work-Life Balance,Manager Issues,Yes,30
+EXIT_00373,EMP_01183,2023-07-01,Manager Issues,,No,30
+EXIT_00374,EMP_01184,2025-12-10,Higher Studies,,Yes,30
+EXIT_00375,EMP_01188,2025-06-13,Retirement,,Yes,30
+EXIT_00376,EMP_01194,2025-08-20,Higher Studies,,No,90
+EXIT_00377,EMP_01197,2024-11-05,Work-Life Balance,Better Compensation,No,90
+EXIT_00378,EMP_01200,2025-11-25,Work-Life Balance,Career Growth,No,60
+EXIT_00379,EMP_01201,2024-10-18,Retirement,,Yes,30
+EXIT_00380,EMP_01217,2022-10-24,Better Compensation,,No,15
+EXIT_00381,EMP_01222,2022-05-21,Retirement,Contract End,Yes,30
+EXIT_00382,EMP_01225,2025-01-25,Manager Issues,,No,30
+EXIT_00383,EMP_01228,2024-06-22,Relocation,,Yes,15
+EXIT_00384,EMP_01230,2021-12-13,Higher Studies,Work-Life Balance,Yes,45
+EXIT_00385,EMP_01232,2021-12-28,Work-Life Balance,,Yes,60
+EXIT_00386,EMP_01241,2025-01-24,Better Compensation,Academic Workload,Yes,30
+EXIT_00387,EMP_01249,2023-06-17,Better Compensation,,No,60
+EXIT_00388,EMP_01250,2024-10-10,Contract End,Manager Issues,Yes,30
+EXIT_00389,EMP_01251,2023-12-28,Career Growth,Personal Reasons,Yes,45
+EXIT_00390,EMP_01256,2023-01-23,Relocation,,No,30
+EXIT_00391,EMP_01258,2022-06-03,Contract End,Academic Workload,Yes,60
+EXIT_00392,EMP_01259,2025-12-25,Career Growth,Manager Issues,Yes,90
+EXIT_00393,EMP_01262,2023-06-02,Academic Workload,Contract End,No,30
+EXIT_00394,EMP_01263,2023-08-16,Better Compensation,Personal Reasons,Yes,30
+EXIT_00395,EMP_01267,2025-08-20,Retirement,Manager Issues,Yes,30
+EXIT_00396,EMP_01268,2022-07-27,Relocation,,No,30
+EXIT_00397,EMP_01269,2024-06-17,Career Growth,,Yes,45
+EXIT_00398,EMP_01273,2023-11-12,Higher Studies,Better Compensation,Yes,15
+EXIT_00399,EMP_01275,2022-07-27,Contract End,Higher Studies,Yes,60
+EXIT_00400,EMP_01276,2023-11-20,Better Compensation,Higher Studies,No,15
+EXIT_00401,EMP_01277,2024-07-24,Higher Studies,Work-Life Balance,No,15
+EXIT_00402,EMP_01284,2024-08-09,Better Compensation,,No,90
+EXIT_00403,EMP_01289,2022-11-27,Retirement,Academic Workload,No,60
+EXIT_00404,EMP_01290,2021-02-18,Academic Workload,Personal Reasons,No,30
+EXIT_00405,EMP_01291,2022-07-13,Better Compensation,Personal Reasons,Yes,60
+EXIT_00406,EMP_01301,2023-06-07,Work-Life Balance,Better Compensation,Yes,30
+EXIT_00407,EMP_01304,2024-12-17,Relocation,,Yes,30
+EXIT_00408,EMP_01307,2025-01-02,Work-Life Balance,Career Growth,Yes,30
+EXIT_00409,EMP_01308,2023-06-10,Relocation,Manager Issues,Yes,45
+EXIT_00410,EMP_01310,2025-11-26,Retirement,,Yes,60
+EXIT_00411,EMP_01311,2022-09-23,Contract End,Academic Workload,Yes,30
+EXIT_00412,EMP_01312,2025-12-24,Relocation,,Yes,60
+EXIT_00413,EMP_01316,2022-12-16,Relocation,,No,60
+EXIT_00414,EMP_01319,2024-09-29,Better Compensation,Personal Reasons,No,60
+EXIT_00415,EMP_01321,2022-12-22,Work-Life Balance,Relocation,Yes,15
+EXIT_00416,EMP_01323,2025-09-01,Better Compensation,,No,30
+EXIT_00417,EMP_01325,2025-01-26,Work-Life Balance,Higher Studies,No,30
+EXIT_00418,EMP_01336,2025-07-11,Career Growth,Relocation,No,30
+EXIT_00419,EMP_01337,2024-05-22,Retirement,,Yes,30
+EXIT_00420,EMP_01338,2023-04-10,Academic Workload,Manager Issues,No,90
+EXIT_00421,EMP_01344,2024-02-01,Relocation,Work-Life Balance,No,30
+EXIT_00422,EMP_01345,2024-05-10,Better Compensation,Academic Workload,No,60
+EXIT_00423,EMP_01347,2025-12-19,Academic Workload,,No,30
+EXIT_00424,EMP_01350,2025-08-06,Higher Studies,,Yes,60
+EXIT_00425,EMP_01351,2025-01-06,Better Compensation,,Yes,30
+EXIT_00426,EMP_01353,2023-09-16,Manager Issues,Career Growth,No,45
+EXIT_00427,EMP_01356,2023-12-20,Higher Studies,,No,30
+EXIT_00428,EMP_01357,2022-01-02,Contract End,Personal Reasons,Yes,30
+EXIT_00429,EMP_01359,2023-10-19,Work-Life Balance,Relocation,No,90
+EXIT_00430,EMP_01362,2024-08-21,Better Compensation,Career Growth,Yes,30
+EXIT_00431,EMP_01366,2022-02-07,Retirement,,Yes,45
+EXIT_00432,EMP_01372,2024-12-15,Contract End,Manager Issues,Yes,30
+EXIT_00433,EMP_01373,2023-08-13,Academic Workload,Work-Life Balance,Yes,30
+EXIT_00434,EMP_01376,2025-07-04,Career Growth,Work-Life Balance,Yes,90
+EXIT_00435,EMP_01385,2025-02-09,Contract End,,Yes,45
+EXIT_00436,EMP_01386,2025-09-21,Academic Workload,Retirement,No,30
+EXIT_00437,EMP_01388,2025-02-12,Contract End,,Yes,60
+EXIT_00438,EMP_01389,2023-12-23,Higher Studies,Manager Issues,Yes,30
+EXIT_00439,EMP_01390,2023-01-08,Higher Studies,Personal Reasons,No,60
+EXIT_00440,EMP_01391,2024-07-28,Manager Issues,,Yes,60
+EXIT_00441,EMP_01393,2024-08-14,Academic Workload,Contract End,No,60
+EXIT_00442,EMP_01394,2024-06-24,Relocation,Retirement,Yes,30
+EXIT_00443,EMP_01402,2023-07-20,Manager Issues,,Yes,15
+EXIT_00444,EMP_01407,2024-09-25,Better Compensation,Manager Issues,Yes,15
+EXIT_00445,EMP_01410,2024-11-21,Academic Workload,,Yes,30
+EXIT_00446,EMP_01411,2021-07-19,Relocation,Better Compensation,No,60
+EXIT_00447,EMP_01412,2025-01-15,Academic Workload,,No,15
+EXIT_00448,EMP_01413,2024-01-16,Work-Life Balance,,Yes,60
+EXIT_00449,EMP_01421,2022-06-20,Contract End,Higher Studies,Yes,45
+EXIT_00450,EMP_01422,2022-09-05,Better Compensation,Personal Reasons,Yes,45
+EXIT_00451,EMP_01425,2024-05-01,Relocation,,No,30
+EXIT_00452,EMP_01427,2025-05-14,Work-Life Balance,,Yes,45
+EXIT_00453,EMP_01428,2024-11-09,Contract End,,No,60
+EXIT_00454,EMP_01429,2025-04-12,Career Growth,Personal Reasons,Yes,60
+EXIT_00455,EMP_01436,2021-06-02,Better Compensation,Contract End,Yes,45
+EXIT_00456,EMP_01438,2024-09-19,Better Compensation,Manager Issues,Yes,30
+EXIT_00457,EMP_01440,2025-05-18,Relocation,,Yes,30
+EXIT_00458,EMP_01443,2024-01-06,Academic Workload,,No,30
+EXIT_00459,EMP_01444,2025-05-04,Higher Studies,Better Compensation,No,30
+EXIT_00460,EMP_01449,2024-01-19,Better Compensation,,Yes,90
+EXIT_00461,EMP_01450,2025-01-23,Better Compensation,Contract End,Yes,90
+EXIT_00462,EMP_01453,2021-02-15,Academic Workload,Work-Life Balance,No,15
+EXIT_00463,EMP_01455,2025-02-24,Academic Workload,Work-Life Balance,No,60
+EXIT_00464,EMP_01459,2023-12-25,Academic Workload,,No,45
+EXIT_00465,EMP_01461,2025-04-04,Manager Issues,,No,60
+EXIT_00466,EMP_01462,2022-08-02,Manager Issues,Relocation,No,30
+EXIT_00467,EMP_01466,2025-06-18,Academic Workload,,No,30
+EXIT_00468,EMP_01471,2024-06-21,Manager Issues,Retirement,Yes,30
+EXIT_00469,EMP_01472,2025-05-27,Manager Issues,Personal Reasons,Yes,30
+EXIT_00470,EMP_01473,2023-07-06,Contract End,,No,30
+EXIT_00471,EMP_01487,2025-10-21,Higher Studies,Work-Life Balance,No,45
+EXIT_00472,EMP_01488,2025-06-17,Higher Studies,,Yes,30
+EXIT_00473,EMP_01491,2023-01-12,Better Compensation,Career Growth,No,15
+EXIT_00474,EMP_01496,2025-07-14,Contract End,Relocation,Yes,60
+EXIT_00475,EMP_01497,2022-07-08,Career Growth,Contract End,No,30
+EXIT_00476,EMP_01503,2021-11-10,Manager Issues,Work-Life Balance,No,30
+EXIT_00477,EMP_01510,2025-07-08,Career Growth,Personal Reasons,Yes,30
+EXIT_00478,EMP_01511,2025-12-06,Academic Workload,Career Growth,No,45
+EXIT_00479,EMP_01512,2022-09-22,Career Growth,,No,90
+EXIT_00480,EMP_01514,2022-12-20,Relocation,Career Growth,Yes,45
+EXIT_00481,EMP_01516,2022-01-09,Higher Studies,,Yes,60
+EXIT_00482,EMP_01518,2024-04-17,Academic Workload,,No,30
+EXIT_00483,EMP_01520,2024-06-04,Academic Workload,Retirement,No,30
+EXIT_00484,EMP_01523,2024-12-13,Contract End,Relocation,No,90
+EXIT_00485,EMP_01524,2022-09-24,Work-Life Balance,,No,30
+EXIT_00486,EMP_01525,2022-01-20,Work-Life Balance,Better Compensation,Yes,45
+EXIT_00487,EMP_01531,2023-08-20,Career Growth,,No,30
+EXIT_00488,EMP_01537,2025-08-14,Manager Issues,,No,30
+EXIT_00489,EMP_01543,2023-08-08,Career Growth,Retirement,Yes,30
+EXIT_00490,EMP_01546,2025-07-18,Work-Life Balance,Manager Issues,No,30
+EXIT_00491,EMP_01547,2022-08-16,Contract End,Career Growth,Yes,60
+EXIT_00492,EMP_01555,2022-06-16,Better Compensation,Relocation,No,30
+EXIT_00493,EMP_01564,2021-03-28,Better Compensation,,Yes,30
+EXIT_00494,EMP_01573,2023-10-18,Contract End,Manager Issues,Yes,90
+EXIT_00495,EMP_01575,2024-07-13,Contract End,Work-Life Balance,Yes,30
+EXIT_00496,EMP_01578,2022-08-26,Manager Issues,,No,90
+EXIT_00497,EMP_01581,2025-10-10,Contract End,Career Growth,No,30
+EXIT_00498,EMP_01583,2025-11-06,Retirement,,Yes,45
+EXIT_00499,EMP_01586,2022-10-07,Retirement,,Yes,45
+EXIT_00500,EMP_01588,2022-12-15,Better Compensation,,Yes,15
+EXIT_00501,EMP_01592,2022-11-09,Contract End,Higher Studies,Yes,30
+EXIT_00502,EMP_01600,2022-06-15,Career Growth,Academic Workload,Yes,30
+EXIT_00503,EMP_01602,2022-11-21,Manager Issues,Better Compensation,No,15
+EXIT_00504,EMP_01604,2023-10-18,Higher Studies,Retirement,Yes,45
+EXIT_00505,EMP_01605,2024-04-08,Contract End,,No,30
+EXIT_00506,EMP_01606,2025-05-11,Higher Studies,Manager Issues,Yes,15
+EXIT_00507,EMP_01610,2021-08-16,Academic Workload,,No,30
+EXIT_00508,EMP_01611,2025-12-02,Contract End,,No,30
+EXIT_00509,EMP_01614,2024-01-18,Career Growth,Contract End,Yes,30
+EXIT_00510,EMP_01615,2025-11-20,Academic Workload,Personal Reasons,Yes,45
+EXIT_00511,EMP_01624,2025-07-21,Career Growth,Contract End,Yes,30
+EXIT_00512,EMP_01628,2021-08-20,Higher Studies,Relocation,Yes,30
+EXIT_00513,EMP_01630,2025-05-20,Contract End,,Yes,60
+EXIT_00514,EMP_01631,2025-09-06,Relocation,,Yes,45
+EXIT_00515,EMP_01632,2022-09-21,Retirement,Contract End,Yes,30
+EXIT_00516,EMP_01637,2022-01-10,Contract End,,No,15
+EXIT_00517,EMP_01638,2023-08-04,Higher Studies,,Yes,60
+EXIT_00518,EMP_01642,2024-08-25,Academic Workload,Personal Reasons,Yes,30
+EXIT_00519,EMP_01645,2021-11-29,Manager Issues,Academic Workload,No,90
+EXIT_00520,EMP_01646,2025-10-21,Better Compensation,Academic Workload,No,30
+EXIT_00521,EMP_01649,2023-06-14,Career Growth,,Yes,45
+EXIT_00522,EMP_01654,2025-06-07,Contract End,Personal Reasons,Yes,60
+EXIT_00523,EMP_01656,2023-08-27,Career Growth,,Yes,30
+EXIT_00524,EMP_01657,2025-10-26,Better Compensation,Career Growth,Yes,30
+EXIT_00525,EMP_01659,2023-11-07,Retirement,Work-Life Balance,No,30
+EXIT_00526,EMP_01664,2025-08-06,Better Compensation,Academic Workload,Yes,30
+EXIT_00527,EMP_01673,2021-11-03,Academic Workload,Retirement,No,60
+EXIT_00528,EMP_01675,2024-12-04,Work-Life Balance,Personal Reasons,No,60
+EXIT_00529,EMP_01676,2025-06-08,Better Compensation,,No,30
+EXIT_00530,EMP_01678,2023-07-12,Higher Studies,,No,90
+EXIT_00531,EMP_01679,2024-12-02,Academic Workload,Manager Issues,No,60
+EXIT_00532,EMP_01687,2023-06-03,Higher Studies,Manager Issues,Yes,60
+EXIT_00533,EMP_01705,2022-08-12,Higher Studies,Career Growth,Yes,90
+EXIT_00534,EMP_01707,2024-08-12,Relocation,Academic Workload,Yes,30
+EXIT_00535,EMP_01712,2025-12-18,Retirement,Relocation,Yes,15
+EXIT_00536,EMP_01716,2025-12-27,Relocation,Higher Studies,Yes,45
+EXIT_00537,EMP_01721,2023-08-13,Academic Workload,,No,45
+EXIT_00538,EMP_01732,2023-08-27,Relocation,Academic Workload,Yes,30
+EXIT_00539,EMP_01736,2024-07-10,Academic Workload,Relocation,No,30
+EXIT_00540,EMP_01740,2021-08-01,Relocation,Work-Life Balance,Yes,30
+EXIT_00541,EMP_01745,2024-08-24,Work-Life Balance,,Yes,45
+EXIT_00542,EMP_01749,2025-04-09,Retirement,Higher Studies,Yes,45
+EXIT_00543,EMP_01750,2022-10-21,Academic Workload,Work-Life Balance,Yes,60
+EXIT_00544,EMP_01753,2025-01-17,Academic Workload,Work-Life Balance,No,60
+EXIT_00545,EMP_01758,2023-12-08,Academic Workload,Career Growth,No,30
+EXIT_00546,EMP_01768,2023-08-01,Work-Life Balance,Career Growth,No,15
+EXIT_00547,EMP_01769,2021-08-22,Manager Issues,Relocation,Yes,30
+EXIT_00548,EMP_01773,2024-09-19,Career Growth,Better Compensation,Yes,45
+EXIT_00549,EMP_01774,2022-08-03,Better Compensation,,Yes,60
+EXIT_00550,EMP_01776,2025-07-10,Contract End,Work-Life Balance,No,60
+EXIT_00551,EMP_01778,2021-08-06,Career Growth,,Yes,30
+EXIT_00552,EMP_01781,2025-05-18,Academic Workload,Work-Life Balance,No,30
+EXIT_00553,EMP_01785,2022-10-16,Work-Life Balance,Higher Studies,Yes,15
+EXIT_00554,EMP_01793,2022-07-23,Career Growth,,Yes,30
+EXIT_00555,EMP_01797,2021-06-22,Work-Life Balance,Higher Studies,Yes,45
+EXIT_00556,EMP_01798,2021-08-14,Contract End,Career Growth,Yes,15
+EXIT_00557,EMP_01801,2023-02-21,Better Compensation,,No,90
+EXIT_00558,EMP_01804,2023-09-04,Retirement,Relocation,Yes,30
+EXIT_00559,EMP_01813,2022-08-01,Better Compensation,Relocation,No,60
+EXIT_00560,EMP_01814,2025-12-24,Contract End,Higher Studies,Yes,45
+EXIT_00561,EMP_01816,2023-07-28,Higher Studies,,No,45
+EXIT_00562,EMP_01817,2023-12-28,Contract End,Manager Issues,Yes,30
+EXIT_00563,EMP_01822,2023-01-11,Contract End,,Yes,45
+EXIT_00564,EMP_01823,2024-04-19,Higher Studies,,Yes,45
+EXIT_00565,EMP_01834,2022-06-11,Work-Life Balance,Career Growth,No,30
+EXIT_00566,EMP_01835,2024-08-15,Contract End,Career Growth,Yes,30
+EXIT_00567,EMP_01837,2024-06-27,Manager Issues,,No,30
+EXIT_00568,EMP_01841,2024-07-26,Higher Studies,,Yes,15
+EXIT_00569,EMP_01843,2025-08-14,Better Compensation,Personal Reasons,Yes,30
+EXIT_00570,EMP_01846,2024-12-26,Manager Issues,Better Compensation,Yes,60
+EXIT_00571,EMP_01847,2025-07-05,Contract End,Better Compensation,Yes,45
+EXIT_00572,EMP_01849,2024-05-04,Career Growth,,No,30
+EXIT_00573,EMP_01853,2025-01-20,Contract End,Career Growth,Yes,15
+EXIT_00574,EMP_01856,2025-03-06,Better Compensation,,Yes,90
+EXIT_00575,EMP_01862,2024-08-02,Contract End,Manager Issues,No,30
+EXIT_00576,EMP_01865,2024-10-05,Career Growth,Better Compensation,Yes,15
+EXIT_00577,EMP_01871,2021-01-27,Contract End,,No,90
+EXIT_00578,EMP_01874,2021-07-12,Academic Workload,,No,30
+EXIT_00579,EMP_01881,2022-07-17,Contract End,,Yes,90
+EXIT_00580,EMP_01882,2024-06-08,Better Compensation,,No,90
+EXIT_00581,EMP_01884,2023-08-22,Contract End,Relocation,Yes,15
+EXIT_00582,EMP_01891,2025-06-18,Manager Issues,Academic Workload,No,30
+EXIT_00583,EMP_01892,2023-07-17,Career Growth,Manager Issues,Yes,30
+EXIT_00584,EMP_01893,2024-12-17,Better Compensation,,No,30
+EXIT_00585,EMP_01896,2024-06-02,Career Growth,,Yes,15
+EXIT_00586,EMP_01897,2021-07-05,Relocation,,Yes,30
+EXIT_00587,EMP_01901,2023-12-17,Work-Life Balance,,Yes,30
+EXIT_00588,EMP_01902,2021-06-06,Relocation,Academic Workload,Yes,45
+EXIT_00589,EMP_01904,2025-04-27,Career Growth,Personal Reasons,No,30
+EXIT_00590,EMP_01905,2023-06-17,Academic Workload,Career Growth,No,90
+EXIT_00591,EMP_01906,2025-06-14,Relocation,Personal Reasons,Yes,30
+EXIT_00592,EMP_01907,2025-11-20,Academic Workload,Contract End,No,30
+EXIT_00593,EMP_01910,2022-11-26,Academic Workload,,Yes,60
+EXIT_00594,EMP_01917,2022-09-10,Higher Studies,Contract End,No,30
+EXIT_00595,EMP_01920,2023-07-21,Better Compensation,Contract End,Yes,30
+EXIT_00596,EMP_01924,2023-07-25,Higher Studies,Relocation,No,60
+EXIT_00597,EMP_01926,2023-01-17,Academic Workload,Better Compensation,No,90
+EXIT_00598,EMP_01934,2023-08-02,Higher Studies,,Yes,60
+EXIT_00599,EMP_01936,2021-01-18,Relocation,,Yes,45
+EXIT_00600,EMP_01941,2021-12-22,Better Compensation,Relocation,Yes,30
+EXIT_00601,EMP_01944,2025-12-03,Contract End,Better Compensation,Yes,45
+EXIT_00602,EMP_01946,2024-09-16,Higher Studies,,Yes,60
+EXIT_00603,EMP_01949,2024-10-28,Relocation,,No,30
+EXIT_00604,EMP_01950,2025-03-04,Contract End,Academic Workload,No,45
+EXIT_00605,EMP_01951,2024-06-01,Academic Workload,,No,45
+EXIT_00606,EMP_01953,2025-12-20,Career Growth,,Yes,45
+EXIT_00607,EMP_01963,2021-06-20,Academic Workload,Retirement,Yes,30
+EXIT_00608,EMP_01964,2025-11-22,Work-Life Balance,,No,45
+EXIT_00609,EMP_01967,2024-10-04,Retirement,Career Growth,Yes,45
+EXIT_00610,EMP_01973,2024-10-15,Academic Workload,Career Growth,No,30
+EXIT_00611,EMP_01976,2025-11-19,Retirement,Personal Reasons,Yes,30
+EXIT_00612,EMP_01978,2023-06-14,Contract End,,Yes,60
+EXIT_00613,EMP_01980,2023-10-29,Better Compensation,Academic Workload,Yes,30
+EXIT_00614,EMP_01981,2023-10-24,Contract End,Higher Studies,Yes,60
+EXIT_00615,EMP_01982,2021-12-25,Contract End,,Yes,60
+EXIT_00616,EMP_01986,2021-07-11,Better Compensation,,Yes,45
+EXIT_00617,EMP_01987,2023-07-17,Relocation,,Yes,30
+EXIT_00618,EMP_01992,2023-12-05,Career Growth,,Yes,15
+EXIT_00619,EMP_01995,2025-03-20,Retirement,Personal Reasons,Yes,15
+EXIT_00620,EMP_01999,2023-02-25,Academic Workload,Retirement,No,30
+EXIT_00621,EMP_02000,2025-12-03,Retirement,Work-Life Balance,No,60
+EXIT_00622,EMP_02003,2023-12-06,Better Compensation,Contract End,Yes,30
+EXIT_00623,EMP_02005,2021-06-27,Career Growth,Higher Studies,No,30
+EXIT_00624,EMP_02014,2025-12-15,Better Compensation,Career Growth,Yes,30
+EXIT_00625,EMP_02016,2025-08-06,Career Growth,Higher Studies,Yes,45
+EXIT_00626,EMP_02018,2021-03-04,Contract End,Relocation,No,45
+EXIT_00627,EMP_02028,2023-06-21,Work-Life Balance,,Yes,30
+EXIT_00628,EMP_02034,2022-07-27,Academic Workload,Higher Studies,Yes,30
+EXIT_00629,EMP_02037,2025-01-03,Academic Workload,Career Growth,No,60
+EXIT_00630,EMP_02039,2021-12-22,Manager Issues,Career Growth,No,15
+EXIT_00631,EMP_02040,2022-07-28,Higher Studies,Academic Workload,Yes,30
+EXIT_00632,EMP_02044,2023-06-06,Better Compensation,Higher Studies,No,30
+EXIT_00633,EMP_02046,2022-07-10,Higher Studies,Personal Reasons,No,60
+EXIT_00634,EMP_02049,2023-12-29,Retirement,Higher Studies,Yes,90
+EXIT_00635,EMP_02051,2025-03-24,Work-Life Balance,Contract End,Yes,15
+EXIT_00636,EMP_02053,2025-07-22,Work-Life Balance,Career Growth,No,30
+EXIT_00637,EMP_02058,2025-11-24,Academic Workload,,Yes,60
+EXIT_00638,EMP_02059,2023-10-06,Better Compensation,Relocation,Yes,45
+EXIT_00639,EMP_02062,2023-08-23,Contract End,,Yes,30
+EXIT_00640,EMP_02068,2024-06-05,Relocation,Contract End,Yes,90
+EXIT_00641,EMP_02070,2024-03-08,Contract End,Relocation,Yes,30
+EXIT_00642,EMP_02074,2021-11-25,Retirement,Academic Workload,Yes,30
+EXIT_00643,EMP_02080,2024-01-19,Relocation,,No,15
+EXIT_00644,EMP_02082,2024-01-10,Career Growth,Work-Life Balance,No,60
+EXIT_00645,EMP_02085,2024-06-07,Career Growth,,Yes,30
+EXIT_00646,EMP_02087,2023-01-07,Better Compensation,,Yes,30
+EXIT_00647,EMP_02088,2022-08-14,Academic Workload,Career Growth,No,30
+EXIT_00648,EMP_02089,2024-01-10,Better Compensation,Personal Reasons,Yes,60
+EXIT_00649,EMP_02090,2022-11-08,Work-Life Balance,Career Growth,Yes,60
+EXIT_00650,EMP_02091,2021-08-12,Career Growth,Academic Workload,Yes,30
+EXIT_00651,EMP_02095,2021-04-13,Higher Studies,,Yes,30
+EXIT_00652,EMP_02096,2022-01-25,Academic Workload,Better Compensation,No,90
+EXIT_00653,EMP_02110,2025-11-12,Contract End,Retirement,Yes,30
+EXIT_00654,EMP_02111,2025-11-22,Better Compensation,,Yes,30
+EXIT_00655,EMP_02120,2021-08-02,Academic Workload,,No,60
+EXIT_00656,EMP_02123,2024-09-10,Career Growth,,Yes,30
+EXIT_00657,EMP_02124,2025-12-01,Career Growth,Personal Reasons,Yes,45
+EXIT_00658,EMP_02131,2025-01-02,Better Compensation,Academic Workload,Yes,60
+EXIT_00659,EMP_02133,2022-07-24,Higher Studies,,No,30
+EXIT_00660,EMP_02134,2025-07-16,Manager Issues,Personal Reasons,No,30
+EXIT_00661,EMP_02135,2021-05-25,Academic Workload,,No,30
+EXIT_00662,EMP_02138,2024-01-26,Contract End,,Yes,30
+EXIT_00663,EMP_02142,2025-12-14,Manager Issues,Contract End,No,90
+EXIT_00664,EMP_02144,2025-08-09,Academic Workload,,No,30
+EXIT_00665,EMP_02145,2024-06-24,Better Compensation,Academic Workload,Yes,45
+EXIT_00666,EMP_02149,2023-05-24,Retirement,Career Growth,No,30
+EXIT_00667,EMP_02154,2022-12-24,Better Compensation,Retirement,Yes,30
+EXIT_00668,EMP_02156,2025-06-20,Manager Issues,Relocation,No,60
+EXIT_00669,EMP_02157,2025-06-11,Academic Workload,Better Compensation,No,60
+EXIT_00670,EMP_02160,2022-01-05,Career Growth,Relocation,Yes,30
+EXIT_00671,EMP_02165,2024-10-12,Better Compensation,Personal Reasons,Yes,90
+EXIT_00672,EMP_02167,2024-07-13,Better Compensation,,Yes,30
+EXIT_00673,EMP_02168,2025-09-26,Higher Studies,Retirement,Yes,30
+EXIT_00674,EMP_02170,2025-01-29,Academic Workload,Contract End,No,45
+EXIT_00675,EMP_02173,2023-08-05,Relocation,,Yes,60
+EXIT_00676,EMP_02178,2025-02-16,Manager Issues,Career Growth,No,30
+EXIT_00677,EMP_02180,2022-07-06,Academic Workload,Contract End,No,30
+EXIT_00678,EMP_02182,2025-08-27,Manager Issues,Relocation,No,60
+EXIT_00679,EMP_02184,2025-03-08,Manager Issues,,Yes,15
+EXIT_00680,EMP_02188,2022-07-21,Relocation,Career Growth,Yes,30
+EXIT_00681,EMP_02190,2024-12-27,Career Growth,,Yes,30
+EXIT_00682,EMP_02194,2023-12-06,Manager Issues,,No,45
+EXIT_00683,EMP_02199,2022-01-19,Retirement,,Yes,60
+EXIT_00684,EMP_02201,2024-08-24,Better Compensation,Higher Studies,Yes,30
+EXIT_00685,EMP_02206,2023-06-25,Higher Studies,Career Growth,Yes,30
+EXIT_00686,EMP_02214,2025-01-20,Better Compensation,Personal Reasons,No,30
+EXIT_00687,EMP_02219,2025-01-07,Academic Workload,Personal Reasons,No,90
+EXIT_00688,EMP_02224,2022-12-01,Better Compensation,Manager Issues,No,15
+EXIT_00689,EMP_02227,2023-06-20,Work-Life Balance,Career Growth,Yes,30
+EXIT_00690,EMP_02229,2023-08-19,Higher Studies,Work-Life Balance,Yes,30
+EXIT_00691,EMP_02232,2023-01-16,Career Growth,Academic Workload,Yes,60
+EXIT_00692,EMP_02233,2024-04-06,Retirement,Manager Issues,Yes,15
+EXIT_00693,EMP_02236,2024-07-03,Contract End,,No,60
+EXIT_00694,EMP_02237,2025-07-07,Retirement,Academic Workload,Yes,30
+EXIT_00695,EMP_02238,2025-06-26,Manager Issues,Work-Life Balance,No,30
+EXIT_00696,EMP_02247,2024-07-08,Academic Workload,,No,15
+EXIT_00697,EMP_02249,2025-08-17,Higher Studies,Manager Issues,Yes,90
+EXIT_00698,EMP_02254,2024-05-24,Career Growth,Relocation,Yes,60
+EXIT_00699,EMP_02257,2025-01-09,Academic Workload,Contract End,No,60
+EXIT_00700,EMP_02259,2025-05-11,Contract End,Better Compensation,Yes,30
+EXIT_00701,EMP_02261,2023-08-22,Academic Workload,Career Growth,No,45
+EXIT_00702,EMP_02263,2025-01-18,Manager Issues,Better Compensation,No,45
+EXIT_00703,EMP_02265,2023-01-18,Contract End,Manager Issues,Yes,30
+EXIT_00704,EMP_02266,2025-08-11,Contract End,,Yes,15
+EXIT_00705,EMP_02270,2021-11-25,Manager Issues,,No,60
+EXIT_00706,EMP_02272,2024-10-30,Contract End,,No,30
+EXIT_00707,EMP_02276,2023-09-21,Better Compensation,Retirement,Yes,30
+EXIT_00708,EMP_02280,2025-07-24,Manager Issues,,No,45
+EXIT_00709,EMP_02281,2021-01-24,Manager Issues,Contract End,No,60
+EXIT_00710,EMP_02284,2024-06-04,Better Compensation,,No,60
+EXIT_00711,EMP_02289,2023-04-04,Relocation,Higher Studies,Yes,45
+EXIT_00712,EMP_02291,2023-07-18,Better Compensation,,Yes,30
+EXIT_00713,EMP_02292,2025-12-25,Higher Studies,Better Compensation,Yes,30
+EXIT_00714,EMP_02294,2021-10-04,Retirement,,Yes,30
+EXIT_00715,EMP_02297,2022-09-14,Career Growth,Personal Reasons,Yes,60
+EXIT_00716,EMP_02300,2024-06-26,Manager Issues,Retirement,No,30
+EXIT_00717,EMP_02301,2025-06-01,Higher Studies,Academic Workload,No,90
+EXIT_00718,EMP_02302,2025-08-25,Retirement,,Yes,60
+EXIT_00719,EMP_02304,2025-06-08,Relocation,,Yes,45
+EXIT_00720,EMP_02305,2023-11-22,Work-Life Balance,Manager Issues,No,15
+EXIT_00721,EMP_02309,2023-01-18,Work-Life Balance,,Yes,15
+EXIT_00722,EMP_02310,2023-08-12,Contract End,,Yes,90
+EXIT_00723,EMP_02311,2025-06-14,Better Compensation,,No,45
+EXIT_00724,EMP_02314,2025-02-20,Retirement,,No,60
+EXIT_00725,EMP_02316,2025-07-27,Career Growth,,Yes,30
+EXIT_00726,EMP_02319,2025-07-13,Better Compensation,Academic Workload,Yes,30
+EXIT_00727,EMP_02320,2022-07-25,Work-Life Balance,Academic Workload,No,45
+EXIT_00728,EMP_02321,2024-11-29,Academic Workload,,No,45
+EXIT_00729,EMP_02329,2021-12-08,Work-Life Balance,Retirement,Yes,30
+EXIT_00730,EMP_02333,2021-12-08,Work-Life Balance,Retirement,Yes,45
+EXIT_00731,EMP_02334,2021-01-22,Higher Studies,Retirement,No,30
+EXIT_00732,EMP_02337,2021-05-28,Higher Studies,,Yes,90
+EXIT_00733,EMP_02342,2024-01-17,Work-Life Balance,,No,90
+EXIT_00734,EMP_02346,2022-11-25,Retirement,Contract End,No,90
+EXIT_00735,EMP_02347,2025-11-20,Relocation,Manager Issues,Yes,45
+EXIT_00736,EMP_02350,2025-12-12,Work-Life Balance,Personal Reasons,Yes,30
+EXIT_00737,EMP_02353,2023-06-28,Career Growth,,No,90
+EXIT_00738,EMP_02355,2023-11-25,Work-Life Balance,Contract End,Yes,30
+EXIT_00739,EMP_02358,2021-11-16,Relocation,Manager Issues,Yes,30
+EXIT_00740,EMP_02359,2025-06-21,Manager Issues,,No,45
+EXIT_00741,EMP_02360,2025-01-22,Contract End,Career Growth,Yes,15
+EXIT_00742,EMP_02363,2024-12-06,Better Compensation,Personal Reasons,Yes,60
+EXIT_00743,EMP_02370,2025-07-20,Relocation,Better Compensation,Yes,60
+EXIT_00744,EMP_02371,2025-12-08,Contract End,,Yes,30
+EXIT_00745,EMP_02372,2021-04-05,Retirement,,Yes,60
+EXIT_00746,EMP_02373,2024-05-23,Relocation,,Yes,60
+EXIT_00747,EMP_02374,2025-12-27,Manager Issues,,Yes,30
+EXIT_00748,EMP_02375,2025-09-26,Higher Studies,Personal Reasons,Yes,15
+EXIT_00749,EMP_02376,2025-02-25,Academic Workload,Manager Issues,No,30
+EXIT_00750,EMP_02378,2023-04-13,Academic Workload,Manager Issues,No,15
+EXIT_00751,EMP_02379,2025-12-16,Higher Studies,Personal Reasons,No,60
+EXIT_00752,EMP_02380,2025-09-16,Higher Studies,Better Compensation,Yes,30
+EXIT_00753,EMP_02381,2022-07-08,Career Growth,Better Compensation,Yes,45
+EXIT_00754,EMP_02382,2025-08-21,Relocation,,Yes,30
+EXIT_00755,EMP_02390,2025-11-23,Contract End,Personal Reasons,Yes,45
+EXIT_00756,EMP_02392,2021-08-14,Work-Life Balance,Relocation,No,60
+EXIT_00757,EMP_02393,2024-12-20,Better Compensation,,Yes,15
+EXIT_00758,EMP_02395,2023-11-15,Retirement,,No,60
+EXIT_00759,EMP_02397,2025-11-08,Manager Issues,Retirement,No,30
+EXIT_00760,EMP_02398,2022-12-11,Relocation,Better Compensation,Yes,90
+EXIT_00761,EMP_02399,2021-06-22,Manager Issues,,No,45
+EXIT_00762,EMP_02400,2021-11-01,Career Growth,Personal Reasons,No,45
+EXIT_00763,EMP_02401,2022-07-01,Contract End,Retirement,No,45
+EXIT_00764,EMP_02406,2024-09-01,Relocation,Contract End,Yes,60
+EXIT_00765,EMP_02409,2022-01-03,Better Compensation,,Yes,15
+EXIT_00766,EMP_02413,2024-08-18,Manager Issues,,No,60
+EXIT_00767,EMP_02415,2021-04-12,Relocation,Better Compensation,Yes,60
+EXIT_00768,EMP_02417,2021-08-20,Contract End,Retirement,No,30
+EXIT_00769,EMP_02418,2025-01-21,Better Compensation,Career Growth,No,15
+EXIT_00770,EMP_02425,2025-06-28,Contract End,Retirement,Yes,15
+EXIT_00771,EMP_02430,2023-08-08,Contract End,Work-Life Balance,Yes,30
+EXIT_00772,EMP_02434,2024-06-04,Contract End,Higher Studies,Yes,60
+EXIT_00773,EMP_02438,2022-03-21,Academic Workload,Relocation,Yes,30
+EXIT_00774,EMP_02447,2022-04-24,Retirement,Work-Life Balance,Yes,30
+EXIT_00775,EMP_02449,2024-05-28,Retirement,Higher Studies,No,30
+EXIT_00776,EMP_02450,2025-08-11,Retirement,,Yes,30
+EXIT_00777,EMP_02452,2025-12-09,Work-Life Balance,Career Growth,Yes,30
+EXIT_00778,EMP_02455,2022-09-09,Higher Studies,Work-Life Balance,No,30
+EXIT_00779,EMP_02462,2025-07-14,Retirement,,Yes,45
+EXIT_00780,EMP_02465,2021-12-05,Academic Workload,,No,60
+EXIT_00781,EMP_02466,2022-10-11,Relocation,Academic Workload,Yes,30
+EXIT_00782,EMP_02470,2024-08-23,Better Compensation,Work-Life Balance,Yes,45
+EXIT_00783,EMP_02477,2025-11-10,Retirement,,No,90
+EXIT_00784,EMP_02483,2022-03-15,Manager Issues,,Yes,60
+EXIT_00785,EMP_02485,2025-06-08,Retirement,Career Growth,No,45
+EXIT_00786,EMP_02487,2025-07-17,Retirement,Contract End,No,30
+EXIT_00787,EMP_02488,2025-05-21,Academic Workload,,No,15
+EXIT_00788,EMP_02501,2024-12-12,Higher Studies,Contract End,Yes,30
+EXIT_00789,EMP_02505,2021-01-22,Work-Life Balance,,No,30
+EXIT_00790,EMP_02506,2021-01-25,Academic Workload,Higher Studies,No,90
+EXIT_00791,EMP_02509,2025-12-09,Contract End,Better Compensation,No,60
+EXIT_00792,EMP_02512,2025-01-28,Manager Issues,Contract End,No,60
+EXIT_00793,EMP_02513,2023-02-18,Retirement,Higher Studies,No,45
+EXIT_00794,EMP_02515,2021-02-23,Higher Studies,,Yes,60
+EXIT_00795,EMP_02516,2025-10-24,Academic Workload,,No,90
+EXIT_00796,EMP_02517,2025-10-14,Better Compensation,Work-Life Balance,No,15
+EXIT_00797,EMP_02520,2021-09-25,Retirement,,Yes,15
+EXIT_00798,EMP_02526,2025-06-19,Contract End,,No,60
+EXIT_00799,EMP_02531,2024-01-14,Manager Issues,Career Growth,No,90
+EXIT_00800,EMP_02532,2021-07-04,Higher Studies,Retirement,Yes,30
+EXIT_00801,EMP_02539,2022-01-02,Career Growth,Higher Studies,Yes,15
+EXIT_00802,EMP_02540,2025-03-17,Better Compensation,Personal Reasons,Yes,15
+EXIT_00803,EMP_02541,2024-12-14,Work-Life Balance,Contract End,No,90
+EXIT_00804,EMP_02542,2025-08-11,Contract End,Higher Studies,Yes,30
+EXIT_00805,EMP_02548,2025-09-30,Better Compensation,,Yes,90
+EXIT_00806,EMP_02553,2021-10-02,Contract End,Better Compensation,Yes,30
+EXIT_00807,EMP_02555,2024-12-24,Career Growth,Retirement,No,30
+EXIT_00808,EMP_02556,2025-08-12,Manager Issues,Personal Reasons,No,30
+EXIT_00809,EMP_02557,2022-09-20,Work-Life Balance,,Yes,30
+EXIT_00810,EMP_02558,2025-12-06,Work-Life Balance,Academic Workload,No,45
+EXIT_00811,EMP_02561,2021-08-09,Contract End,,Yes,30
+EXIT_00812,EMP_02576,2021-06-22,Higher Studies,,No,30
+EXIT_00813,EMP_02583,2025-07-01,Work-Life Balance,,No,30
+EXIT_00814,EMP_02586,2023-08-23,Retirement,Work-Life Balance,Yes,45
+EXIT_00815,EMP_02592,2023-06-05,Better Compensation,Manager Issues,Yes,30
+EXIT_00816,EMP_02603,2025-01-26,Work-Life Balance,Better Compensation,Yes,45
+EXIT_00817,EMP_02606,2023-07-19,Work-Life Balance,Academic Workload,Yes,60
+EXIT_00818,EMP_02608,2025-09-26,Retirement,Better Compensation,Yes,45
+EXIT_00819,EMP_02609,2023-12-08,Relocation,Academic Workload,No,30
+EXIT_00820,EMP_02611,2024-07-07,Academic Workload,,No,60
+EXIT_00821,EMP_02615,2025-02-10,Academic Workload,Better Compensation,No,30
+EXIT_00822,EMP_02616,2024-10-23,Retirement,Better Compensation,No,30
+EXIT_00823,EMP_02620,2021-12-24,Relocation,Academic Workload,Yes,30
+EXIT_00824,EMP_02622,2023-11-19,Higher Studies,,Yes,60
+EXIT_00825,EMP_02629,2022-02-07,Retirement,Contract End,Yes,30
+EXIT_00826,EMP_02633,2024-12-04,Higher Studies,Personal Reasons,No,60
+EXIT_00827,EMP_02635,2024-01-21,Contract End,Higher Studies,Yes,45
+EXIT_00828,EMP_02636,2022-11-19,Retirement,,Yes,30
+EXIT_00829,EMP_02640,2024-12-24,Higher Studies,,No,15
+EXIT_00830,EMP_02641,2023-05-23,Better Compensation,Manager Issues,No,90
+EXIT_00831,EMP_02645,2025-08-02,Relocation,Higher Studies,Yes,30
+EXIT_00832,EMP_02650,2022-10-20,Better Compensation,Relocation,Yes,45
+EXIT_00833,EMP_02651,2021-05-02,Higher Studies,Relocation,No,60
+EXIT_00834,EMP_02652,2025-06-17,Higher Studies,Better Compensation,Yes,90
+EXIT_00835,EMP_02663,2023-10-01,Manager Issues,,No,60
+EXIT_00836,EMP_02666,2022-08-07,Contract End,Retirement,Yes,30
+EXIT_00837,EMP_02667,2021-08-01,Academic Workload,Higher Studies,No,30
+EXIT_00838,EMP_02668,2024-01-20,Manager Issues,,No,60
+EXIT_00839,EMP_02669,2021-06-04,Manager Issues,Better Compensation,No,45
+EXIT_00840,EMP_02673,2025-10-04,Better Compensation,,Yes,30
+EXIT_00841,EMP_02678,2024-09-12,Better Compensation,,Yes,15
+EXIT_00842,EMP_02679,2025-08-25,Relocation,Higher Studies,No,30
+EXIT_00843,EMP_02684,2025-01-18,Academic Workload,Personal Reasons,Yes,30
+EXIT_00844,EMP_02687,2025-01-20,Contract End,Manager Issues,Yes,30
+EXIT_00845,EMP_02693,2023-07-08,Manager Issues,Academic Workload,Yes,60
+EXIT_00846,EMP_02694,2022-04-17,Career Growth,,Yes,60
+EXIT_00847,EMP_02695,2021-01-10,Academic Workload,Career Growth,No,30
+EXIT_00848,EMP_02697,2025-08-28,Academic Workload,Work-Life Balance,No,30
+EXIT_00849,EMP_02699,2021-07-07,Manager Issues,,No,60
+EXIT_00850,EMP_02700,2025-06-06,Better Compensation,Manager Issues,Yes,45
+EXIT_00851,EMP_02709,2023-08-22,Higher Studies,Work-Life Balance,Yes,30
+EXIT_00852,EMP_02711,2022-07-02,Academic Workload,Contract End,No,60
+EXIT_00853,EMP_02722,2025-12-20,Academic Workload,Personal Reasons,Yes,30
+EXIT_00854,EMP_02725,2025-11-01,Contract End,Retirement,Yes,30
+EXIT_00855,EMP_02726,2023-01-09,Manager Issues,Academic Workload,No,45
+EXIT_00856,EMP_02731,2022-07-07,Academic Workload,,Yes,60
+EXIT_00857,EMP_02733,2024-08-27,Better Compensation,Work-Life Balance,Yes,45
+EXIT_00858,EMP_02736,2025-03-31,Career Growth,Personal Reasons,No,30
+EXIT_00859,EMP_02737,2024-12-19,Academic Workload,,No,15
+EXIT_00860,EMP_02739,2025-09-04,Higher Studies,,Yes,30
+EXIT_00861,EMP_02744,2024-02-28,Relocation,Retirement,Yes,30
+EXIT_00862,EMP_02745,2025-10-05,Manager Issues,,No,30
+EXIT_00863,EMP_02747,2025-06-23,Retirement,Career Growth,No,30
+EXIT_00864,EMP_02751,2023-07-19,Contract End,Relocation,Yes,60
+EXIT_00865,EMP_02753,2023-12-05,Manager Issues,Contract End,No,30
+EXIT_00866,EMP_02760,2025-05-26,Higher Studies,Academic Workload,Yes,30
+EXIT_00867,EMP_02762,2024-08-10,Better Compensation,Work-Life Balance,Yes,60
+EXIT_00868,EMP_02764,2023-06-02,Work-Life Balance,,Yes,60
+EXIT_00869,EMP_02765,2022-12-09,Academic Workload,Work-Life Balance,No,30
+EXIT_00870,EMP_02768,2025-07-11,Better Compensation,Higher Studies,No,60
+EXIT_00871,EMP_02776,2021-06-22,Contract End,,Yes,15
+EXIT_00872,EMP_02779,2025-07-27,Manager Issues,Retirement,No,45
+EXIT_00873,EMP_02781,2024-09-28,Academic Workload,,No,30
+EXIT_00874,EMP_02782,2023-01-03,Better Compensation,Academic Workload,Yes,30
+EXIT_00875,EMP_02784,2023-01-11,Career Growth,,Yes,30
+EXIT_00876,EMP_02792,2024-12-22,Career Growth,Retirement,No,30
+EXIT_00877,EMP_02794,2024-06-28,Career Growth,Work-Life Balance,No,30
+EXIT_00878,EMP_02797,2021-08-24,Contract End,Manager Issues,Yes,30
+EXIT_00879,EMP_02799,2025-11-18,Better Compensation,Higher Studies,No,30
+EXIT_00880,EMP_02801,2023-07-21,Relocation,Retirement,Yes,45
+EXIT_00881,EMP_02807,2025-10-03,Manager Issues,Higher Studies,Yes,60
+EXIT_00882,EMP_02810,2023-09-04,Relocation,Manager Issues,No,30
+EXIT_00883,EMP_02813,2025-08-27,Contract End,Career Growth,No,45
+EXIT_00884,EMP_02818,2025-07-13,Manager Issues,Retirement,No,30
+EXIT_00885,EMP_02822,2025-07-05,Better Compensation,,Yes,30
+EXIT_00886,EMP_02828,2022-08-17,Higher Studies,Contract End,No,60
+EXIT_00887,EMP_02830,2021-06-18,Relocation,,Yes,30
+EXIT_00888,EMP_02836,2025-10-22,Relocation,,No,30
+EXIT_00889,EMP_02837,2023-04-26,Academic Workload,Work-Life Balance,No,30
+EXIT_00890,EMP_02841,2023-01-11,Better Compensation,Career Growth,Yes,15
+EXIT_00891,EMP_02843,2022-12-27,Higher Studies,,Yes,60
+EXIT_00892,EMP_02844,2022-06-19,Academic Workload,Manager Issues,No,45
+EXIT_00893,EMP_02846,2022-06-10,Better Compensation,Work-Life Balance,Yes,45
+EXIT_00894,EMP_02854,2025-08-22,Academic Workload,,No,30
+EXIT_00895,EMP_02855,2024-12-14,Better Compensation,Manager Issues,No,30
+EXIT_00896,EMP_02861,2025-07-25,Career Growth,Higher Studies,Yes,60
+EXIT_00897,EMP_02863,2023-10-26,Retirement,Career Growth,Yes,30
+EXIT_00898,EMP_02864,2022-07-01,Academic Workload,,No,30
+EXIT_00899,EMP_02865,2023-03-07,Work-Life Balance,Higher Studies,Yes,45
+EXIT_00900,EMP_02869,2023-01-07,Manager Issues,Relocation,No,60
+EXIT_00901,EMP_02871,2024-08-25,Better Compensation,Higher Studies,Yes,45
+EXIT_00902,EMP_02873,2023-06-18,Manager Issues,,No,60
+EXIT_00903,EMP_02874,2024-06-28,Contract End,Retirement,Yes,30
+EXIT_00904,EMP_02877,2023-08-12,Better Compensation,Manager Issues,Yes,30
+EXIT_00905,EMP_02881,2023-02-18,Higher Studies,,Yes,30
+EXIT_00906,EMP_02893,2022-08-04,Relocation,,No,60
+EXIT_00907,EMP_02895,2022-08-12,Better Compensation,,No,90
+EXIT_00908,EMP_02901,2025-07-02,Academic Workload,Contract End,Yes,90
+EXIT_00909,EMP_02902,2022-09-22,Manager Issues,,No,60
+EXIT_00910,EMP_02904,2025-08-15,Retirement,,Yes,45
+EXIT_00911,EMP_02905,2025-04-14,Manager Issues,Personal Reasons,No,45
+EXIT_00912,EMP_02906,2022-07-19,Academic Workload,Career Growth,No,60
+EXIT_00913,EMP_02910,2022-12-11,Academic Workload,Contract End,No,30
+EXIT_00914,EMP_02911,2024-01-05,Career Growth,Academic Workload,Yes,45
+EXIT_00915,EMP_02917,2024-07-18,Better Compensation,Relocation,No,30
+EXIT_00916,EMP_02918,2023-04-21,Academic Workload,,Yes,45
+EXIT_00917,EMP_02920,2025-03-09,Better Compensation,Personal Reasons,Yes,30
+EXIT_00918,EMP_02921,2024-07-26,Relocation,Retirement,Yes,60
+EXIT_00919,EMP_02928,2023-11-18,Manager Issues,Contract End,No,15
+EXIT_00920,EMP_02933,2021-07-04,Manager Issues,,No,30
+EXIT_00921,EMP_02939,2023-08-24,Higher Studies,Personal Reasons,No,60
+EXIT_00922,EMP_02942,2021-07-14,Better Compensation,,No,15
+EXIT_00923,EMP_02945,2025-01-10,Manager Issues,Work-Life Balance,Yes,30
+EXIT_00924,EMP_02946,2025-07-04,Higher Studies,Relocation,No,30
+EXIT_00925,EMP_02947,2024-07-13,Academic Workload,Higher Studies,No,30
+EXIT_00926,EMP_02949,2023-08-18,Higher Studies,,Yes,30
+EXIT_00927,EMP_02950,2025-10-04,Academic Workload,Higher Studies,No,15
+EXIT_00928,EMP_02955,2022-01-15,Higher Studies,Retirement,Yes,30
+EXIT_00929,EMP_02963,2022-03-03,Career Growth,,Yes,30
+EXIT_00930,EMP_02968,2023-08-13,Career Growth,,Yes,60
+EXIT_00931,EMP_02969,2021-11-18,Academic Workload,,Yes,30
+EXIT_00932,EMP_02973,2025-12-01,Work-Life Balance,Manager Issues,Yes,60
+EXIT_00933,EMP_02976,2025-10-28,Manager Issues,Academic Workload,No,15
+EXIT_00934,EMP_02977,2024-10-14,Relocation,Manager Issues,Yes,60
+EXIT_00935,EMP_02978,2025-07-04,Relocation,,Yes,15
+EXIT_00936,EMP_02980,2023-09-24,Relocation,Personal Reasons,Yes,30
+EXIT_00937,EMP_02981,2021-06-07,Academic Workload,Manager Issues,No,60
+EXIT_00938,EMP_02990,2021-01-04,Academic Workload,,No,30
+EXIT_00939,EMP_02991,2023-02-14,Work-Life Balance,,Yes,15
+EXIT_00940,EMP_02993,2022-09-17,Better Compensation,,Yes,30
+EXIT_00941,EMP_02996,2023-11-04,Retirement,Career Growth,No,90
+EXIT_00942,EMP_03006,2024-12-02,Academic Workload,Work-Life Balance,Yes,30
+EXIT_00943,EMP_03018,2023-01-16,Higher Studies,Academic Workload,No,60
+EXIT_00944,EMP_03022,2022-06-12,Work-Life Balance,Relocation,No,30
+EXIT_00945,EMP_03024,2021-08-03,Contract End,,Yes,30
+EXIT_00946,EMP_03027,2024-07-03,Better Compensation,Contract End,Yes,45
+EXIT_00947,EMP_03029,2025-01-05,Contract End,Better Compensation,No,45
+EXIT_00948,EMP_03032,2025-07-04,Work-Life Balance,Contract End,No,60
+EXIT_00949,EMP_03034,2024-04-07,Academic Workload,Higher Studies,No,15
+EXIT_00950,EMP_03039,2024-12-21,Academic Workload,Manager Issues,No,30
+EXIT_00951,EMP_03044,2021-06-19,Relocation,Higher Studies,Yes,45
+EXIT_00952,EMP_03046,2022-09-28,Academic Workload,,No,30
+EXIT_00953,EMP_03050,2025-07-24,Retirement,,Yes,30
+EXIT_00954,EMP_03054,2025-06-08,Manager Issues,Relocation,No,30
+EXIT_00955,EMP_03057,2023-11-25,Contract End,Career Growth,Yes,30
+EXIT_00956,EMP_03059,2023-12-24,Contract End,Relocation,No,30
+EXIT_00957,EMP_03060,2022-07-02,Career Growth,,No,60
+EXIT_00958,EMP_03064,2023-07-26,Better Compensation,Manager Issues,No,45
+EXIT_00959,EMP_03071,2022-12-03,Academic Workload,Relocation,No,15
+EXIT_00960,EMP_03072,2024-06-14,Academic Workload,,No,30
+EXIT_00961,EMP_03076,2024-04-26,Better Compensation,Retirement,No,60
+EXIT_00962,EMP_03081,2025-12-28,Better Compensation,Retirement,Yes,30
+EXIT_00963,EMP_03082,2024-07-03,Retirement,Better Compensation,Yes,30
+EXIT_00964,EMP_03089,2025-10-04,Work-Life Balance,,Yes,60
+EXIT_00965,EMP_03091,2024-06-15,Relocation,,Yes,45
+EXIT_00966,EMP_03092,2023-04-25,Manager Issues,Career Growth,No,30
+EXIT_00967,EMP_03093,2023-07-15,Retirement,Contract End,No,60
+EXIT_00968,EMP_03098,2025-09-24,Academic Workload,,No,30
+EXIT_00969,EMP_03099,2021-12-21,Work-Life Balance,,Yes,30
+EXIT_00970,EMP_03102,2024-08-07,Higher Studies,Personal Reasons,Yes,60
+EXIT_00971,EMP_03103,2025-06-22,Retirement,Higher Studies,No,60
+EXIT_00972,EMP_03104,2021-05-08,Relocation,,Yes,30
+EXIT_00973,EMP_03106,2022-12-11,Academic Workload,,No,15
+EXIT_00974,EMP_03110,2025-09-25,Retirement,Career Growth,Yes,30
+EXIT_00975,EMP_03121,2025-08-15,Work-Life Balance,,Yes,45
+EXIT_00976,EMP_03127,2025-06-14,Relocation,Academic Workload,Yes,30
+EXIT_00977,EMP_03132,2023-08-01,Better Compensation,Relocation,Yes,60
+EXIT_00978,EMP_03133,2023-08-02,Relocation,,Yes,15
+EXIT_00979,EMP_03138,2021-06-08,Academic Workload,Work-Life Balance,No,30
+EXIT_00980,EMP_03144,2022-12-06,Better Compensation,,Yes,60
+EXIT_00981,EMP_03148,2025-06-11,Work-Life Balance,Manager Issues,No,30
+EXIT_00982,EMP_03150,2025-01-22,Better Compensation,,Yes,30
+EXIT_00983,EMP_03153,2022-10-19,Work-Life Balance,,Yes,60
+EXIT_00984,EMP_03155,2025-01-16,Contract End,Academic Workload,No,30
+EXIT_00985,EMP_03158,2025-12-24,Better Compensation,Work-Life Balance,Yes,45
+EXIT_00986,EMP_03159,2025-08-28,Work-Life Balance,,Yes,90
+EXIT_00987,EMP_03164,2023-12-10,Higher Studies,Relocation,No,30
+EXIT_00988,EMP_03165,2024-04-01,Academic Workload,,No,60
+EXIT_00989,EMP_03169,2025-09-17,Higher Studies,Relocation,Yes,60
+EXIT_00990,EMP_03173,2021-06-04,Work-Life Balance,Relocation,Yes,60
+EXIT_00991,EMP_03175,2024-06-19,Contract End,Better Compensation,Yes,45
+EXIT_00992,EMP_03177,2025-11-26,Better Compensation,,No,30
+EXIT_00993,EMP_03178,2021-01-22,Manager Issues,Personal Reasons,Yes,30
+EXIT_00994,EMP_03184,2022-03-26,Retirement,Personal Reasons,Yes,30
+EXIT_00995,EMP_03185,2023-06-06,Career Growth,Academic Workload,Yes,45
+EXIT_00996,EMP_03186,2023-04-23,Work-Life Balance,Contract End,Yes,45
+EXIT_00997,EMP_03196,2021-07-21,Contract End,Higher Studies,No,45
+EXIT_00998,EMP_03198,2025-12-06,Better Compensation,Retirement,No,60
+EXIT_00999,EMP_03200,2022-03-16,Academic Workload,,Yes,30
+EXIT_01000,EMP_03206,2024-09-04,Retirement,,Yes,90
+EXIT_01001,EMP_03207,2025-09-02,Higher Studies,,No,30
+EXIT_01002,EMP_03213,2025-12-11,Contract End,Career Growth,Yes,30
+EXIT_01003,EMP_03217,2022-06-02,Contract End,Manager Issues,Yes,15
+EXIT_01004,EMP_03219,2023-06-12,Better Compensation,,Yes,30
+EXIT_01005,EMP_03223,2025-12-27,Academic Workload,Higher Studies,No,60
+EXIT_01006,EMP_03226,2025-07-13,Career Growth,,Yes,30
+EXIT_01007,EMP_03228,2024-07-06,Relocation,Career Growth,Yes,45
+EXIT_01008,EMP_03230,2021-06-08,Academic Workload,Better Compensation,No,45
+EXIT_01009,EMP_03232,2025-12-01,Career Growth,Relocation,No,60
+EXIT_01010,EMP_03236,2024-10-17,Better Compensation,,Yes,30
+EXIT_01011,EMP_03242,2024-08-27,Work-Life Balance,Relocation,Yes,45
+EXIT_01012,EMP_03246,2023-08-06,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01013,EMP_03247,2023-07-19,Work-Life Balance,,Yes,45
+EXIT_01014,EMP_03249,2025-06-18,Manager Issues,,No,30
+EXIT_01015,EMP_03251,2025-12-06,Better Compensation,Academic Workload,No,30
+EXIT_01016,EMP_03253,2025-06-03,Work-Life Balance,Better Compensation,Yes,30
+EXIT_01017,EMP_03254,2023-08-15,Higher Studies,Work-Life Balance,No,30
+EXIT_01018,EMP_03256,2022-12-26,Retirement,Better Compensation,Yes,30
+EXIT_01019,EMP_03257,2024-01-18,Relocation,Better Compensation,No,30
+EXIT_01020,EMP_03265,2023-03-24,Retirement,Manager Issues,Yes,45
+EXIT_01021,EMP_03270,2025-12-25,Academic Workload,Personal Reasons,No,60
+EXIT_01022,EMP_03274,2022-06-12,Academic Workload,Contract End,No,60
+EXIT_01023,EMP_03278,2022-09-24,Higher Studies,Academic Workload,Yes,30
+EXIT_01024,EMP_03295,2022-06-25,Work-Life Balance,Relocation,Yes,30
+EXIT_01025,EMP_03299,2024-01-25,Better Compensation,,Yes,90
+EXIT_01026,EMP_03300,2023-01-28,Higher Studies,,Yes,45
+EXIT_01027,EMP_03305,2022-07-22,Contract End,Higher Studies,No,45
+EXIT_01028,EMP_03306,2025-04-08,Retirement,Career Growth,Yes,30
+EXIT_01029,EMP_03309,2024-06-11,Better Compensation,Contract End,Yes,30
+EXIT_01030,EMP_03313,2025-08-01,Manager Issues,Retirement,No,30
+EXIT_01031,EMP_03321,2024-12-15,Contract End,Academic Workload,No,15
+EXIT_01032,EMP_03326,2021-12-02,Better Compensation,,Yes,60
+EXIT_01033,EMP_03331,2022-11-06,Manager Issues,Retirement,No,45
+EXIT_01034,EMP_03335,2021-06-09,Academic Workload,,No,90
+EXIT_01035,EMP_03338,2022-08-25,Manager Issues,,No,15
+EXIT_01036,EMP_03344,2023-04-02,Retirement,Manager Issues,No,30
+EXIT_01037,EMP_03346,2023-06-17,Academic Workload,,No,90
+EXIT_01038,EMP_03353,2022-08-23,Manager Issues,Higher Studies,No,15
+EXIT_01039,EMP_03355,2023-02-08,Academic Workload,Contract End,No,30
+EXIT_01040,EMP_03356,2022-06-05,Work-Life Balance,,Yes,90
+EXIT_01041,EMP_03357,2023-05-06,Manager Issues,Contract End,Yes,30
+EXIT_01042,EMP_03361,2025-11-18,Retirement,Work-Life Balance,Yes,30
+EXIT_01043,EMP_03363,2022-07-02,Higher Studies,Manager Issues,Yes,45
+EXIT_01044,EMP_03364,2023-11-21,Manager Issues,,No,60
+EXIT_01045,EMP_03369,2024-06-22,Higher Studies,Personal Reasons,Yes,45
+EXIT_01046,EMP_03381,2023-04-02,Retirement,,No,45
+EXIT_01047,EMP_03382,2025-01-01,Manager Issues,Retirement,Yes,90
+EXIT_01048,EMP_03385,2024-08-12,Work-Life Balance,Contract End,Yes,60
+EXIT_01049,EMP_03390,2025-12-06,Retirement,,No,15
+EXIT_01050,EMP_03391,2025-09-07,Retirement,,Yes,15
+EXIT_01051,EMP_03397,2025-03-16,Retirement,,Yes,30
+EXIT_01052,EMP_03399,2021-11-25,Retirement,,No,45
+EXIT_01053,EMP_03401,2025-01-06,Contract End,,No,15
+EXIT_01054,EMP_03404,2024-07-28,Better Compensation,Manager Issues,Yes,60
+EXIT_01055,EMP_03406,2023-01-17,Academic Workload,,No,60
+EXIT_01056,EMP_03407,2025-12-23,Manager Issues,,No,60
+EXIT_01057,EMP_03408,2023-07-16,Retirement,Academic Workload,No,45
+EXIT_01058,EMP_03409,2025-11-18,Retirement,,Yes,45
+EXIT_01059,EMP_03411,2025-12-18,Academic Workload,,No,30
+EXIT_01060,EMP_03413,2021-07-14,Relocation,Academic Workload,No,30
+EXIT_01061,EMP_03414,2023-01-12,Relocation,,Yes,60
+EXIT_01062,EMP_03421,2024-10-05,Career Growth,Higher Studies,Yes,90
+EXIT_01063,EMP_03423,2025-09-28,Better Compensation,Retirement,Yes,30
+EXIT_01064,EMP_03424,2025-09-18,Manager Issues,Higher Studies,Yes,60
+EXIT_01065,EMP_03429,2023-01-28,Relocation,Better Compensation,Yes,60
+EXIT_01066,EMP_03430,2024-12-23,Contract End,Career Growth,Yes,90
+EXIT_01067,EMP_03431,2025-10-08,Work-Life Balance,,Yes,30
+EXIT_01068,EMP_03438,2022-07-01,Career Growth,Relocation,Yes,30
+EXIT_01069,EMP_03441,2025-07-01,Retirement,,No,60
+EXIT_01070,EMP_03451,2023-08-15,Better Compensation,Manager Issues,Yes,60
+EXIT_01071,EMP_03458,2022-01-21,Better Compensation,Relocation,Yes,30
+EXIT_01072,EMP_03460,2023-01-29,Better Compensation,Retirement,Yes,45
+EXIT_01073,EMP_03467,2022-02-28,Manager Issues,,No,30
+EXIT_01074,EMP_03478,2021-06-23,Manager Issues,Contract End,No,90
+EXIT_01075,EMP_03487,2025-10-16,Relocation,Career Growth,No,30
+EXIT_01076,EMP_03488,2025-06-13,Career Growth,Contract End,No,30
+EXIT_01077,EMP_03494,2025-06-16,Work-Life Balance,Relocation,Yes,30
+EXIT_01078,EMP_03497,2023-06-13,Contract End,Better Compensation,Yes,90
+EXIT_01079,EMP_03498,2024-08-24,Higher Studies,Manager Issues,No,45
+EXIT_01080,EMP_03511,2024-12-07,Contract End,Better Compensation,Yes,15
+EXIT_01081,EMP_03512,2023-06-02,Higher Studies,,Yes,30
+EXIT_01082,EMP_03521,2025-08-06,Work-Life Balance,Retirement,No,45
+EXIT_01083,EMP_03522,2025-12-03,Better Compensation,,Yes,30
+EXIT_01084,EMP_03524,2023-06-19,Academic Workload,Work-Life Balance,No,30
+EXIT_01085,EMP_03526,2024-12-18,Relocation,Contract End,Yes,30
+EXIT_01086,EMP_03527,2025-12-03,Better Compensation,Personal Reasons,No,60
+EXIT_01087,EMP_03530,2025-03-22,Work-Life Balance,,Yes,30
+EXIT_01088,EMP_03532,2025-08-04,Relocation,Better Compensation,No,30
+EXIT_01089,EMP_03533,2024-01-01,Manager Issues,Academic Workload,No,30
+EXIT_01090,EMP_03535,2021-01-07,Contract End,,No,45
+EXIT_01091,EMP_03537,2025-06-07,Retirement,Personal Reasons,No,30
+EXIT_01092,EMP_03539,2021-07-11,Contract End,,Yes,30
+EXIT_01093,EMP_03545,2024-06-13,Academic Workload,Relocation,No,45
+EXIT_01094,EMP_03546,2024-09-25,Contract End,Manager Issues,No,30
+EXIT_01095,EMP_03549,2023-06-23,Higher Studies,Manager Issues,No,30
+EXIT_01096,EMP_03550,2024-08-12,Career Growth,,No,15
+EXIT_01097,EMP_03551,2025-05-09,Manager Issues,Contract End,Yes,30
+EXIT_01098,EMP_03552,2025-10-02,Retirement,,No,45
+EXIT_01099,EMP_03553,2022-07-10,Career Growth,Work-Life Balance,Yes,45
+EXIT_01100,EMP_03555,2025-08-21,Relocation,Higher Studies,Yes,60
+EXIT_01101,EMP_03556,2023-12-09,Contract End,Better Compensation,No,15
+EXIT_01102,EMP_03560,2023-12-11,Work-Life Balance,Academic Workload,Yes,45
+EXIT_01103,EMP_03561,2023-07-09,Better Compensation,Personal Reasons,Yes,30
+EXIT_01104,EMP_03562,2024-10-24,Career Growth,Higher Studies,No,30
+EXIT_01105,EMP_03567,2023-07-01,Relocation,Better Compensation,No,30
+EXIT_01106,EMP_03568,2025-08-15,Retirement,Higher Studies,Yes,45
+EXIT_01107,EMP_03570,2024-02-09,Manager Issues,Career Growth,No,30
+EXIT_01108,EMP_03571,2022-07-03,Academic Workload,,Yes,30
+EXIT_01109,EMP_03578,2025-12-09,Academic Workload,,Yes,30
+EXIT_01110,EMP_03582,2023-01-04,Career Growth,Contract End,Yes,30
+EXIT_01111,EMP_03583,2024-05-11,Academic Workload,Retirement,Yes,60
+EXIT_01112,EMP_03584,2021-11-17,Manager Issues,Work-Life Balance,Yes,45
+EXIT_01113,EMP_03586,2025-02-13,Better Compensation,,Yes,30
+EXIT_01114,EMP_03589,2025-11-16,Work-Life Balance,Higher Studies,No,15
+EXIT_01115,EMP_03590,2023-10-27,Work-Life Balance,Retirement,Yes,30
+EXIT_01116,EMP_03591,2024-10-19,Retirement,,Yes,45
+EXIT_01117,EMP_03598,2022-03-27,Retirement,Work-Life Balance,Yes,60
+EXIT_01118,EMP_03599,2025-08-24,Higher Studies,,No,45
+EXIT_01119,EMP_03600,2023-05-05,Retirement,Work-Life Balance,Yes,45
+EXIT_01120,EMP_03601,2023-06-09,Contract End,Higher Studies,Yes,45
+EXIT_01121,EMP_03604,2024-10-20,Academic Workload,,No,90
+EXIT_01122,EMP_03607,2021-01-21,Relocation,Manager Issues,No,30
+EXIT_01123,EMP_03608,2025-05-16,Better Compensation,Contract End,No,60
+EXIT_01124,EMP_03612,2025-10-27,Retirement,Relocation,No,45
+EXIT_01125,EMP_03613,2025-07-16,Relocation,Manager Issues,Yes,90
+EXIT_01126,EMP_03614,2025-06-22,Contract End,Work-Life Balance,Yes,45
+EXIT_01127,EMP_03616,2025-01-10,Relocation,Higher Studies,Yes,30
+EXIT_01128,EMP_03617,2025-12-19,Relocation,,No,30
+EXIT_01129,EMP_03619,2023-01-15,Work-Life Balance,,Yes,60
+EXIT_01130,EMP_03634,2025-08-27,Work-Life Balance,,Yes,45
+EXIT_01131,EMP_03637,2022-12-02,Academic Workload,Higher Studies,No,90
+EXIT_01132,EMP_03638,2025-08-23,Manager Issues,Contract End,No,15
+EXIT_01133,EMP_03640,2022-08-23,Better Compensation,,No,45
+EXIT_01134,EMP_03641,2023-11-01,Higher Studies,Contract End,No,45
+EXIT_01135,EMP_03644,2025-12-17,Work-Life Balance,Better Compensation,Yes,15
+EXIT_01136,EMP_03645,2023-06-26,Better Compensation,Personal Reasons,Yes,60
+EXIT_01137,EMP_03646,2025-05-18,Retirement,Contract End,Yes,15
+EXIT_01138,EMP_03653,2024-12-22,Career Growth,Manager Issues,No,30
+EXIT_01139,EMP_03658,2023-06-20,Manager Issues,Academic Workload,No,45
+EXIT_01140,EMP_03661,2023-11-20,Higher Studies,Contract End,No,15
+EXIT_01141,EMP_03662,2023-10-25,Manager Issues,Relocation,No,30
+EXIT_01142,EMP_03665,2024-09-21,Career Growth,,Yes,30
+EXIT_01143,EMP_03670,2022-10-15,Work-Life Balance,Relocation,Yes,45
+EXIT_01144,EMP_03674,2025-07-17,Better Compensation,Academic Workload,No,90
+EXIT_01145,EMP_03675,2021-03-19,Retirement,Personal Reasons,No,90
+EXIT_01146,EMP_03676,2025-01-17,Manager Issues,Higher Studies,No,60
+EXIT_01147,EMP_03678,2025-07-15,Better Compensation,Work-Life Balance,No,30
+EXIT_01148,EMP_03685,2025-06-09,Retirement,,Yes,45
+EXIT_01149,EMP_03687,2024-12-14,Relocation,,Yes,30
+EXIT_01150,EMP_03689,2024-01-23,Work-Life Balance,,No,15
+EXIT_01151,EMP_03691,2024-12-15,Manager Issues,Retirement,No,30
+EXIT_01152,EMP_03694,2023-07-23,Manager Issues,Better Compensation,No,15
+EXIT_01153,EMP_03695,2025-09-03,Contract End,,Yes,45
+EXIT_01154,EMP_03717,2025-09-02,Better Compensation,Work-Life Balance,Yes,90
+EXIT_01155,EMP_03718,2023-06-16,Academic Workload,Manager Issues,Yes,30
+EXIT_01156,EMP_03719,2024-08-28,Higher Studies,Manager Issues,Yes,30
+EXIT_01157,EMP_03720,2024-12-10,Academic Workload,,No,90
+EXIT_01158,EMP_03723,2022-01-07,Work-Life Balance,Manager Issues,No,60
+EXIT_01159,EMP_03725,2022-03-04,Contract End,Work-Life Balance,Yes,30
+EXIT_01160,EMP_03733,2021-05-15,Contract End,Academic Workload,Yes,15
+EXIT_01161,EMP_03734,2025-07-18,Relocation,Retirement,Yes,30
+EXIT_01162,EMP_03738,2023-04-06,Retirement,Manager Issues,Yes,60
+EXIT_01163,EMP_03740,2021-06-24,Retirement,Academic Workload,Yes,60
+EXIT_01164,EMP_03741,2023-08-19,Manager Issues,Relocation,No,30
+EXIT_01165,EMP_03742,2025-01-02,Manager Issues,Personal Reasons,Yes,60
+EXIT_01166,EMP_03745,2022-09-19,Retirement,Higher Studies,No,90
+EXIT_01167,EMP_03746,2025-07-10,Work-Life Balance,Higher Studies,Yes,30
+EXIT_01168,EMP_03749,2025-12-29,Contract End,Relocation,No,30
+EXIT_01169,EMP_03750,2025-06-06,Contract End,Work-Life Balance,Yes,30
+EXIT_01170,EMP_03751,2025-09-16,Manager Issues,,No,15
+EXIT_01171,EMP_03752,2021-07-06,Relocation,,Yes,45
+EXIT_01172,EMP_03759,2023-12-21,Career Growth,Manager Issues,Yes,30
+EXIT_01173,EMP_03762,2022-06-02,Better Compensation,Contract End,Yes,30
+EXIT_01174,EMP_03763,2023-12-25,Relocation,Better Compensation,No,30
+EXIT_01175,EMP_03766,2021-09-02,Career Growth,,No,45
+EXIT_01176,EMP_03767,2022-03-02,Work-Life Balance,Career Growth,Yes,30
+EXIT_01177,EMP_03770,2024-07-24,Academic Workload,Personal Reasons,Yes,15
+EXIT_01178,EMP_03773,2025-11-16,Better Compensation,Contract End,No,15
+EXIT_01179,EMP_03786,2025-08-22,Relocation,Contract End,Yes,45
+EXIT_01180,EMP_03787,2023-08-27,Contract End,,Yes,30
+EXIT_01181,EMP_03791,2023-11-09,Retirement,Personal Reasons,No,15
+EXIT_01182,EMP_03794,2021-08-20,Contract End,Better Compensation,Yes,45
+EXIT_01183,EMP_03795,2022-01-20,Contract End,Higher Studies,Yes,30
+EXIT_01184,EMP_03800,2025-04-25,Better Compensation,Contract End,No,45
+EXIT_01185,EMP_03802,2024-07-02,Contract End,Manager Issues,Yes,90
+EXIT_01186,EMP_03805,2025-06-14,Career Growth,Relocation,Yes,30
+EXIT_01187,EMP_03809,2023-10-21,Relocation,,No,30
+EXIT_01188,EMP_03810,2021-06-14,Retirement,Career Growth,No,30
+EXIT_01189,EMP_03816,2024-06-16,Academic Workload,,No,60
+EXIT_01190,EMP_03818,2023-07-15,Work-Life Balance,,No,30
+EXIT_01191,EMP_03821,2024-08-12,Contract End,Relocation,Yes,60
+EXIT_01192,EMP_03823,2023-11-04,Relocation,Manager Issues,Yes,30
+EXIT_01193,EMP_03825,2022-02-11,Work-Life Balance,Academic Workload,Yes,45
+EXIT_01194,EMP_03826,2025-03-28,Retirement,,Yes,60
+EXIT_01195,EMP_03832,2021-06-12,Contract End,Retirement,No,90
+EXIT_01196,EMP_03834,2024-05-05,Career Growth,Academic Workload,Yes,15
+EXIT_01197,EMP_03838,2025-11-22,Contract End,,No,60
+EXIT_01198,EMP_03850,2022-06-04,Contract End,Work-Life Balance,Yes,30
+EXIT_01199,EMP_03851,2024-12-18,Relocation,,Yes,60
+EXIT_01200,EMP_03852,2024-10-25,Career Growth,Relocation,Yes,90
+EXIT_01201,EMP_03853,2025-10-21,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01202,EMP_03854,2022-05-11,Better Compensation,Academic Workload,Yes,15
+EXIT_01203,EMP_03861,2021-08-10,Academic Workload,,No,90
+EXIT_01204,EMP_03863,2024-06-09,Better Compensation,,Yes,60
+EXIT_01205,EMP_03868,2024-12-13,Better Compensation,Academic Workload,Yes,30
+EXIT_01206,EMP_03871,2023-08-22,Manager Issues,,No,15
+EXIT_01207,EMP_03873,2023-06-22,Better Compensation,Higher Studies,Yes,60
+EXIT_01208,EMP_03877,2021-01-14,Retirement,Manager Issues,Yes,60
+EXIT_01209,EMP_03886,2025-04-04,Better Compensation,Personal Reasons,No,60
+EXIT_01210,EMP_03887,2021-09-26,Work-Life Balance,,Yes,30
+EXIT_01211,EMP_03888,2023-12-03,Contract End,,No,30
+EXIT_01212,EMP_03889,2021-01-21,Better Compensation,Manager Issues,Yes,60
+EXIT_01213,EMP_03896,2023-07-05,Retirement,Work-Life Balance,Yes,90
+EXIT_01214,EMP_03898,2025-07-27,Higher Studies,,Yes,45
+EXIT_01215,EMP_03899,2024-09-16,Contract End,Career Growth,Yes,45
+EXIT_01216,EMP_03904,2023-01-03,Manager Issues,Higher Studies,No,90
+EXIT_01217,EMP_03908,2023-03-23,Career Growth,,No,15
+EXIT_01218,EMP_03909,2022-10-01,Contract End,Personal Reasons,No,30
+EXIT_01219,EMP_03913,2024-06-20,Relocation,,Yes,15
+EXIT_01220,EMP_03915,2021-12-07,Contract End,Relocation,Yes,30
+EXIT_01221,EMP_03919,2025-08-06,Work-Life Balance,,Yes,90
+EXIT_01222,EMP_03920,2025-01-14,Work-Life Balance,,No,30
+EXIT_01223,EMP_03921,2024-08-20,Career Growth,,Yes,60
+EXIT_01224,EMP_03923,2024-08-12,Manager Issues,Retirement,No,60
+EXIT_01225,EMP_03927,2023-06-02,Academic Workload,,No,30
+EXIT_01226,EMP_03931,2023-10-06,Retirement,,No,30
+EXIT_01227,EMP_03932,2024-06-20,Contract End,Work-Life Balance,Yes,90
+EXIT_01228,EMP_03941,2025-12-11,Manager Issues,Higher Studies,No,15
+EXIT_01229,EMP_03944,2023-02-21,Manager Issues,Retirement,No,30
+EXIT_01230,EMP_03947,2025-06-26,Better Compensation,Career Growth,Yes,30
+EXIT_01231,EMP_03949,2022-10-16,Manager Issues,Contract End,No,30
+EXIT_01232,EMP_03954,2024-07-27,Career Growth,,No,30
+EXIT_01233,EMP_03957,2022-12-16,Contract End,Retirement,Yes,30
+EXIT_01234,EMP_03958,2021-12-30,Manager Issues,Higher Studies,No,30
+EXIT_01235,EMP_03967,2024-07-25,Contract End,,Yes,90
+EXIT_01236,EMP_03968,2025-07-26,Contract End,Retirement,Yes,30
+EXIT_01237,EMP_03969,2024-01-28,Manager Issues,Work-Life Balance,No,30
+EXIT_01238,EMP_03973,2024-08-24,Retirement,,Yes,90
+EXIT_01239,EMP_03974,2024-08-27,Better Compensation,Higher Studies,Yes,30
+EXIT_01240,EMP_03976,2025-07-20,Contract End,,No,15
+EXIT_01241,EMP_03979,2024-07-05,Academic Workload,Career Growth,No,30
+EXIT_01242,EMP_03982,2023-07-23,Career Growth,,Yes,15
+EXIT_01243,EMP_03987,2024-12-27,Academic Workload,,No,15
+EXIT_01244,EMP_03992,2025-01-18,Contract End,,Yes,60
+EXIT_01245,EMP_03993,2023-08-06,Academic Workload,Better Compensation,No,30
+EXIT_01246,EMP_03997,2021-11-22,Relocation,Personal Reasons,Yes,30
+EXIT_01247,EMP_03999,2025-08-28,Better Compensation,Work-Life Balance,Yes,45
+EXIT_01248,EMP_04002,2021-08-05,Work-Life Balance,Academic Workload,Yes,30
+EXIT_01249,EMP_04005,2025-12-05,Retirement,Manager Issues,Yes,30
+EXIT_01250,EMP_04006,2025-08-24,Relocation,Manager Issues,Yes,90
+EXIT_01251,EMP_04008,2025-04-12,Contract End,Higher Studies,No,30
+EXIT_01252,EMP_04015,2025-10-28,Work-Life Balance,Higher Studies,No,30
+EXIT_01253,EMP_04027,2024-08-01,Career Growth,,No,60
+EXIT_01254,EMP_04031,2025-06-03,Better Compensation,Manager Issues,Yes,60
+EXIT_01255,EMP_04032,2024-01-15,Manager Issues,Work-Life Balance,No,60
+EXIT_01256,EMP_04038,2025-07-02,Higher Studies,,Yes,30
+EXIT_01257,EMP_04042,2023-12-17,Academic Workload,,No,30
+EXIT_01258,EMP_04043,2025-08-18,Contract End,,No,60
+EXIT_01259,EMP_04045,2023-01-12,Retirement,Manager Issues,Yes,60
+EXIT_01260,EMP_04047,2022-11-13,Better Compensation,,Yes,30
+EXIT_01261,EMP_04052,2023-08-21,Academic Workload,Retirement,No,15
+EXIT_01262,EMP_04053,2025-07-04,Relocation,Personal Reasons,No,60
+EXIT_01263,EMP_04056,2025-08-06,Contract End,,Yes,15
+EXIT_01264,EMP_04064,2022-06-10,Career Growth,,No,30
+EXIT_01265,EMP_04072,2024-01-20,Academic Workload,Career Growth,Yes,30
+EXIT_01266,EMP_04074,2022-01-15,Work-Life Balance,Manager Issues,No,30
+EXIT_01267,EMP_04082,2024-02-28,Academic Workload,Higher Studies,Yes,15
+EXIT_01268,EMP_04086,2021-07-08,Contract End,,No,90
+EXIT_01269,EMP_04099,2023-10-04,Contract End,,Yes,60
+EXIT_01270,EMP_04100,2022-10-09,Better Compensation,Higher Studies,Yes,15
+EXIT_01271,EMP_04109,2022-01-13,Better Compensation,,Yes,30
+EXIT_01272,EMP_04110,2023-09-15,Career Growth,,Yes,30
+EXIT_01273,EMP_04114,2025-06-23,Career Growth,Retirement,Yes,60
+EXIT_01274,EMP_04115,2025-06-20,Academic Workload,Better Compensation,No,45
+EXIT_01275,EMP_04118,2025-04-13,Better Compensation,Career Growth,Yes,45
+EXIT_01276,EMP_04125,2023-06-28,Contract End,Academic Workload,Yes,30
+EXIT_01277,EMP_04126,2025-12-16,Contract End,,Yes,30
+EXIT_01278,EMP_04129,2025-08-27,Work-Life Balance,,Yes,60
+EXIT_01279,EMP_04131,2022-05-28,Contract End,Better Compensation,No,30
+EXIT_01280,EMP_04133,2021-12-04,Contract End,Academic Workload,No,60
+EXIT_01281,EMP_04137,2023-07-20,Contract End,,No,15
+EXIT_01282,EMP_04145,2024-06-24,Retirement,Relocation,Yes,15
+EXIT_01283,EMP_04150,2025-06-08,Contract End,Personal Reasons,Yes,30
+EXIT_01284,EMP_04151,2024-07-23,Academic Workload,,No,45
+EXIT_01285,EMP_04154,2022-08-26,Contract End,Retirement,Yes,90
+EXIT_01286,EMP_04155,2025-01-03,Relocation,,No,15
+EXIT_01287,EMP_04157,2025-04-23,Retirement,Contract End,No,30
+EXIT_01288,EMP_04158,2021-07-02,Contract End,Work-Life Balance,No,45
+EXIT_01289,EMP_04161,2025-12-03,Higher Studies,,Yes,30
+EXIT_01290,EMP_04162,2024-08-22,Career Growth,,Yes,45
+EXIT_01291,EMP_04168,2025-06-16,Relocation,Career Growth,No,60
+EXIT_01292,EMP_04170,2022-12-25,Better Compensation,Career Growth,Yes,30
+EXIT_01293,EMP_04171,2025-12-09,Career Growth,,Yes,45
+EXIT_01294,EMP_04177,2024-07-27,Contract End,Better Compensation,Yes,90
+EXIT_01295,EMP_04180,2025-01-10,Better Compensation,Higher Studies,Yes,45
+EXIT_01296,EMP_04182,2024-12-17,Career Growth,Personal Reasons,Yes,15
+EXIT_01297,EMP_04184,2021-06-25,Better Compensation,Manager Issues,Yes,30
+EXIT_01298,EMP_04187,2025-06-17,Relocation,Higher Studies,No,30
+EXIT_01299,EMP_04188,2025-08-14,Contract End,Relocation,Yes,30
+EXIT_01300,EMP_04189,2025-12-25,Academic Workload,,No,45
+EXIT_01301,EMP_04192,2024-02-26,Career Growth,,Yes,15
+EXIT_01302,EMP_04193,2023-11-18,Academic Workload,Career Growth,No,60
+EXIT_01303,EMP_04198,2024-10-25,Relocation,Retirement,Yes,30
+EXIT_01304,EMP_04199,2025-09-19,Manager Issues,Contract End,Yes,30
+EXIT_01305,EMP_04202,2021-02-19,Work-Life Balance,,Yes,60
+EXIT_01306,EMP_04203,2025-12-03,Contract End,Work-Life Balance,Yes,45
+EXIT_01307,EMP_04205,2025-09-27,Retirement,,Yes,30
+EXIT_01308,EMP_04206,2024-10-19,Better Compensation,,Yes,45
+EXIT_01309,EMP_04213,2023-05-04,Manager Issues,Work-Life Balance,No,90
+EXIT_01310,EMP_04216,2025-07-27,Manager Issues,Academic Workload,No,30
+EXIT_01311,EMP_04217,2021-12-20,Retirement,Career Growth,Yes,60
+EXIT_01312,EMP_04219,2024-01-16,Work-Life Balance,,Yes,90
+EXIT_01313,EMP_04222,2022-06-21,Manager Issues,Academic Workload,No,90
+EXIT_01314,EMP_04226,2025-08-05,Retirement,Relocation,No,60
+EXIT_01315,EMP_04228,2024-12-24,Higher Studies,,No,45
+EXIT_01316,EMP_04229,2025-01-16,Retirement,Higher Studies,No,30
+EXIT_01317,EMP_04230,2025-01-18,Better Compensation,Manager Issues,Yes,60
+EXIT_01318,EMP_04231,2025-02-19,Better Compensation,,Yes,60
+EXIT_01319,EMP_04232,2024-08-01,Relocation,Retirement,Yes,45
+EXIT_01320,EMP_04234,2025-06-23,Work-Life Balance,,Yes,30
+EXIT_01321,EMP_04242,2023-08-19,Better Compensation,Manager Issues,Yes,90
+EXIT_01322,EMP_04246,2023-03-20,Better Compensation,Personal Reasons,Yes,60
+EXIT_01323,EMP_04249,2024-07-15,Better Compensation,,No,30
+EXIT_01324,EMP_04251,2023-03-03,Academic Workload,Career Growth,No,30
+EXIT_01325,EMP_04253,2023-12-22,Better Compensation,,Yes,90
+EXIT_01326,EMP_04257,2023-12-25,Manager Issues,Contract End,No,45
+EXIT_01327,EMP_04258,2025-11-23,Academic Workload,Better Compensation,No,45
+EXIT_01328,EMP_04259,2023-09-01,Retirement,Relocation,Yes,30
+EXIT_01329,EMP_04260,2024-07-23,Manager Issues,,No,60
+EXIT_01330,EMP_04263,2025-08-25,Relocation,Better Compensation,Yes,30
+EXIT_01331,EMP_04264,2025-06-07,Contract End,,Yes,60
+EXIT_01332,EMP_04270,2025-07-27,Manager Issues,,No,30
+EXIT_01333,EMP_04275,2025-12-22,Higher Studies,Contract End,No,60
+EXIT_01334,EMP_04276,2024-12-14,Contract End,Relocation,Yes,60
+EXIT_01335,EMP_04277,2025-03-10,Retirement,,Yes,60
+EXIT_01336,EMP_04282,2024-08-09,Manager Issues,Personal Reasons,No,30
+EXIT_01337,EMP_04288,2024-07-28,Career Growth,Better Compensation,No,30
+EXIT_01338,EMP_04293,2024-07-04,Contract End,Personal Reasons,No,45
+EXIT_01339,EMP_04295,2025-12-06,Manager Issues,Academic Workload,No,30
+EXIT_01340,EMP_04297,2023-07-19,Contract End,,No,30
+EXIT_01341,EMP_04298,2021-04-24,Work-Life Balance,Retirement,Yes,90
+EXIT_01342,EMP_04299,2024-01-26,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01343,EMP_04301,2024-07-16,Academic Workload,,No,45
+EXIT_01344,EMP_04303,2024-08-03,Relocation,,Yes,45
+EXIT_01345,EMP_04305,2024-12-21,Higher Studies,Better Compensation,Yes,30
+EXIT_01346,EMP_04309,2022-08-05,Contract End,Personal Reasons,Yes,90
+EXIT_01347,EMP_04313,2023-04-04,Manager Issues,Retirement,No,15
+EXIT_01348,EMP_04319,2021-06-25,Relocation,Personal Reasons,Yes,45
+EXIT_01349,EMP_04323,2025-05-20,Manager Issues,Career Growth,Yes,45
+EXIT_01350,EMP_04336,2025-08-11,Contract End,,Yes,30
+EXIT_01351,EMP_04337,2025-08-14,Manager Issues,Relocation,No,30
+EXIT_01352,EMP_04344,2025-12-06,Higher Studies,Relocation,Yes,30
+EXIT_01353,EMP_04348,2022-06-07,Contract End,Career Growth,Yes,45
+EXIT_01354,EMP_04349,2024-12-20,Better Compensation,Career Growth,Yes,90
+EXIT_01355,EMP_04351,2021-06-10,Work-Life Balance,Contract End,Yes,15
+EXIT_01356,EMP_04352,2025-10-16,Manager Issues,,Yes,30
+EXIT_01357,EMP_04354,2024-08-05,Manager Issues,,No,60
+EXIT_01358,EMP_04356,2023-07-18,Academic Workload,Work-Life Balance,No,30
+EXIT_01359,EMP_04358,2025-01-15,Career Growth,,Yes,60
+EXIT_01360,EMP_04361,2023-12-09,Manager Issues,,No,60
+EXIT_01361,EMP_04363,2024-12-25,Career Growth,Work-Life Balance,Yes,45
+EXIT_01362,EMP_04364,2021-12-31,Better Compensation,Manager Issues,Yes,30
+EXIT_01363,EMP_04366,2022-10-28,Retirement,,Yes,60
+EXIT_01364,EMP_04371,2021-08-08,Manager Issues,,No,30
+EXIT_01365,EMP_04372,2022-08-19,Retirement,,Yes,30
+EXIT_01366,EMP_04373,2024-12-16,Manager Issues,,No,60
+EXIT_01367,EMP_04374,2023-07-10,Contract End,Manager Issues,Yes,90
+EXIT_01368,EMP_04375,2024-03-20,Contract End,,No,30
+EXIT_01369,EMP_04379,2021-12-16,Academic Workload,,Yes,30
+EXIT_01370,EMP_04381,2021-06-08,Better Compensation,,Yes,90
+EXIT_01371,EMP_04386,2021-04-23,Academic Workload,Retirement,Yes,45
+EXIT_01372,EMP_04388,2022-12-25,Better Compensation,,No,30
+EXIT_01373,EMP_04391,2022-12-09,Career Growth,Work-Life Balance,Yes,45
+EXIT_01374,EMP_04394,2025-07-12,Academic Workload,,No,30
+EXIT_01375,EMP_04397,2023-07-26,Contract End,Better Compensation,Yes,45
+EXIT_01376,EMP_04399,2023-09-04,Contract End,Relocation,No,90
+EXIT_01377,EMP_04400,2024-11-04,Work-Life Balance,Academic Workload,Yes,45
+EXIT_01378,EMP_04402,2024-12-03,Higher Studies,Retirement,No,30
+EXIT_01379,EMP_04404,2024-12-02,Better Compensation,,Yes,30
+EXIT_01380,EMP_04408,2025-05-04,Better Compensation,,Yes,30
+EXIT_01381,EMP_04409,2021-01-16,Better Compensation,,Yes,60
+EXIT_01382,EMP_04412,2025-02-22,Career Growth,,No,30
+EXIT_01383,EMP_04415,2022-11-14,Better Compensation,Contract End,No,30
+EXIT_01384,EMP_04428,2023-11-03,Academic Workload,,No,90
+EXIT_01385,EMP_04434,2021-11-24,Contract End,Higher Studies,No,30
+EXIT_01386,EMP_04438,2025-08-17,Contract End,Retirement,No,30
+EXIT_01387,EMP_04441,2025-05-19,Career Growth,Relocation,Yes,30
+EXIT_01388,EMP_04442,2022-07-14,Better Compensation,Retirement,Yes,30
+EXIT_01389,EMP_04444,2025-09-20,Academic Workload,,No,30
+EXIT_01390,EMP_04449,2025-08-13,Better Compensation,Manager Issues,No,30
+EXIT_01391,EMP_04451,2025-10-16,Better Compensation,Higher Studies,No,90
+EXIT_01392,EMP_04452,2023-06-26,Academic Workload,Contract End,No,15
+EXIT_01393,EMP_04459,2023-04-20,Higher Studies,,No,30
+EXIT_01394,EMP_04470,2021-01-10,Better Compensation,Academic Workload,No,30
+EXIT_01395,EMP_04473,2025-09-14,Retirement,Work-Life Balance,Yes,30
+EXIT_01396,EMP_04475,2022-06-18,Manager Issues,Better Compensation,No,30
+EXIT_01397,EMP_04485,2024-08-16,Better Compensation,Higher Studies,Yes,30
+EXIT_01398,EMP_04489,2021-01-11,Work-Life Balance,Better Compensation,No,90
+EXIT_01399,EMP_04494,2025-03-02,Better Compensation,,Yes,15
+EXIT_01400,EMP_04499,2024-10-24,Better Compensation,Career Growth,No,60
+EXIT_01401,EMP_04500,2025-10-02,Academic Workload,Relocation,Yes,30
+EXIT_01402,EMP_04502,2025-11-16,Academic Workload,Career Growth,No,90
+EXIT_01403,EMP_04503,2023-07-27,Better Compensation,Manager Issues,Yes,30
+EXIT_01404,EMP_04504,2024-12-14,Relocation,,No,30
+EXIT_01405,EMP_04511,2022-12-15,Better Compensation,Academic Workload,Yes,30
+EXIT_01406,EMP_04514,2023-01-08,Manager Issues,,No,30
+EXIT_01407,EMP_04515,2025-08-22,Retirement,Manager Issues,No,30
+EXIT_01408,EMP_04518,2025-05-10,Career Growth,,No,60
+EXIT_01409,EMP_04526,2023-10-05,Relocation,Better Compensation,Yes,30
+EXIT_01410,EMP_04529,2025-11-01,Manager Issues,Career Growth,No,90
+EXIT_01411,EMP_04534,2022-07-17,Contract End,Higher Studies,Yes,30
+EXIT_01412,EMP_04538,2025-01-05,Manager Issues,,No,90
+EXIT_01413,EMP_04539,2023-01-24,Academic Workload,Contract End,Yes,30
+EXIT_01414,EMP_04540,2025-11-27,Contract End,Work-Life Balance,No,30
+EXIT_01415,EMP_04548,2023-12-23,Relocation,Higher Studies,Yes,30
+EXIT_01416,EMP_04549,2023-01-10,Work-Life Balance,Academic Workload,No,30
+EXIT_01417,EMP_04552,2021-04-28,Contract End,Academic Workload,Yes,60
+EXIT_01418,EMP_04554,2023-07-17,Academic Workload,Relocation,Yes,90
+EXIT_01419,EMP_04556,2025-06-18,Contract End,Retirement,No,60
+EXIT_01420,EMP_04557,2023-06-13,Relocation,Career Growth,No,30
+EXIT_01421,EMP_04560,2021-10-11,Better Compensation,,Yes,30
+EXIT_01422,EMP_04562,2022-07-05,Better Compensation,,Yes,30
+EXIT_01423,EMP_04567,2024-05-10,Retirement,,Yes,30
+EXIT_01424,EMP_04574,2021-12-06,Better Compensation,Academic Workload,No,45
+EXIT_01425,EMP_04577,2025-10-27,Retirement,Career Growth,No,60
+EXIT_01426,EMP_04578,2022-09-21,Academic Workload,Contract End,No,60
+EXIT_01427,EMP_04583,2023-12-23,Relocation,,Yes,30
+EXIT_01428,EMP_04584,2024-10-01,Manager Issues,Retirement,Yes,30
+EXIT_01429,EMP_04585,2023-04-28,Career Growth,,Yes,30
+EXIT_01430,EMP_04587,2024-01-25,Academic Workload,Retirement,No,90
+EXIT_01431,EMP_04588,2022-09-20,Higher Studies,Academic Workload,No,60
+EXIT_01432,EMP_04595,2023-12-14,Contract End,,Yes,15
+EXIT_01433,EMP_04597,2023-09-15,Better Compensation,Relocation,Yes,45
+EXIT_01434,EMP_04599,2022-06-07,Manager Issues,,No,30
+EXIT_01435,EMP_04601,2025-06-23,Academic Workload,,Yes,45
+EXIT_01436,EMP_04606,2023-12-03,Manager Issues,,No,30
+EXIT_01437,EMP_04608,2022-07-15,Contract End,Career Growth,No,45
+EXIT_01438,EMP_04613,2025-07-27,Better Compensation,Personal Reasons,No,15
+EXIT_01439,EMP_04617,2025-06-07,Retirement,,No,60
+EXIT_01440,EMP_04618,2025-10-21,Relocation,Academic Workload,Yes,30
+EXIT_01441,EMP_04620,2024-08-21,Better Compensation,,Yes,45
+EXIT_01442,EMP_04623,2023-07-14,Better Compensation,,No,60
+EXIT_01443,EMP_04626,2025-10-28,Better Compensation,Contract End,Yes,90
+EXIT_01444,EMP_04628,2025-02-26,Retirement,,No,30
+EXIT_01445,EMP_04629,2023-07-26,Academic Workload,,No,30
+EXIT_01446,EMP_04630,2025-05-01,Contract End,Career Growth,Yes,90
+EXIT_01447,EMP_04633,2025-03-06,Higher Studies,Contract End,Yes,30
+EXIT_01448,EMP_04634,2023-08-10,Manager Issues,,No,60
+EXIT_01449,EMP_04635,2023-12-08,Academic Workload,Retirement,Yes,60
+EXIT_01450,EMP_04636,2024-09-04,Career Growth,Higher Studies,Yes,60
+EXIT_01451,EMP_04637,2025-12-17,Contract End,,Yes,15
+EXIT_01452,EMP_04640,2023-02-06,Relocation,Personal Reasons,Yes,45
+EXIT_01453,EMP_04641,2021-04-09,Manager Issues,Relocation,No,30
+EXIT_01454,EMP_04642,2024-06-21,Manager Issues,Career Growth,No,15
+EXIT_01455,EMP_04644,2025-09-11,Contract End,Career Growth,No,60
+EXIT_01456,EMP_04646,2023-12-20,Retirement,Manager Issues,No,30
+EXIT_01457,EMP_04650,2024-12-11,Academic Workload,Better Compensation,No,60
+EXIT_01458,EMP_04651,2024-01-23,Contract End,Better Compensation,Yes,45
+EXIT_01459,EMP_04654,2025-06-12,Career Growth,Contract End,Yes,90
+EXIT_01460,EMP_04658,2025-06-18,Relocation,Personal Reasons,Yes,30
+EXIT_01461,EMP_04664,2025-01-14,Higher Studies,Work-Life Balance,No,30
+EXIT_01462,EMP_04665,2022-06-24,Higher Studies,,Yes,60
+EXIT_01463,EMP_04666,2025-12-08,Academic Workload,,No,60
+EXIT_01464,EMP_04673,2024-01-03,Retirement,Relocation,No,15
+EXIT_01465,EMP_04675,2025-03-09,Better Compensation,,Yes,45
+EXIT_01466,EMP_04677,2024-06-28,Academic Workload,Manager Issues,No,45
+EXIT_01467,EMP_04678,2023-06-17,Better Compensation,,No,30
+EXIT_01468,EMP_04680,2022-06-14,Relocation,Higher Studies,Yes,60
+EXIT_01469,EMP_04685,2025-06-21,Contract End,Personal Reasons,Yes,45
+EXIT_01470,EMP_04687,2024-04-02,Retirement,Career Growth,No,60
+EXIT_01471,EMP_04690,2025-07-08,Better Compensation,,Yes,60
+EXIT_01472,EMP_04713,2023-09-13,Relocation,Better Compensation,Yes,60
+EXIT_01473,EMP_04715,2022-12-02,Manager Issues,,No,30
+EXIT_01474,EMP_04716,2022-12-28,Contract End,Retirement,No,30
+EXIT_01475,EMP_04721,2025-12-03,Manager Issues,Work-Life Balance,No,90
+EXIT_01476,EMP_04722,2024-07-22,Higher Studies,,Yes,15
+EXIT_01477,EMP_04723,2024-06-11,Higher Studies,Work-Life Balance,Yes,45
+EXIT_01478,EMP_04725,2022-07-04,Career Growth,Better Compensation,Yes,60
+EXIT_01479,EMP_04732,2023-08-13,Academic Workload,,No,90
+EXIT_01480,EMP_04733,2024-12-22,Work-Life Balance,,Yes,30
+EXIT_01481,EMP_04738,2023-01-11,Career Growth,Contract End,Yes,30
+EXIT_01482,EMP_04744,2025-08-03,Academic Workload,Higher Studies,Yes,15
+EXIT_01483,EMP_04747,2023-07-25,Contract End,Career Growth,No,30
+EXIT_01484,EMP_04751,2023-08-21,Better Compensation,,Yes,45
+EXIT_01485,EMP_04752,2025-08-23,Higher Studies,Relocation,Yes,30
+EXIT_01486,EMP_04753,2024-08-11,Work-Life Balance,Career Growth,No,90
+EXIT_01487,EMP_04754,2021-12-04,Career Growth,Contract End,No,60
+EXIT_01488,EMP_04756,2024-06-20,Work-Life Balance,Personal Reasons,Yes,15
+EXIT_01489,EMP_04757,2024-01-05,Academic Workload,,Yes,60
+EXIT_01490,EMP_04758,2025-12-24,Contract End,,Yes,60
+EXIT_01491,EMP_04759,2025-03-26,Academic Workload,Work-Life Balance,No,30
+EXIT_01492,EMP_04766,2021-01-18,Career Growth,Work-Life Balance,No,90
+EXIT_01493,EMP_04776,2022-06-10,Manager Issues,,No,60
+EXIT_01494,EMP_04790,2023-06-17,Relocation,Retirement,Yes,60
+EXIT_01495,EMP_04798,2024-11-04,Contract End,,Yes,45
+EXIT_01496,EMP_04804,2024-05-27,Work-Life Balance,Relocation,Yes,30
+EXIT_01497,EMP_04805,2023-05-18,Retirement,Higher Studies,Yes,30
+EXIT_01498,EMP_04808,2022-08-13,Better Compensation,Career Growth,Yes,90
+EXIT_01499,EMP_04816,2022-07-24,Better Compensation,,Yes,30
+EXIT_01500,EMP_04820,2023-12-04,Contract End,,Yes,30
+EXIT_01501,EMP_04821,2024-05-09,Retirement,Academic Workload,Yes,90
+EXIT_01502,EMP_04822,2023-06-06,Better Compensation,Personal Reasons,No,30
+EXIT_01503,EMP_04826,2024-01-06,Higher Studies,,Yes,60
+EXIT_01504,EMP_04827,2025-12-09,Better Compensation,Retirement,No,30
+EXIT_01505,EMP_04829,2025-09-17,Higher Studies,,Yes,30
+EXIT_01506,EMP_04830,2022-11-15,Contract End,Higher Studies,Yes,45
+EXIT_01507,EMP_04831,2022-12-21,Better Compensation,,No,15
+EXIT_01508,EMP_04835,2024-08-19,Manager Issues,Retirement,Yes,90
+EXIT_01509,EMP_04836,2025-01-19,Relocation,Retirement,Yes,60
+EXIT_01510,EMP_04837,2023-11-28,Academic Workload,Higher Studies,No,90
+EXIT_01511,EMP_04838,2023-05-15,Retirement,,No,15
+EXIT_01512,EMP_04842,2023-07-05,Manager Issues,Academic Workload,No,90
+EXIT_01513,EMP_04843,2024-03-28,Contract End,,No,30
+EXIT_01514,EMP_04850,2025-03-24,Relocation,Career Growth,No,30
+EXIT_01515,EMP_04852,2024-02-02,Academic Workload,,No,60
+EXIT_01516,EMP_04854,2025-10-12,Relocation,Academic Workload,No,30
+EXIT_01517,EMP_04855,2021-07-27,Better Compensation,Academic Workload,Yes,90
+EXIT_01518,EMP_04857,2025-07-23,Career Growth,Retirement,No,30
+EXIT_01519,EMP_04858,2025-08-12,Manager Issues,Retirement,Yes,30
+EXIT_01520,EMP_04861,2023-02-09,Contract End,Manager Issues,No,45
+EXIT_01521,EMP_04870,2025-03-28,Work-Life Balance,,No,30
+EXIT_01522,EMP_04874,2025-12-14,Better Compensation,Contract End,Yes,45
+EXIT_01523,EMP_04875,2025-07-18,Retirement,Contract End,Yes,30
+EXIT_01524,EMP_04877,2023-08-18,Higher Studies,,No,60
+EXIT_01525,EMP_04881,2022-01-20,Contract End,Higher Studies,Yes,30
+EXIT_01526,EMP_04883,2024-01-28,Better Compensation,,Yes,60
+EXIT_01527,EMP_04888,2025-01-28,Contract End,Work-Life Balance,Yes,45
+EXIT_01528,EMP_04889,2025-12-04,Career Growth,,Yes,45
+EXIT_01529,EMP_04892,2022-08-03,Contract End,Better Compensation,Yes,90
+EXIT_01530,EMP_04895,2024-08-01,Academic Workload,Contract End,No,30
+EXIT_01531,EMP_04896,2024-06-05,Academic Workload,,No,45
+EXIT_01532,EMP_04898,2024-02-09,Contract End,,No,15
+EXIT_01533,EMP_04904,2021-06-26,Higher Studies,Relocation,Yes,30
+EXIT_01534,EMP_04909,2025-08-05,Academic Workload,Manager Issues,No,30
+EXIT_01535,EMP_04913,2021-10-05,Career Growth,Academic Workload,Yes,60
+EXIT_01536,EMP_04914,2022-12-06,Academic Workload,Personal Reasons,No,30
+EXIT_01537,EMP_04917,2024-08-02,Better Compensation,,Yes,15
+EXIT_01538,EMP_04918,2023-08-11,Relocation,,No,45
+EXIT_01539,EMP_04927,2024-10-22,Contract End,Manager Issues,No,45
+EXIT_01540,EMP_04932,2025-05-20,Academic Workload,Career Growth,No,30
+EXIT_01541,EMP_04939,2025-12-25,Retirement,,Yes,30
+EXIT_01542,EMP_04941,2025-08-20,Work-Life Balance,,Yes,60
+EXIT_01543,EMP_04942,2023-09-07,Academic Workload,Personal Reasons,No,15
+EXIT_01544,EMP_04943,2024-12-04,Work-Life Balance,,Yes,45
+EXIT_01545,EMP_04947,2021-06-25,Relocation,Academic Workload,Yes,15
+EXIT_01546,EMP_04948,2024-12-26,Better Compensation,Retirement,Yes,30
+EXIT_01547,EMP_04957,2025-01-15,Retirement,Career Growth,No,30
+EXIT_01548,EMP_04960,2024-07-22,Better Compensation,,No,45
+EXIT_01549,EMP_04967,2022-08-11,Contract End,,Yes,30
+EXIT_01550,EMP_04969,2024-01-03,Better Compensation,,No,30
+EXIT_01551,EMP_04970,2025-06-08,Better Compensation,Relocation,Yes,60
+EXIT_01552,EMP_04971,2025-07-20,Retirement,Higher Studies,Yes,45
+EXIT_01553,EMP_04974,2025-06-26,Better Compensation,Higher Studies,Yes,30
+EXIT_01554,EMP_04979,2023-12-04,Work-Life Balance,,Yes,60
+EXIT_01555,EMP_04981,2021-01-21,Manager Issues,Higher Studies,No,60
+EXIT_01556,EMP_04982,2021-07-13,Relocation,Career Growth,Yes,30
+EXIT_01557,EMP_04983,2023-10-27,Work-Life Balance,Manager Issues,Yes,90
+EXIT_01558,EMP_04986,2022-07-08,Higher Studies,,No,90
+EXIT_01559,EMP_04991,2021-10-12,Contract End,,Yes,30
+EXIT_01560,EMP_04999,2023-12-13,Contract End,Retirement,Yes,45
+EXIT_01561,EMP_05001,2021-08-03,Better Compensation,Relocation,Yes,15
+EXIT_01562,EMP_05002,2022-10-01,Better Compensation,Manager Issues,Yes,30
+EXIT_01563,EMP_05005,2024-07-03,Higher Studies,Contract End,Yes,30
+EXIT_01564,EMP_05008,2023-06-14,Manager Issues,Better Compensation,No,45
+EXIT_01565,EMP_05014,2024-01-25,Retirement,,No,90
+EXIT_01566,EMP_05015,2025-12-06,Retirement,Academic Workload,Yes,30
+EXIT_01567,EMP_05017,2025-09-15,Better Compensation,,No,30
+EXIT_01568,EMP_05020,2023-12-09,Academic Workload,Personal Reasons,Yes,60
+EXIT_01569,EMP_05027,2025-06-09,Academic Workload,Manager Issues,No,60
+EXIT_01570,EMP_05028,2022-02-20,Higher Studies,,No,15
+EXIT_01571,EMP_05031,2022-10-07,Better Compensation,Personal Reasons,Yes,45
+EXIT_01572,EMP_05034,2025-11-04,Academic Workload,,No,30
+EXIT_01573,EMP_05035,2022-10-04,Better Compensation,Contract End,Yes,30
+EXIT_01574,EMP_05040,2025-07-17,Contract End,Academic Workload,Yes,15
+EXIT_01575,EMP_05045,2024-06-07,Better Compensation,Relocation,No,15
+EXIT_01576,EMP_05046,2022-05-19,Work-Life Balance,,Yes,30
+EXIT_01577,EMP_05047,2024-08-18,Better Compensation,Retirement,No,45
+EXIT_01578,EMP_05049,2025-08-17,Manager Issues,Retirement,No,30
+EXIT_01579,EMP_05051,2023-01-06,Manager Issues,,No,30
+EXIT_01580,EMP_05061,2021-06-06,Career Growth,,Yes,30
+EXIT_01581,EMP_05062,2023-06-08,Contract End,,No,90
+EXIT_01582,EMP_05067,2022-07-04,Career Growth,Higher Studies,No,60
+EXIT_01583,EMP_05073,2021-01-25,Retirement,,Yes,45
+EXIT_01584,EMP_05081,2024-08-10,Career Growth,,Yes,30
+EXIT_01585,EMP_05085,2022-05-22,Academic Workload,,No,30
+EXIT_01586,EMP_05086,2023-05-20,Contract End,Personal Reasons,Yes,45
+EXIT_01587,EMP_05091,2023-12-19,Contract End,Personal Reasons,Yes,60
+EXIT_01588,EMP_05094,2025-12-21,Contract End,,Yes,30
+EXIT_01589,EMP_05095,2023-06-27,Contract End,Higher Studies,Yes,45
+EXIT_01590,EMP_05097,2023-04-12,Retirement,,Yes,60
+EXIT_01591,EMP_05101,2025-01-18,Career Growth,,Yes,45
+EXIT_01592,EMP_05102,2024-09-21,Better Compensation,Relocation,Yes,30
+EXIT_01593,EMP_05107,2023-01-19,Higher Studies,,Yes,30
+EXIT_01594,EMP_05108,2024-08-17,Retirement,Relocation,Yes,15
+EXIT_01595,EMP_05110,2023-12-05,Better Compensation,,Yes,30
+EXIT_01596,EMP_05111,2022-07-02,Better Compensation,Manager Issues,Yes,30
+EXIT_01597,EMP_05112,2025-08-10,Manager Issues,,Yes,30
+EXIT_01598,EMP_05115,2024-12-22,Higher Studies,,Yes,45
+EXIT_01599,EMP_05118,2025-12-28,Higher Studies,,No,15
+EXIT_01600,EMP_05125,2025-07-10,Retirement,,Yes,30
+EXIT_01601,EMP_05130,2025-08-19,Relocation,Retirement,Yes,30
+EXIT_01602,EMP_05137,2023-01-27,Relocation,,Yes,30
+EXIT_01603,EMP_05139,2025-12-08,Better Compensation,Manager Issues,Yes,30
+EXIT_01604,EMP_05146,2025-02-12,Relocation,Work-Life Balance,Yes,30
+EXIT_01605,EMP_05150,2025-06-20,Contract End,,Yes,45
+EXIT_01606,EMP_05151,2024-12-12,Academic Workload,Work-Life Balance,Yes,90
+EXIT_01607,EMP_05152,2024-12-02,Higher Studies,Work-Life Balance,Yes,45
+EXIT_01608,EMP_05153,2025-06-06,Better Compensation,Relocation,Yes,30
+EXIT_01609,EMP_05162,2024-06-01,Contract End,Relocation,No,60
+EXIT_01610,EMP_05168,2021-03-13,Academic Workload,,No,30
+EXIT_01611,EMP_05172,2025-11-14,Relocation,Personal Reasons,Yes,60
+EXIT_01612,EMP_05177,2025-07-20,Relocation,,Yes,30
+EXIT_01613,EMP_05180,2023-05-20,Retirement,Personal Reasons,Yes,45
+EXIT_01614,EMP_05183,2024-05-12,Contract End,Higher Studies,Yes,30
+EXIT_01615,EMP_05187,2025-06-23,Retirement,,No,30
+EXIT_01616,EMP_05188,2021-01-28,Relocation,Retirement,Yes,45
+EXIT_01617,EMP_05196,2025-08-31,Academic Workload,Career Growth,No,30
+EXIT_01618,EMP_05199,2022-02-13,Retirement,Career Growth,Yes,45
+EXIT_01619,EMP_05200,2022-01-07,Contract End,Academic Workload,No,30
+EXIT_01620,EMP_05201,2023-08-14,Retirement,Contract End,Yes,30
+EXIT_01621,EMP_05204,2025-02-23,Academic Workload,Career Growth,Yes,45
+EXIT_01622,EMP_05205,2021-09-04,Manager Issues,,No,15
+EXIT_01623,EMP_05214,2022-04-25,Contract End,,No,90
+EXIT_01624,EMP_05215,2025-11-07,Work-Life Balance,Personal Reasons,Yes,30
+EXIT_01625,EMP_05219,2024-04-24,Work-Life Balance,Manager Issues,Yes,30
+EXIT_01626,EMP_05222,2025-01-15,Contract End,Academic Workload,Yes,60
+EXIT_01627,EMP_05225,2025-10-28,Academic Workload,,Yes,45
+EXIT_01628,EMP_05226,2021-01-19,Higher Studies,,No,90
+EXIT_01629,EMP_05227,2023-07-03,Retirement,Career Growth,Yes,30
+EXIT_01631,EMP_05231,2025-04-19,Contract End,Higher Studies,Yes,30
+EXIT_01632,EMP_05232,2025-12-03,Better Compensation,Retirement,Yes,30
+EXIT_01633,EMP_05233,2025-06-04,Manager Issues,Personal Reasons,Yes,15
+EXIT_01634,EMP_05235,2021-08-20,Work-Life Balance,Contract End,Yes,30
+EXIT_01635,EMP_05237,2024-02-12,Work-Life Balance,Personal Reasons,No,60
+EXIT_01636,EMP_05238,2022-03-12,Manager Issues,Better Compensation,No,60
+EXIT_01637,EMP_05244,2025-08-24,Academic Workload,Personal Reasons,No,30
+EXIT_01638,EMP_05245,2025-01-18,Contract End,Manager Issues,Yes,30
+EXIT_01639,EMP_05249,2025-03-23,Career Growth,Relocation,Yes,90
+EXIT_01640,EMP_05256,2023-01-28,Better Compensation,,No,45
+EXIT_01641,EMP_05257,2022-01-02,Relocation,Higher Studies,Yes,30
+EXIT_01642,EMP_05259,2024-09-01,Contract End,Better Compensation,Yes,30
+EXIT_01643,EMP_05262,2022-08-27,Manager Issues,Contract End,No,60
+EXIT_01644,EMP_05272,2024-06-03,Contract End,Work-Life Balance,No,30
+EXIT_01645,EMP_05273,2022-02-25,Contract End,Retirement,Yes,60
+EXIT_01646,EMP_05277,2024-02-22,Academic Workload,,No,45
+EXIT_01647,EMP_05283,2024-04-25,Contract End,,Yes,45
+EXIT_01648,EMP_05284,2022-01-01,Academic Workload,Manager Issues,Yes,15
+EXIT_01649,EMP_05285,2025-01-22,Academic Workload,,No,30
+EXIT_01650,EMP_05287,2022-08-10,Contract End,Career Growth,No,30
+EXIT_01651,EMP_05291,2022-06-12,Manager Issues,,No,45
+EXIT_01652,EMP_05295,2024-07-08,Academic Workload,,No,15
+EXIT_01653,EMP_05296,2023-07-25,Better Compensation,,Yes,30
+EXIT_01654,EMP_05298,2024-06-01,Contract End,,No,30
+EXIT_01655,EMP_05301,2022-08-08,Work-Life Balance,,Yes,45
+EXIT_01656,EMP_05303,2025-08-20,Better Compensation,Contract End,Yes,30
+EXIT_01657,EMP_05305,2024-12-13,Better Compensation,,Yes,30
+EXIT_01658,EMP_05307,2021-02-19,Academic Workload,,Yes,15
+EXIT_01659,EMP_05309,2025-01-11,Retirement,Contract End,No,30
+EXIT_01660,EMP_05312,2025-03-18,Manager Issues,Academic Workload,Yes,30
+EXIT_01661,EMP_05313,2025-05-18,Retirement,Manager Issues,Yes,30
+EXIT_01662,EMP_05317,2021-05-19,Career Growth,Academic Workload,Yes,60
+EXIT_01663,EMP_05318,2022-05-16,Retirement,,Yes,15
+EXIT_01664,EMP_05320,2023-07-20,Higher Studies,,Yes,30
+EXIT_01665,EMP_05325,2023-07-22,Better Compensation,Personal Reasons,Yes,30
+EXIT_01666,EMP_05326,2022-10-04,Career Growth,Manager Issues,No,30
+EXIT_01667,EMP_05329,2025-07-27,Contract End,Career Growth,Yes,30
+EXIT_01668,EMP_05330,2024-01-21,Academic Workload,Relocation,No,30
+EXIT_01669,EMP_05332,2023-07-10,Work-Life Balance,Relocation,Yes,30
+EXIT_01670,EMP_05333,2022-11-24,Relocation,,Yes,30
+EXIT_01671,EMP_05334,2025-01-22,Work-Life Balance,Higher Studies,Yes,30
+EXIT_01672,EMP_05335,2024-08-14,Career Growth,,Yes,30
+EXIT_01673,EMP_05336,2023-10-06,Better Compensation,Retirement,Yes,30
+EXIT_01674,EMP_05339,2025-08-06,Relocation,Manager Issues,Yes,30
+EXIT_01675,EMP_05340,2024-01-21,Higher Studies,Manager Issues,Yes,30
+EXIT_01676,EMP_05342,2024-06-06,Career Growth,Personal Reasons,Yes,60
+EXIT_01677,EMP_05343,2021-08-06,Retirement,Relocation,No,60
+EXIT_01678,EMP_05350,2025-08-20,Better Compensation,Contract End,Yes,60
+EXIT_01679,EMP_05354,2021-01-05,Retirement,Academic Workload,Yes,45
+EXIT_01680,EMP_05364,2023-12-09,Academic Workload,Career Growth,No,30
+EXIT_01681,EMP_05369,2025-07-20,Work-Life Balance,,No,30
+EXIT_01682,EMP_05375,2022-12-04,Work-Life Balance,Retirement,Yes,90
+EXIT_01683,EMP_05377,2025-07-16,Academic Workload,,No,30
+EXIT_01684,EMP_05385,2022-08-03,Work-Life Balance,Manager Issues,Yes,60
+EXIT_01685,EMP_05386,2021-02-22,Higher Studies,Better Compensation,Yes,15
+EXIT_01686,EMP_05389,2022-02-03,Career Growth,Manager Issues,Yes,30
+EXIT_01687,EMP_05393,2024-05-19,Relocation,,Yes,15
+EXIT_01688,EMP_05394,2025-06-27,Higher Studies,Relocation,Yes,90
+EXIT_01689,EMP_05396,2024-08-10,Academic Workload,,No,90
+EXIT_01690,EMP_05401,2024-12-04,Better Compensation,Academic Workload,No,30
+EXIT_01691,EMP_05403,2025-12-01,Manager Issues,,No,60
+EXIT_01692,EMP_05404,2024-06-22,Retirement,,No,30
+EXIT_01693,EMP_05406,2023-06-24,Academic Workload,Retirement,No,60
+EXIT_01694,EMP_05408,2025-08-06,Retirement,,No,60
+EXIT_01695,EMP_05413,2024-06-05,Academic Workload,Retirement,No,30
+EXIT_01696,EMP_05414,2023-01-05,Manager Issues,Academic Workload,Yes,30
+EXIT_01697,EMP_05417,2025-08-16,Work-Life Balance,Career Growth,No,30
+EXIT_01698,EMP_05419,2021-03-04,Work-Life Balance,Retirement,No,60
+EXIT_01699,EMP_05422,2021-05-12,Contract End,Better Compensation,No,30
+EXIT_01700,EMP_05426,2022-07-16,Retirement,Higher Studies,Yes,45
+EXIT_01701,EMP_05427,2023-07-19,Manager Issues,Better Compensation,No,30
+EXIT_01702,EMP_05428,2021-09-25,Academic Workload,,No,60
+EXIT_01703,EMP_05430,2023-06-09,Better Compensation,Work-Life Balance,Yes,45
+EXIT_01704,EMP_05432,2025-10-21,Manager Issues,Personal Reasons,No,30
+EXIT_01705,EMP_05437,2025-07-12,Manager Issues,,No,15
+EXIT_01706,EMP_05438,2024-12-12,Contract End,Relocation,No,30
+EXIT_01707,EMP_05440,2021-10-16,Contract End,Career Growth,Yes,30
+EXIT_01708,EMP_05446,2024-01-10,Career Growth,Relocation,Yes,30
+EXIT_01709,EMP_05449,2025-12-15,Manager Issues,Career Growth,No,30
+EXIT_01710,EMP_05461,2025-08-03,Retirement,Higher Studies,No,60
+EXIT_01711,EMP_05462,2024-09-17,Academic Workload,Retirement,No,45
+EXIT_01712,EMP_05466,2025-06-01,Relocation,,No,60
+EXIT_01713,EMP_05473,2023-08-05,Academic Workload,Personal Reasons,No,90
+EXIT_01714,EMP_05474,2025-12-18,Better Compensation,Higher Studies,Yes,15
+EXIT_01715,EMP_05475,2025-09-06,Manager Issues,Better Compensation,No,45
+EXIT_01716,EMP_05484,2023-07-25,Manager Issues,Academic Workload,No,15
+EXIT_01717,EMP_05491,2023-07-01,Retirement,Personal Reasons,Yes,60
+EXIT_01718,EMP_05495,2023-01-28,Contract End,Better Compensation,No,15
+EXIT_01719,EMP_05498,2025-06-08,Academic Workload,Career Growth,No,60
+EXIT_01720,EMP_05500,2025-07-18,Better Compensation,Personal Reasons,Yes,30
+EXIT_01721,EMP_05501,2025-12-17,Manager Issues,Personal Reasons,Yes,60
+EXIT_01722,EMP_05505,2022-06-19,Work-Life Balance,,No,30
+EXIT_01723,EMP_05507,2023-01-05,Better Compensation,Manager Issues,Yes,45
+EXIT_01724,EMP_05514,2025-09-14,Relocation,Work-Life Balance,Yes,15
+EXIT_01725,EMP_05518,2025-07-28,Contract End,Career Growth,Yes,90
+EXIT_01726,EMP_05519,2025-10-02,Better Compensation,Contract End,Yes,30
+EXIT_01727,EMP_05520,2024-12-04,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01728,EMP_05524,2024-07-05,Better Compensation,Personal Reasons,No,30
+EXIT_01729,EMP_05525,2021-01-25,Better Compensation,,No,30
+EXIT_01730,EMP_05526,2022-01-01,Relocation,Higher Studies,No,30
+EXIT_01731,EMP_05535,2024-07-03,Higher Studies,,Yes,15
+EXIT_01732,EMP_05536,2022-07-21,Relocation,Higher Studies,Yes,60
+EXIT_01733,EMP_05539,2023-04-05,Relocation,Career Growth,Yes,15
+EXIT_01734,EMP_05540,2025-04-25,Contract End,Higher Studies,Yes,90
+EXIT_01735,EMP_05541,2025-07-07,Relocation,,Yes,30
+EXIT_01736,EMP_05549,2021-11-02,Academic Workload,Higher Studies,Yes,60
+EXIT_01737,EMP_05554,2025-07-05,Better Compensation,,No,60
+EXIT_01738,EMP_05556,2023-03-06,Relocation,Higher Studies,Yes,30
+EXIT_01739,EMP_05558,2024-08-02,Retirement,,Yes,30
+EXIT_01740,EMP_05564,2025-01-03,Academic Workload,,Yes,90
+EXIT_01741,EMP_05567,2023-12-12,Academic Workload,Career Growth,No,30
+EXIT_01742,EMP_05569,2024-02-10,Better Compensation,Manager Issues,No,60
+EXIT_01743,EMP_05570,2023-08-04,Work-Life Balance,Retirement,Yes,90
+EXIT_01744,EMP_05574,2025-04-05,Career Growth,,Yes,45
+EXIT_01745,EMP_05575,2025-06-02,Academic Workload,Better Compensation,Yes,45
+EXIT_01746,EMP_05590,2025-09-26,Retirement,Personal Reasons,No,60
+EXIT_01747,EMP_05594,2025-05-17,Contract End,Academic Workload,Yes,60
+EXIT_01748,EMP_05596,2024-07-06,Academic Workload,,No,30
+EXIT_01749,EMP_05597,2024-09-10,Manager Issues,Higher Studies,No,30
+EXIT_01750,EMP_05602,2022-12-14,Higher Studies,Personal Reasons,Yes,60
+EXIT_01751,EMP_05604,2023-07-22,Retirement,Work-Life Balance,No,30
+EXIT_01752,EMP_05615,2025-12-24,Higher Studies,,No,15
+EXIT_01753,EMP_05626,2025-06-14,Retirement,Personal Reasons,Yes,15
+EXIT_01754,EMP_05627,2025-11-30,Better Compensation,Higher Studies,Yes,30
+EXIT_01755,EMP_05629,2022-06-22,Higher Studies,,Yes,45
+EXIT_01756,EMP_05633,2021-07-14,Contract End,,Yes,30
+EXIT_01757,EMP_05634,2023-07-06,Manager Issues,,No,30
+EXIT_01758,EMP_05646,2024-12-21,Better Compensation,,Yes,30
+EXIT_01759,EMP_05647,2023-01-25,Academic Workload,Manager Issues,No,90
+EXIT_01760,EMP_05648,2023-06-23,Higher Studies,Work-Life Balance,No,30
+EXIT_01761,EMP_05649,2025-07-22,Higher Studies,,Yes,30
+EXIT_01762,EMP_05651,2023-07-12,Career Growth,Higher Studies,Yes,30
+EXIT_01763,EMP_05654,2022-01-01,Academic Workload,,No,30
+EXIT_01764,EMP_05662,2025-06-26,Better Compensation,,Yes,30
+EXIT_01765,EMP_05664,2025-04-25,Better Compensation,Career Growth,Yes,90
+EXIT_01766,EMP_05666,2024-03-06,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01767,EMP_05667,2021-08-09,Career Growth,Relocation,No,60
+EXIT_01768,EMP_05668,2025-07-11,Contract End,Work-Life Balance,Yes,30
+EXIT_01769,EMP_05670,2025-07-10,Relocation,Work-Life Balance,No,15
+EXIT_01770,EMP_05671,2024-01-14,Better Compensation,Relocation,Yes,30
+EXIT_01771,EMP_05683,2025-08-21,Retirement,Manager Issues,Yes,90
+EXIT_01772,EMP_05688,2021-07-17,Manager Issues,,No,90
+EXIT_01773,EMP_05689,2022-07-18,Better Compensation,,Yes,30
+EXIT_01774,EMP_05692,2021-07-15,Better Compensation,Higher Studies,Yes,45
+EXIT_01775,EMP_05693,2022-10-06,Retirement,,No,30
+EXIT_01776,EMP_05694,2025-07-10,Academic Workload,,No,90
+EXIT_01777,EMP_05699,2023-07-11,Career Growth,Manager Issues,Yes,45
+EXIT_01778,EMP_05701,2021-07-23,Manager Issues,Personal Reasons,No,45
+EXIT_01779,EMP_05709,2025-06-20,Higher Studies,Work-Life Balance,Yes,30
+EXIT_01780,EMP_05710,2021-01-26,Academic Workload,Career Growth,No,30
+EXIT_01781,EMP_05711,2024-03-07,Retirement,,No,30
+EXIT_01782,EMP_05715,2024-08-01,Higher Studies,,Yes,30
+EXIT_01783,EMP_05716,2024-05-20,Academic Workload,Better Compensation,No,60
+EXIT_01784,EMP_05722,2024-01-01,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01785,EMP_05725,2024-07-07,Academic Workload,,No,60
+EXIT_01786,EMP_05730,2023-12-27,Better Compensation,,No,90
+EXIT_01787,EMP_05735,2021-01-20,Better Compensation,Personal Reasons,Yes,30
+EXIT_01788,EMP_05752,2021-06-04,Academic Workload,Relocation,No,30
+EXIT_01789,EMP_05756,2025-09-17,Retirement,Work-Life Balance,No,30
+EXIT_01790,EMP_05760,2025-01-08,Better Compensation,Contract End,No,15
+EXIT_01791,EMP_05761,2025-07-11,Relocation,,No,90
+EXIT_01792,EMP_05762,2025-11-01,Academic Workload,Manager Issues,Yes,45
+EXIT_01793,EMP_05766,2023-11-11,Better Compensation,Relocation,No,30
+EXIT_01794,EMP_05774,2022-07-07,Work-Life Balance,Higher Studies,No,30
+EXIT_01795,EMP_05779,2025-07-17,Academic Workload,Higher Studies,No,30
+EXIT_01796,EMP_05780,2025-12-12,Work-Life Balance,Personal Reasons,Yes,45
+EXIT_01797,EMP_05781,2024-07-16,Academic Workload,Contract End,No,30
+EXIT_01798,EMP_05784,2024-05-27,Contract End,Academic Workload,No,60
+EXIT_01799,EMP_05793,2024-06-04,Career Growth,,No,30
+EXIT_01800,EMP_05794,2024-08-12,Career Growth,,No,30
+EXIT_01801,EMP_05797,2023-02-04,Work-Life Balance,Relocation,Yes,15
+EXIT_01802,EMP_05800,2024-01-14,Better Compensation,Personal Reasons,No,30
+EXIT_01803,EMP_05804,2024-08-05,Academic Workload,Higher Studies,No,30
+EXIT_01804,EMP_05807,2024-01-23,Better Compensation,,Yes,30
+EXIT_01805,EMP_05810,2023-04-17,Career Growth,Academic Workload,Yes,30
+EXIT_01806,EMP_05811,2022-08-03,Academic Workload,Better Compensation,No,30
+EXIT_01807,EMP_05812,2024-07-25,Manager Issues,Contract End,No,60
+EXIT_01808,EMP_05814,2025-08-19,Contract End,,No,30
+EXIT_01809,EMP_05815,2024-07-06,Better Compensation,,No,30
+EXIT_01810,EMP_05818,2023-12-08,Retirement,Higher Studies,Yes,30
+EXIT_01811,EMP_05819,2021-01-06,Manager Issues,,No,30
+EXIT_01812,EMP_05820,2021-06-04,Academic Workload,Retirement,No,30
+EXIT_01813,EMP_05822,2023-06-06,Relocation,Work-Life Balance,Yes,45
+EXIT_01814,EMP_05825,2023-08-16,Academic Workload,,Yes,30
+EXIT_01815,EMP_05826,2025-06-28,Relocation,,No,45
+EXIT_01816,EMP_05829,2023-06-18,Academic Workload,,No,30
+EXIT_01817,EMP_05838,2025-12-18,Manager Issues,Career Growth,Yes,90
+EXIT_01819,EMP_05841,2022-07-03,Work-Life Balance,,Yes,60
+EXIT_01820,EMP_05842,2024-09-26,Better Compensation,Career Growth,Yes,15
+EXIT_01821,EMP_05845,2022-12-03,Work-Life Balance,,Yes,30
+EXIT_01822,EMP_05846,2022-12-12,Better Compensation,,Yes,60
+EXIT_01823,EMP_05847,2025-12-06,Higher Studies,Retirement,Yes,30
+EXIT_01824,EMP_05849,2024-03-02,Work-Life Balance,,Yes,15
+EXIT_01825,EMP_05853,2024-12-04,Academic Workload,Work-Life Balance,No,60
+EXIT_01826,EMP_05854,2023-07-26,Higher Studies,,Yes,30
+EXIT_01827,EMP_05870,2024-06-24,Retirement,Personal Reasons,Yes,30
+EXIT_01828,EMP_05872,2025-01-24,Higher Studies,Work-Life Balance,Yes,60
+EXIT_01829,EMP_05875,2025-10-24,Manager Issues,,No,30
+EXIT_01830,EMP_05883,2023-07-19,Relocation,Contract End,No,45
+EXIT_01831,EMP_05884,2025-10-22,Better Compensation,Manager Issues,Yes,30
+EXIT_01832,EMP_05887,2025-04-05,Academic Workload,,Yes,60
+EXIT_01833,EMP_05891,2021-07-22,Better Compensation,Retirement,Yes,45
+EXIT_01834,EMP_05893,2024-07-05,Work-Life Balance,,Yes,60
+EXIT_01835,EMP_05894,2025-08-27,Better Compensation,,Yes,30
+EXIT_01836,EMP_05898,2021-05-27,Manager Issues,Retirement,No,30
+EXIT_01837,EMP_05902,2025-01-01,Work-Life Balance,Manager Issues,Yes,30
+EXIT_01838,EMP_05904,2024-12-24,Relocation,Work-Life Balance,Yes,45
+EXIT_01839,EMP_05906,2024-09-23,Academic Workload,Contract End,No,30
+EXIT_01840,EMP_05911,2025-07-17,Academic Workload,Career Growth,No,90
+EXIT_01841,EMP_05917,2025-10-02,Higher Studies,Better Compensation,Yes,90
+EXIT_01842,EMP_05918,2024-12-18,Work-Life Balance,,Yes,60
+EXIT_01843,EMP_05922,2021-06-23,Contract End,Personal Reasons,Yes,60
+EXIT_01844,EMP_05924,2022-08-07,Better Compensation,Work-Life Balance,Yes,60
+EXIT_01845,EMP_05937,2022-07-21,Manager Issues,Personal Reasons,No,60
+EXIT_01846,EMP_05939,2024-07-21,Higher Studies,Work-Life Balance,Yes,60
+EXIT_01847,EMP_05948,2022-09-22,Higher Studies,Relocation,No,30
+EXIT_01848,EMP_05952,2024-09-26,Retirement,,Yes,60
+EXIT_01849,EMP_05956,2023-07-06,Contract End,Better Compensation,Yes,15
+EXIT_01850,EMP_05960,2021-07-10,Better Compensation,Academic Workload,Yes,30
+EXIT_01851,EMP_05962,2023-10-20,Manager Issues,Work-Life Balance,No,30
+EXIT_01852,EMP_05965,2023-11-10,Manager Issues,Better Compensation,No,45
+EXIT_01853,EMP_05968,2022-07-21,Career Growth,,Yes,60
+EXIT_01854,EMP_05970,2023-08-28,Relocation,Better Compensation,Yes,60
+EXIT_01855,EMP_05971,2025-10-07,Academic Workload,Contract End,No,45
+EXIT_01856,EMP_05974,2024-01-10,Retirement,,Yes,30
+EXIT_01857,EMP_05982,2022-06-13,Contract End,Higher Studies,No,30
+EXIT_01858,EMP_05983,2024-07-07,Manager Issues,,No,30
+EXIT_01859,EMP_05984,2023-12-24,Higher Studies,Personal Reasons,Yes,30
+EXIT_01860,EMP_05985,2023-07-01,Contract End,Work-Life Balance,No,90
+EXIT_01861,EMP_05987,2025-11-09,Career Growth,,Yes,30
+EXIT_01862,EMP_05988,2024-06-28,Relocation,,Yes,30
+EXIT_01863,EMP_05991,2024-12-20,Manager Issues,Academic Workload,No,45
+EXIT_01864,EMP_05993,2025-07-03,Manager Issues,Academic Workload,No,45
+EXIT_01865,EMP_05994,2025-06-12,Better Compensation,Contract End,Yes,30
+EXIT_01866,EMP_05996,2022-06-10,Relocation,,No,90
+EXIT_01867,EMP_05999,2025-12-13,Higher Studies,Relocation,No,30
+EXIT_01868,EMP_06002,2025-12-28,Manager Issues,Better Compensation,Yes,90
+EXIT_01869,EMP_06003,2024-01-19,Better Compensation,Relocation,Yes,30
+EXIT_01870,EMP_06004,2025-07-08,Work-Life Balance,Contract End,Yes,60
+EXIT_01871,EMP_06006,2025-11-02,Academic Workload,Work-Life Balance,No,30
+EXIT_01872,EMP_06007,2023-12-20,Contract End,Personal Reasons,Yes,30
+EXIT_01873,EMP_06008,2025-02-22,Manager Issues,Higher Studies,No,30
+EXIT_01874,EMP_06011,2022-12-14,Better Compensation,Career Growth,Yes,30
+EXIT_01875,EMP_06015,2021-07-21,Academic Workload,Relocation,No,60
+EXIT_01876,EMP_06017,2022-07-26,Academic Workload,Higher Studies,No,30
+EXIT_01877,EMP_06020,2024-01-16,Retirement,,No,15
+EXIT_01878,EMP_06025,2022-12-01,Manager Issues,,No,30
+EXIT_01879,EMP_06028,2025-06-03,Contract End,,Yes,45
+EXIT_01880,EMP_06031,2023-09-09,Contract End,Personal Reasons,Yes,30
+EXIT_01881,EMP_06035,2023-07-08,Better Compensation,Academic Workload,No,15
+EXIT_01882,EMP_06037,2025-12-07,Higher Studies,Better Compensation,No,30
+EXIT_01883,EMP_06038,2024-07-26,Contract End,Academic Workload,No,30
+EXIT_01884,EMP_06041,2022-12-12,Better Compensation,Retirement,No,45
+EXIT_01885,EMP_06043,2022-10-24,Contract End,Personal Reasons,Yes,45
+EXIT_01886,EMP_06045,2024-08-09,Academic Workload,Better Compensation,No,45
+EXIT_01887,EMP_06047,2025-08-12,Academic Workload,,Yes,90
+EXIT_01888,EMP_06048,2024-07-12,Better Compensation,,No,60
+EXIT_01889,EMP_06055,2025-08-19,Contract End,Higher Studies,No,30
+EXIT_01890,EMP_06059,2024-07-17,Academic Workload,Manager Issues,No,30
+EXIT_01891,EMP_06060,2025-10-01,Career Growth,Academic Workload,Yes,60
+EXIT_01892,EMP_06065,2024-07-17,Career Growth,,Yes,60
+EXIT_01893,EMP_06066,2025-09-16,Work-Life Balance,Retirement,Yes,60
+EXIT_01894,EMP_06071,2021-08-23,Work-Life Balance,Higher Studies,Yes,45
+EXIT_01895,EMP_06074,2021-05-27,Contract End,Retirement,Yes,30
+EXIT_01896,EMP_06079,2021-12-22,Manager Issues,Career Growth,Yes,60
+EXIT_01897,EMP_06080,2025-09-25,Career Growth,Higher Studies,Yes,30
+EXIT_01898,EMP_06083,2023-10-14,Better Compensation,,Yes,30
+EXIT_01899,EMP_06084,2023-09-06,Retirement,,Yes,30
+EXIT_01900,EMP_06087,2025-06-09,Manager Issues,Personal Reasons,No,45
+EXIT_01901,EMP_06088,2025-08-20,Contract End,Better Compensation,Yes,45
+EXIT_01902,EMP_06089,2021-07-06,Work-Life Balance,Retirement,Yes,90
+EXIT_01903,EMP_06091,2025-11-03,Contract End,,No,60
+EXIT_01904,EMP_06092,2025-11-21,Work-Life Balance,Academic Workload,Yes,45
+EXIT_01905,EMP_06093,2022-06-19,Contract End,,Yes,60
+EXIT_01906,EMP_06101,2024-01-05,Contract End,Manager Issues,Yes,45
+EXIT_01907,EMP_06103,2024-06-13,Relocation,Manager Issues,No,15
+EXIT_01908,EMP_06111,2022-10-05,Manager Issues,,No,45
+EXIT_01909,EMP_06113,2025-01-25,Higher Studies,Contract End,No,60
+EXIT_01910,EMP_06115,2024-05-04,Academic Workload,,Yes,30
+EXIT_01911,EMP_06121,2023-09-26,Academic Workload,,No,90
+EXIT_01912,EMP_06122,2024-07-21,Academic Workload,,Yes,30
+EXIT_01913,EMP_06123,2024-05-24,Manager Issues,,No,90
+EXIT_01914,EMP_06129,2023-08-29,Work-Life Balance,,Yes,45
+EXIT_01915,EMP_06132,2025-07-04,Retirement,Better Compensation,Yes,45
+EXIT_01916,EMP_06135,2023-10-06,Higher Studies,Career Growth,Yes,60
+EXIT_01917,EMP_06136,2025-02-07,Retirement,,No,45
+EXIT_01918,EMP_06137,2025-11-04,Retirement,Relocation,Yes,45
+EXIT_01919,EMP_06138,2022-06-07,Career Growth,Relocation,No,30
+EXIT_01920,EMP_06142,2023-12-01,Career Growth,,Yes,30
+EXIT_01921,EMP_06145,2023-06-09,Higher Studies,,No,60
+EXIT_01922,EMP_06147,2024-12-05,Better Compensation,Academic Workload,Yes,30
+EXIT_01923,EMP_06149,2021-08-24,Better Compensation,Personal Reasons,No,30
+EXIT_01924,EMP_06150,2023-06-11,Higher Studies,Contract End,No,30
+EXIT_01925,EMP_06152,2025-01-11,Work-Life Balance,Academic Workload,Yes,30
+EXIT_01926,EMP_06155,2024-06-16,Better Compensation,Relocation,Yes,30
+EXIT_01927,EMP_06159,2024-06-08,Contract End,,Yes,30
+EXIT_01928,EMP_06161,2022-09-03,Better Compensation,Work-Life Balance,Yes,30
+EXIT_01929,EMP_06165,2022-12-16,Contract End,Retirement,No,30
+EXIT_01930,EMP_06167,2024-03-10,Contract End,Manager Issues,Yes,30
+EXIT_01931,EMP_06168,2025-12-21,Manager Issues,,Yes,30
+EXIT_01932,EMP_06172,2021-07-18,Retirement,,Yes,30
+EXIT_01933,EMP_06176,2022-06-27,Better Compensation,,Yes,90
+EXIT_01934,EMP_06178,2022-03-20,Better Compensation,Higher Studies,No,30
+EXIT_01935,EMP_06182,2022-12-03,Work-Life Balance,Manager Issues,Yes,60
+EXIT_01936,EMP_06183,2025-08-19,Career Growth,,Yes,30
+EXIT_01937,EMP_06184,2022-12-14,Work-Life Balance,,No,30
+EXIT_01938,EMP_06187,2022-08-02,Relocation,,Yes,60
+EXIT_01939,EMP_06190,2022-07-03,Retirement,,Yes,15
+EXIT_01940,EMP_06192,2024-12-15,Better Compensation,,No,30
+EXIT_01941,EMP_06195,2021-12-10,Better Compensation,Personal Reasons,No,30
+EXIT_01942,EMP_06199,2024-06-05,Relocation,Higher Studies,No,15
+EXIT_01943,EMP_06202,2022-01-27,Retirement,,Yes,90
+EXIT_01944,EMP_06203,2022-05-03,Career Growth,Work-Life Balance,Yes,30
+EXIT_01945,EMP_06207,2022-12-17,Academic Workload,,No,90
+EXIT_01946,EMP_06208,2025-07-18,Contract End,Relocation,Yes,45
+EXIT_01947,EMP_06211,2024-12-10,Contract End,Manager Issues,Yes,30
+EXIT_01948,EMP_06221,2024-06-25,Career Growth,Higher Studies,No,30
+EXIT_01949,EMP_06222,2022-04-13,Better Compensation,Career Growth,Yes,30
+EXIT_01950,EMP_06228,2023-12-21,Contract End,Higher Studies,Yes,15
+EXIT_01951,EMP_06230,2024-10-16,Better Compensation,,Yes,30
+EXIT_01952,EMP_06234,2024-11-23,Better Compensation,Work-Life Balance,No,30
+EXIT_01953,EMP_06235,2023-08-08,Better Compensation,Retirement,Yes,60
+EXIT_01954,EMP_06236,2025-01-12,Better Compensation,,Yes,60
+EXIT_01955,EMP_06241,2025-06-19,Work-Life Balance,Retirement,No,15
+EXIT_01956,EMP_06242,2025-12-28,Manager Issues,Contract End,Yes,30
+EXIT_01957,EMP_06244,2022-03-06,Retirement,Personal Reasons,No,15
+EXIT_01958,EMP_06246,2024-11-03,Work-Life Balance,Manager Issues,Yes,45
+EXIT_01959,EMP_06247,2022-08-06,Work-Life Balance,,Yes,30
+EXIT_01960,EMP_06248,2024-06-20,Retirement,,Yes,15
+EXIT_01961,EMP_06251,2025-05-23,Career Growth,,Yes,60
+EXIT_01962,EMP_06253,2023-07-23,Retirement,Manager Issues,Yes,45
+EXIT_01963,EMP_06258,2023-01-24,Contract End,Higher Studies,No,30
+EXIT_01964,EMP_06262,2025-11-09,Retirement,,Yes,90
+EXIT_01965,EMP_06269,2024-01-09,Manager Issues,Better Compensation,Yes,60
+EXIT_01966,EMP_06272,2021-07-27,Contract End,Better Compensation,No,45
+EXIT_01967,EMP_06273,2021-12-17,Better Compensation,,Yes,30
+EXIT_01968,EMP_06274,2022-11-27,Better Compensation,,Yes,30
+EXIT_01969,EMP_06276,2025-07-25,Career Growth,Work-Life Balance,Yes,30
+EXIT_01970,EMP_06277,2021-05-15,Better Compensation,,Yes,30
+EXIT_01971,EMP_06283,2024-01-18,Contract End,Work-Life Balance,Yes,30
+EXIT_01972,EMP_06285,2023-06-23,Contract End,,No,30
+EXIT_01973,EMP_06286,2025-08-20,Work-Life Balance,Personal Reasons,Yes,90
+EXIT_01974,EMP_06294,2024-06-03,Better Compensation,,Yes,15
+EXIT_01975,EMP_06299,2024-08-02,Better Compensation,Academic Workload,Yes,30
+EXIT_01976,EMP_06301,2025-07-13,Career Growth,Work-Life Balance,Yes,30
+EXIT_01977,EMP_06304,2025-07-04,Higher Studies,,Yes,30
+EXIT_01978,EMP_06305,2023-12-23,Contract End,Work-Life Balance,Yes,30
+EXIT_01979,EMP_06306,2024-10-11,Higher Studies,Relocation,Yes,45
+EXIT_01980,EMP_06311,2024-07-18,Contract End,,Yes,60
+EXIT_01981,EMP_06316,2021-07-24,Better Compensation,Retirement,No,30
+EXIT_01982,EMP_06328,2024-06-08,Better Compensation,,No,60
+EXIT_01983,EMP_06337,2025-01-24,Manager Issues,Academic Workload,No,90
+EXIT_01984,EMP_06338,2024-08-21,Relocation,Manager Issues,No,30
+EXIT_01985,EMP_06340,2025-06-09,Higher Studies,Manager Issues,Yes,30
+EXIT_01986,EMP_06342,2023-07-21,Career Growth,,No,60
+EXIT_01987,EMP_06345,2025-12-15,Work-Life Balance,,Yes,15
+EXIT_01988,EMP_06347,2024-09-08,Retirement,,No,60
+EXIT_01989,EMP_06348,2024-05-27,Relocation,Manager Issues,Yes,30
+EXIT_01990,EMP_06350,2025-09-24,Better Compensation,Academic Workload,Yes,60
+EXIT_01991,EMP_06354,2025-10-16,Retirement,Contract End,Yes,30
+EXIT_01992,EMP_06357,2023-12-14,Better Compensation,Manager Issues,Yes,30
+EXIT_01993,EMP_06358,2025-06-18,Career Growth,Retirement,Yes,90
+EXIT_01994,EMP_06361,2024-07-11,Career Growth,Personal Reasons,Yes,30
+EXIT_01995,EMP_06365,2024-01-03,Retirement,Relocation,Yes,60
+EXIT_01996,EMP_06370,2021-11-03,Higher Studies,Career Growth,Yes,30
+EXIT_01997,EMP_06379,2021-01-23,Relocation,Manager Issues,No,90
+EXIT_01998,EMP_06382,2025-04-11,Work-Life Balance,Manager Issues,Yes,30
+EXIT_01999,EMP_06383,2023-08-28,Retirement,,No,90
+EXIT_02000,EMP_06385,2024-06-01,Academic Workload,Contract End,Yes,90
+EXIT_02001,EMP_06387,2024-06-10,Relocation,,Yes,30
+EXIT_02002,EMP_06388,2021-08-24,Contract End,Work-Life Balance,Yes,60
+EXIT_02003,EMP_06396,2021-07-13,Academic Workload,Career Growth,No,30
+EXIT_02004,EMP_06397,2025-01-20,Work-Life Balance,Personal Reasons,No,30
+EXIT_02005,EMP_06404,2025-06-21,Contract End,Career Growth,No,45
+EXIT_02006,EMP_06405,2021-02-16,Retirement,Work-Life Balance,Yes,90
+EXIT_02007,EMP_06406,2022-01-15,Career Growth,,No,90
+EXIT_02008,EMP_06409,2021-08-25,Academic Workload,Work-Life Balance,No,30
+EXIT_02009,EMP_06413,2024-09-10,Contract End,Personal Reasons,Yes,90
+EXIT_02010,EMP_06415,2025-08-24,Relocation,,Yes,30
+EXIT_02011,EMP_06417,2024-12-11,Contract End,Better Compensation,Yes,60
+EXIT_02012,EMP_06418,2025-07-09,Higher Studies,,No,60
+EXIT_02013,EMP_06420,2025-09-27,Academic Workload,Retirement,No,30
+EXIT_02014,EMP_06421,2023-08-12,Better Compensation,Retirement,Yes,60
+EXIT_02015,EMP_06423,2021-12-01,Academic Workload,,Yes,30
+EXIT_02016,EMP_06425,2025-10-18,Better Compensation,Contract End,Yes,45
+EXIT_02017,EMP_06426,2024-08-10,Higher Studies,,Yes,90
+EXIT_02018,EMP_06427,2021-08-23,Relocation,Better Compensation,Yes,30
+EXIT_02019,EMP_06432,2021-06-08,Better Compensation,Higher Studies,Yes,60
+EXIT_02020,EMP_06433,2023-08-07,Retirement,,Yes,30
+EXIT_02021,EMP_06442,2023-06-02,Contract End,Work-Life Balance,Yes,60
+EXIT_02022,EMP_06443,2025-02-04,Better Compensation,,Yes,60
+EXIT_02023,EMP_06444,2024-12-06,Retirement,Work-Life Balance,Yes,15
+EXIT_02024,EMP_06445,2025-09-18,Career Growth,Higher Studies,No,15
+EXIT_02025,EMP_06447,2023-02-22,Work-Life Balance,Manager Issues,No,30
+EXIT_02026,EMP_06456,2025-08-16,Career Growth,Better Compensation,Yes,30
+EXIT_02027,EMP_06460,2024-06-17,Work-Life Balance,,Yes,30
+EXIT_02028,EMP_06463,2022-08-03,Relocation,,Yes,30
+EXIT_02029,EMP_06465,2022-12-09,Contract End,Higher Studies,Yes,60
+EXIT_02030,EMP_06467,2022-10-21,Academic Workload,Relocation,Yes,30
+EXIT_02031,EMP_06471,2023-11-06,Work-Life Balance,,No,30
+EXIT_02032,EMP_06473,2023-09-07,Academic Workload,Higher Studies,Yes,45
+EXIT_02033,EMP_06476,2024-12-17,Higher Studies,Contract End,Yes,30
+EXIT_02034,EMP_06477,2021-01-11,Work-Life Balance,,Yes,45
+EXIT_02035,EMP_06478,2022-06-15,Work-Life Balance,,No,30
+EXIT_02036,EMP_06479,2024-06-23,Career Growth,Contract End,Yes,45
+EXIT_02037,EMP_06483,2022-09-29,Higher Studies,Personal Reasons,Yes,30
+EXIT_02038,EMP_06484,2023-06-25,Academic Workload,Retirement,Yes,30
+EXIT_02039,EMP_06488,2022-04-30,Higher Studies,,Yes,15
+EXIT_02040,EMP_06489,2024-08-10,Contract End,Retirement,Yes,15
+EXIT_02041,EMP_06499,2023-10-14,Better Compensation,,Yes,30
+EXIT_02042,EMP_06502,2025-08-02,Higher Studies,Career Growth,Yes,30
+EXIT_02043,EMP_06503,2023-07-14,Manager Issues,,No,30
+EXIT_02044,EMP_06507,2022-02-25,Career Growth,Manager Issues,Yes,30
+EXIT_02045,EMP_06510,2024-05-21,Better Compensation,Contract End,No,60
+EXIT_02046,EMP_06515,2021-01-22,Higher Studies,,Yes,30
+EXIT_02047,EMP_06517,2024-08-17,Academic Workload,Retirement,No,90
+EXIT_02048,EMP_06521,2021-12-25,Higher Studies,Career Growth,No,30
+EXIT_02049,EMP_06522,2025-07-23,Academic Workload,Retirement,No,60
+EXIT_02050,EMP_06526,2021-10-09,Manager Issues,Higher Studies,No,60
+EXIT_02051,EMP_06528,2021-09-25,Manager Issues,,Yes,60
+EXIT_02052,EMP_06537,2022-05-14,Work-Life Balance,Personal Reasons,Yes,30
+EXIT_02053,EMP_06538,2025-07-04,Retirement,,Yes,30
+EXIT_02054,EMP_06543,2023-07-05,Manager Issues,,No,30
+EXIT_02055,EMP_06546,2025-08-03,Career Growth,,Yes,30
+EXIT_02056,EMP_06547,2022-12-05,Higher Studies,,No,60
+EXIT_02057,EMP_06548,2025-11-20,Academic Workload,Retirement,No,30
+EXIT_02058,EMP_06552,2025-11-26,Career Growth,,No,30
+EXIT_02059,EMP_06556,2024-06-04,Manager Issues,Higher Studies,Yes,30
+EXIT_02060,EMP_06558,2023-07-19,Better Compensation,,Yes,60
+EXIT_02061,EMP_06561,2023-07-15,Higher Studies,Retirement,Yes,30
+EXIT_02062,EMP_06562,2025-05-02,Retirement,Contract End,Yes,30
+EXIT_02063,EMP_06564,2024-06-25,Relocation,Academic Workload,Yes,30
+EXIT_02064,EMP_06572,2021-06-24,Higher Studies,,Yes,90
+EXIT_02065,EMP_06575,2022-04-15,Manager Issues,Retirement,No,30
+EXIT_02066,EMP_06583,2022-01-07,Contract End,Career Growth,Yes,30
+EXIT_02067,EMP_06588,2025-10-17,Retirement,Contract End,No,30
+EXIT_02068,EMP_06590,2024-06-25,Work-Life Balance,,Yes,45
+EXIT_02069,EMP_06592,2025-12-01,Contract End,Relocation,No,30
+EXIT_02070,EMP_06593,2023-03-28,Academic Workload,,Yes,60
+EXIT_02071,EMP_06595,2024-01-05,Work-Life Balance,,No,45
+EXIT_02072,EMP_06598,2021-01-15,Better Compensation,,Yes,30
+EXIT_02073,EMP_06599,2022-09-14,Work-Life Balance,,Yes,30
+EXIT_02074,EMP_06602,2021-07-17,Career Growth,Retirement,Yes,30
+EXIT_02075,EMP_06617,2024-01-07,Better Compensation,Relocation,No,30
+EXIT_02076,EMP_06620,2024-11-16,Manager Issues,Better Compensation,Yes,45
+EXIT_02077,EMP_06625,2024-07-03,Contract End,,No,45
+EXIT_02078,EMP_06632,2025-06-14,Retirement,Better Compensation,Yes,45
+EXIT_02079,EMP_06633,2024-07-15,Retirement,Career Growth,No,90
+EXIT_02080,EMP_06637,2022-08-15,Manager Issues,Retirement,Yes,30
+EXIT_02081,EMP_06639,2022-06-23,Higher Studies,,No,30
+EXIT_02082,EMP_06644,2023-06-13,Manager Issues,Relocation,Yes,90
+EXIT_02083,EMP_06646,2022-08-17,Work-Life Balance,Academic Workload,Yes,45
+EXIT_02084,EMP_06648,2024-03-02,Higher Studies,Work-Life Balance,Yes,30
+EXIT_02085,EMP_06650,2025-01-14,Relocation,Better Compensation,Yes,60
+EXIT_02086,EMP_06652,2022-03-05,Career Growth,Personal Reasons,No,45
+EXIT_02087,EMP_06653,2021-08-24,Relocation,Academic Workload,Yes,60
+EXIT_02088,EMP_06654,2025-01-18,Higher Studies,Manager Issues,Yes,90
+EXIT_02089,EMP_06659,2025-11-19,Work-Life Balance,Relocation,Yes,30
+EXIT_02090,EMP_06664,2024-01-04,Better Compensation,Contract End,No,60
+EXIT_02091,EMP_06666,2024-01-15,Better Compensation,Higher Studies,No,15
+EXIT_02092,EMP_06667,2024-08-24,Better Compensation,Retirement,Yes,30
+EXIT_02093,EMP_06669,2025-07-03,Contract End,Better Compensation,Yes,30
+EXIT_02094,EMP_06673,2021-12-02,Better Compensation,Retirement,No,45
+EXIT_02095,EMP_06674,2022-05-01,Higher Studies,,Yes,30
+EXIT_02096,EMP_06675,2023-02-23,Retirement,Manager Issues,Yes,45
+EXIT_02097,EMP_06676,2025-04-21,Academic Workload,Personal Reasons,No,30
+EXIT_02098,EMP_06679,2025-08-23,Manager Issues,,No,15
+EXIT_02099,EMP_06681,2024-01-23,Academic Workload,Better Compensation,No,45
+EXIT_02100,EMP_06696,2025-12-11,Contract End,Relocation,Yes,30
+EXIT_02101,EMP_06697,2024-09-11,Manager Issues,,No,30
+EXIT_02102,EMP_06700,2025-02-22,Retirement,Higher Studies,No,30
+EXIT_02103,EMP_06702,2025-12-28,Higher Studies,Better Compensation,No,60
+EXIT_02104,EMP_06703,2021-08-26,Career Growth,Contract End,No,30
+EXIT_02105,EMP_06710,2024-12-22,Higher Studies,Academic Workload,No,60
+EXIT_02106,EMP_06714,2025-10-04,Work-Life Balance,Contract End,No,60
+EXIT_02107,EMP_06717,2024-07-17,Contract End,,No,30
+EXIT_02108,EMP_06718,2025-09-15,Better Compensation,,Yes,90
+EXIT_02109,EMP_06719,2024-07-09,Career Growth,Better Compensation,Yes,30
+EXIT_02110,EMP_06720,2025-07-20,Academic Workload,Manager Issues,No,30
+EXIT_02111,EMP_06721,2025-10-22,Contract End,Better Compensation,Yes,30
+EXIT_02112,EMP_06722,2022-06-06,Career Growth,,Yes,30
+EXIT_02113,EMP_06723,2025-10-20,Better Compensation,,No,90
+EXIT_02114,EMP_06725,2024-07-05,Better Compensation,Relocation,Yes,45
+EXIT_02115,EMP_06734,2025-06-17,Academic Workload,Better Compensation,No,30
+EXIT_02116,EMP_06738,2025-10-07,Manager Issues,,No,45
+EXIT_02117,EMP_06739,2022-06-17,Better Compensation,,No,60
+EXIT_02118,EMP_06740,2025-10-11,Better Compensation,Manager Issues,Yes,90
+EXIT_02119,EMP_06741,2022-12-05,Career Growth,Work-Life Balance,Yes,90
+EXIT_02120,EMP_06745,2025-10-26,Manager Issues,,No,15
+EXIT_02121,EMP_06746,2024-09-06,Retirement,Higher Studies,Yes,15
+EXIT_02122,EMP_06750,2023-10-07,Manager Issues,Personal Reasons,No,30
+EXIT_02123,EMP_06751,2022-10-02,Better Compensation,Academic Workload,No,60
+EXIT_02124,EMP_06752,2021-06-01,Manager Issues,Higher Studies,No,30
+EXIT_02125,EMP_06754,2025-09-01,Manager Issues,Academic Workload,No,30
+EXIT_02126,EMP_06755,2024-12-23,Relocation,Higher Studies,Yes,45
+EXIT_02127,EMP_06764,2025-06-15,Academic Workload,Contract End,No,30
+EXIT_02128,EMP_06765,2025-12-09,Higher Studies,Relocation,Yes,90
+EXIT_02129,EMP_06766,2022-01-13,Better Compensation,,Yes,30
+EXIT_02130,EMP_06767,2025-12-09,Retirement,,Yes,60
+EXIT_02131,EMP_06769,2021-07-10,Academic Workload,Relocation,No,30
+EXIT_02132,EMP_06771,2021-04-19,Work-Life Balance,Retirement,Yes,30
+EXIT_02133,EMP_06774,2025-07-08,Higher Studies,Contract End,Yes,45
+EXIT_02134,EMP_06776,2025-11-28,Work-Life Balance,Contract End,Yes,30
+EXIT_02135,EMP_06777,2023-06-05,Better Compensation,Academic Workload,Yes,45
+EXIT_02136,EMP_06781,2022-12-28,Work-Life Balance,Relocation,Yes,45
+EXIT_02137,EMP_06782,2021-06-08,Relocation,,No,45
+EXIT_02138,EMP_06784,2024-12-22,Career Growth,Manager Issues,Yes,60
+EXIT_02139,EMP_06789,2023-12-26,Contract End,,Yes,30
+EXIT_02140,EMP_06791,2023-09-26,Academic Workload,,Yes,90
+EXIT_02141,EMP_06794,2023-08-23,Better Compensation,,Yes,60
+EXIT_02142,EMP_06798,2022-03-21,Retirement,,No,60
+EXIT_02143,EMP_06800,2025-03-08,Higher Studies,Better Compensation,Yes,30
+EXIT_02144,EMP_06803,2021-05-05,Manager Issues,,No,30
+EXIT_02145,EMP_06805,2023-01-17,Better Compensation,,Yes,30
+EXIT_02146,EMP_06807,2024-07-03,Relocation,Retirement,Yes,30
+EXIT_02147,EMP_06816,2025-06-11,Relocation,,Yes,45
+EXIT_02148,EMP_06817,2022-05-17,Contract End,,Yes,15
+EXIT_02149,EMP_06818,2023-12-08,Career Growth,Personal Reasons,Yes,45
+EXIT_02150,EMP_06822,2025-07-06,Manager Issues,Relocation,Yes,30
+EXIT_02151,EMP_06824,2025-12-06,Academic Workload,Manager Issues,Yes,60
+EXIT_02152,EMP_06825,2025-12-21,Higher Studies,,No,60
+EXIT_02153,EMP_06834,2025-03-20,Retirement,,Yes,90
+EXIT_02154,EMP_06835,2022-07-18,Academic Workload,,Yes,60
+EXIT_02155,EMP_06836,2022-08-14,Better Compensation,Career Growth,Yes,60
+EXIT_02156,EMP_06842,2025-10-24,Contract End,,Yes,30
+EXIT_02157,EMP_06848,2025-12-24,Career Growth,,No,30
+EXIT_02158,EMP_06849,2025-12-12,Work-Life Balance,,Yes,90
+EXIT_02159,EMP_06850,2025-06-03,Better Compensation,,Yes,45
+EXIT_02160,EMP_06851,2022-08-08,Better Compensation,,Yes,15
+EXIT_02161,EMP_06854,2024-01-12,Manager Issues,,No,30
+EXIT_02162,EMP_06856,2023-03-09,Retirement,Work-Life Balance,No,30
+EXIT_02163,EMP_06859,2025-03-01,Higher Studies,,Yes,60
+EXIT_02164,EMP_06863,2025-10-18,Academic Workload,Relocation,Yes,30
+EXIT_02165,EMP_06865,2025-10-11,Relocation,,Yes,30
+EXIT_02166,EMP_06871,2023-06-05,Retirement,Better Compensation,No,30
+EXIT_02167,EMP_06873,2024-08-03,Academic Workload,Contract End,Yes,30
+EXIT_02168,EMP_06875,2025-09-07,Higher Studies,Academic Workload,Yes,30
+EXIT_02169,EMP_06876,2024-06-05,Contract End,Relocation,No,30
+EXIT_02170,EMP_06879,2024-07-24,Career Growth,Higher Studies,Yes,60
+EXIT_02171,EMP_06882,2021-09-18,Relocation,,No,30
+EXIT_02172,EMP_06885,2025-05-16,Retirement,,Yes,30
+EXIT_02173,EMP_06886,2021-01-24,Career Growth,Work-Life Balance,Yes,90
+EXIT_02174,EMP_06889,2022-07-19,Manager Issues,,Yes,90
+EXIT_02175,EMP_06892,2025-06-22,Better Compensation,Personal Reasons,Yes,30
+EXIT_02176,EMP_06893,2021-08-01,Relocation,,Yes,30
+EXIT_02177,EMP_06898,2025-12-28,Manager Issues,,No,30
+EXIT_02178,EMP_06900,2025-06-11,Manager Issues,Higher Studies,No,30
+EXIT_02179,EMP_06905,2023-01-01,Better Compensation,Career Growth,Yes,45
+EXIT_02180,EMP_06908,2023-04-03,Better Compensation,Work-Life Balance,Yes,60
+EXIT_02181,EMP_06917,2022-12-05,Manager Issues,Relocation,No,30
+EXIT_02182,EMP_06921,2023-08-03,Better Compensation,Manager Issues,Yes,60
+EXIT_02183,EMP_06922,2021-08-12,Relocation,Work-Life Balance,No,60
+EXIT_02184,EMP_06923,2021-12-12,Contract End,,No,90
+EXIT_02185,EMP_06924,2023-04-06,Relocation,Better Compensation,Yes,15
+EXIT_02186,EMP_06925,2024-03-09,Manager Issues,,No,30
+EXIT_02187,EMP_06932,2025-07-06,Career Growth,Personal Reasons,Yes,45
+EXIT_02188,EMP_06934,2025-12-17,Contract End,Higher Studies,Yes,45
+EXIT_02189,EMP_06936,2024-10-07,Retirement,Career Growth,Yes,90
+EXIT_02190,EMP_06939,2021-02-23,Academic Workload,,Yes,30
+EXIT_02191,EMP_06942,2025-08-11,Retirement,,No,60
+EXIT_02192,EMP_06943,2023-04-16,Academic Workload,Better Compensation,Yes,30
+EXIT_02193,EMP_06944,2021-06-01,Work-Life Balance,Retirement,Yes,45
+EXIT_02194,EMP_06945,2025-01-27,Relocation,,No,30
+EXIT_02195,EMP_06946,2025-12-20,Manager Issues,Contract End,No,60
+EXIT_02196,EMP_06953,2021-12-27,Academic Workload,Higher Studies,Yes,30
+EXIT_02197,EMP_06958,2022-07-23,Contract End,Relocation,Yes,15
+EXIT_02198,EMP_06964,2021-06-12,Manager Issues,,No,90
+EXIT_02199,EMP_06968,2024-08-06,Higher Studies,Better Compensation,Yes,30
+EXIT_02200,EMP_06969,2024-08-18,Academic Workload,Higher Studies,No,90
+EXIT_02201,EMP_06976,2025-01-24,Work-Life Balance,Manager Issues,Yes,15
+EXIT_02202,EMP_06977,2025-06-30,Higher Studies,Personal Reasons,Yes,30
+EXIT_02203,EMP_06981,2023-01-31,Retirement,,No,45
+EXIT_02204,EMP_06982,2025-07-27,Career Growth,Higher Studies,Yes,30
+EXIT_02205,EMP_06983,2025-06-01,Contract End,,No,60
+EXIT_02206,EMP_06986,2025-07-28,Manager Issues,Contract End,No,15
+EXIT_02207,EMP_06990,2024-04-23,Higher Studies,Career Growth,Yes,30
+EXIT_02208,EMP_06991,2022-08-03,Academic Workload,,No,30
+EXIT_02209,EMP_06998,2024-10-31,Manager Issues,Career Growth,No,60
+EXIT_02210,EMP_07000,2022-01-22,Relocation,Better Compensation,Yes,60
+EXIT_02211,EMP_07003,2021-12-16,Manager Issues,,Yes,60
+EXIT_02212,EMP_07005,2024-05-01,Career Growth,Relocation,Yes,30
+EXIT_02213,EMP_07009,2023-12-04,Work-Life Balance,Career Growth,No,30
+EXIT_02214,EMP_07012,2022-06-01,Contract End,Relocation,Yes,90
+EXIT_02215,EMP_07022,2024-06-25,Better Compensation,Academic Workload,No,60
+EXIT_02216,EMP_07028,2024-01-09,Manager Issues,Academic Workload,No,60
+EXIT_02217,EMP_07034,2022-12-05,Contract End,,Yes,30
+EXIT_02218,EMP_07035,2022-05-10,Career Growth,Higher Studies,No,45
+EXIT_02219,EMP_07036,2022-08-20,Higher Studies,,Yes,60
+EXIT_02220,EMP_07037,2024-07-16,Contract End,Better Compensation,Yes,90
+EXIT_02221,EMP_07042,2025-07-11,Academic Workload,,No,30
+EXIT_02222,EMP_07049,2025-12-17,Manager Issues,,Yes,60
+EXIT_02223,EMP_07050,2025-06-14,Career Growth,,Yes,30
+EXIT_02224,EMP_07053,2024-07-02,Better Compensation,,No,30
+EXIT_02225,EMP_07055,2023-09-08,Better Compensation,Manager Issues,Yes,30
+EXIT_02226,EMP_07056,2021-08-07,Relocation,Manager Issues,Yes,90
+EXIT_02227,EMP_07058,2024-12-10,Higher Studies,Retirement,No,60
+EXIT_02228,EMP_07060,2023-12-28,Contract End,Academic Workload,Yes,45
+EXIT_02229,EMP_07063,2022-12-15,Academic Workload,Better Compensation,No,30
+EXIT_02230,EMP_07065,2023-06-27,Manager Issues,Academic Workload,Yes,30
+EXIT_02231,EMP_07069,2022-07-02,Contract End,,Yes,30
+EXIT_02232,EMP_07072,2021-06-16,Academic Workload,Higher Studies,No,45
+EXIT_02233,EMP_07075,2024-12-01,Work-Life Balance,Contract End,Yes,45
+EXIT_02234,EMP_07077,2024-04-09,Higher Studies,Career Growth,Yes,45
+EXIT_02235,EMP_07082,2021-10-11,Relocation,,Yes,30
+EXIT_02236,EMP_07087,2024-07-01,Career Growth,Personal Reasons,Yes,15
+EXIT_02237,EMP_07090,2022-08-23,Higher Studies,Personal Reasons,Yes,30
+EXIT_02238,EMP_07091,2024-11-20,Relocation,Better Compensation,No,45
+EXIT_02239,EMP_07097,2023-06-10,Contract End,Better Compensation,Yes,30
+EXIT_02240,EMP_07099,2021-07-17,Higher Studies,Work-Life Balance,No,30
+EXIT_02241,EMP_07106,2025-07-16,Academic Workload,,Yes,30
+EXIT_02242,EMP_07107,2024-01-05,Better Compensation,,Yes,30
+EXIT_02243,EMP_07109,2021-07-10,Better Compensation,Work-Life Balance,Yes,30
+EXIT_02244,EMP_07110,2024-12-27,Career Growth,Relocation,Yes,15
+EXIT_02245,EMP_07116,2025-08-16,Retirement,,No,30
+EXIT_02246,EMP_07119,2024-11-22,Higher Studies,Contract End,No,90
+EXIT_02247,EMP_07123,2025-12-25,Work-Life Balance,Relocation,No,60
+EXIT_02248,EMP_07125,2024-01-21,Work-Life Balance,,No,30
+EXIT_02249,EMP_07127,2024-08-28,Manager Issues,Retirement,No,90
+EXIT_02250,EMP_07138,2023-01-18,Academic Workload,Retirement,No,30
+EXIT_02251,EMP_07141,2021-09-13,Academic Workload,Manager Issues,No,60
+EXIT_02252,EMP_07145,2022-08-07,Relocation,Academic Workload,No,60
+EXIT_02253,EMP_07146,2024-07-22,Academic Workload,,Yes,15
+EXIT_02254,EMP_07152,2025-07-07,Manager Issues,,No,30
+EXIT_02255,EMP_07161,2024-12-19,Better Compensation,,Yes,30
+EXIT_02256,EMP_07169,2023-04-26,Relocation,Better Compensation,Yes,30
+EXIT_02257,EMP_07177,2023-07-26,Better Compensation,Retirement,Yes,30
+EXIT_02258,EMP_07178,2025-01-28,Retirement,Academic Workload,No,30
+EXIT_02259,EMP_07179,2025-01-05,Better Compensation,,Yes,15
+EXIT_02260,EMP_07184,2025-07-14,Manager Issues,,No,15
+EXIT_02261,EMP_07190,2025-04-15,Academic Workload,Contract End,No,30
+EXIT_02262,EMP_07191,2025-07-20,Better Compensation,Manager Issues,Yes,60
+EXIT_02263,EMP_07193,2025-06-12,Manager Issues,,No,60
+EXIT_02264,EMP_07196,2023-09-15,Better Compensation,,Yes,60
+EXIT_02265,EMP_07197,2021-12-28,Retirement,,No,30
+EXIT_02266,EMP_07198,2023-12-03,Retirement,,Yes,30
+EXIT_02267,EMP_07202,2024-01-18,Career Growth,Better Compensation,Yes,30
+EXIT_02268,EMP_07203,2021-07-10,Relocation,Work-Life Balance,Yes,30
+EXIT_02269,EMP_07206,2021-03-06,Manager Issues,,Yes,15
+EXIT_02270,EMP_07210,2024-07-27,Career Growth,,Yes,45
+EXIT_02271,EMP_07214,2025-06-10,Career Growth,Personal Reasons,Yes,60
+EXIT_02272,EMP_07218,2025-03-08,Academic Workload,Work-Life Balance,No,30
+EXIT_02273,EMP_07219,2024-07-09,Work-Life Balance,Academic Workload,No,15
+EXIT_02274,EMP_07230,2025-02-24,Academic Workload,,No,30
+EXIT_02275,EMP_07232,2023-06-21,Work-Life Balance,,Yes,30
+EXIT_02276,EMP_07234,2025-10-07,Career Growth,Relocation,Yes,60
+EXIT_02277,EMP_07235,2024-11-30,Contract End,,No,30
+EXIT_02278,EMP_07239,2024-09-07,Better Compensation,Relocation,No,30
+EXIT_02279,EMP_07241,2023-01-25,Contract End,Retirement,No,15
+EXIT_02280,EMP_07243,2025-10-23,Contract End,,No,15
+EXIT_02281,EMP_07248,2022-07-17,Work-Life Balance,,No,15
+EXIT_02282,EMP_07254,2022-08-15,Relocation,,Yes,60
+EXIT_02283,EMP_07258,2023-12-09,Work-Life Balance,,No,30
+EXIT_02284,EMP_07260,2023-12-13,Work-Life Balance,Higher Studies,Yes,45
+EXIT_02285,EMP_07264,2023-01-16,Work-Life Balance,Higher Studies,Yes,60
+EXIT_02286,EMP_07265,2021-07-22,Relocation,Academic Workload,Yes,15
+EXIT_02287,EMP_07268,2025-02-23,Retirement,Manager Issues,Yes,30
+EXIT_02288,EMP_07274,2021-06-06,Work-Life Balance,Contract End,Yes,30
+EXIT_02289,EMP_07278,2025-05-13,Academic Workload,Career Growth,No,60
+EXIT_02290,EMP_07283,2022-02-28,Higher Studies,,Yes,45
+EXIT_02291,EMP_07285,2024-12-10,Higher Studies,Career Growth,Yes,15
+EXIT_02292,EMP_07286,2024-11-07,Retirement,Academic Workload,No,45
+EXIT_02293,EMP_07294,2021-08-20,Work-Life Balance,Better Compensation,Yes,90
+EXIT_02294,EMP_07298,2023-04-11,Contract End,,Yes,30
+EXIT_02295,EMP_07300,2025-07-18,Higher Studies,Better Compensation,Yes,90
+EXIT_02296,EMP_07307,2021-07-05,Contract End,Higher Studies,Yes,45
+EXIT_02297,EMP_07313,2025-02-10,Manager Issues,Contract End,No,60
+EXIT_02298,EMP_07321,2024-08-10,Relocation,,No,30
+EXIT_02299,EMP_07325,2025-06-01,Manager Issues,,No,30
+EXIT_02300,EMP_07330,2024-10-22,Better Compensation,Higher Studies,Yes,90
+EXIT_02301,EMP_07334,2023-03-20,Better Compensation,Retirement,Yes,15
+EXIT_02302,EMP_07336,2023-05-13,Contract End,,Yes,90
+EXIT_02303,EMP_07337,2024-01-05,Higher Studies,Contract End,Yes,30
+EXIT_02304,EMP_07343,2025-09-16,Better Compensation,Contract End,Yes,30
+EXIT_02305,EMP_07363,2024-01-15,Career Growth,Contract End,Yes,45
+EXIT_02306,EMP_07366,2023-05-27,Better Compensation,Higher Studies,No,30
+EXIT_02307,EMP_07368,2021-06-23,Better Compensation,Manager Issues,Yes,30
+EXIT_02308,EMP_07369,2024-10-21,Career Growth,,No,30
+EXIT_02309,EMP_07370,2025-08-02,Better Compensation,,No,45
+EXIT_02310,EMP_07372,2022-01-30,Contract End,,Yes,45
+EXIT_02311,EMP_07374,2025-08-18,Academic Workload,Higher Studies,No,15
+EXIT_02312,EMP_07377,2025-01-25,Contract End,Retirement,Yes,30
+EXIT_02313,EMP_07383,2024-08-13,Academic Workload,Better Compensation,No,90
+EXIT_02314,EMP_07385,2024-08-23,Academic Workload,Relocation,No,45
+EXIT_02315,EMP_07387,2023-02-03,Retirement,Work-Life Balance,No,90
+EXIT_02316,EMP_07391,2022-03-24,Contract End,Better Compensation,No,90
+EXIT_02317,EMP_07394,2023-01-01,Academic Workload,Work-Life Balance,No,60
+EXIT_02318,EMP_07395,2021-07-18,Work-Life Balance,Manager Issues,Yes,30
+EXIT_02319,EMP_07396,2023-08-13,Better Compensation,,Yes,45
+EXIT_02320,EMP_07399,2025-12-13,Better Compensation,Academic Workload,No,30
+EXIT_02321,EMP_07404,2022-11-23,Work-Life Balance,Relocation,Yes,30
+EXIT_02322,EMP_07405,2022-01-17,Manager Issues,Contract End,No,60
+EXIT_02323,EMP_07407,2022-05-11,Better Compensation,,Yes,60
+EXIT_02324,EMP_07413,2025-12-12,Higher Studies,,Yes,30
+EXIT_02325,EMP_07416,2025-08-11,Better Compensation,Manager Issues,No,30
+EXIT_02326,EMP_07419,2024-04-20,Retirement,Personal Reasons,No,45
+EXIT_02327,EMP_07424,2025-12-01,Manager Issues,Personal Reasons,No,45
+EXIT_02328,EMP_07427,2025-01-07,Contract End,Career Growth,No,30
+EXIT_02329,EMP_07433,2023-07-23,Academic Workload,,Yes,45
+EXIT_02330,EMP_07438,2024-07-15,Academic Workload,Manager Issues,No,30
+EXIT_02331,EMP_07441,2025-01-05,Manager Issues,Career Growth,No,45
+EXIT_02332,EMP_07442,2022-06-27,Higher Studies,Contract End,No,60
+EXIT_02333,EMP_07444,2023-08-26,Work-Life Balance,Career Growth,No,30
+EXIT_02334,EMP_07446,2024-03-03,Better Compensation,,Yes,90
+EXIT_02335,EMP_07449,2022-01-11,Work-Life Balance,Better Compensation,Yes,30
+EXIT_02336,EMP_07451,2023-06-01,Retirement,Manager Issues,Yes,90
+EXIT_02337,EMP_07457,2024-07-02,Work-Life Balance,Academic Workload,Yes,30
+EXIT_02338,EMP_07458,2024-08-04,Better Compensation,Manager Issues,Yes,15
+EXIT_02339,EMP_07461,2024-06-01,Manager Issues,,No,30
+EXIT_02340,EMP_07463,2025-06-16,Contract End,Relocation,No,30
+EXIT_02341,EMP_07465,2025-10-05,Career Growth,Relocation,No,30
+EXIT_02342,EMP_07469,2023-01-17,Academic Workload,Better Compensation,No,45
+EXIT_02343,EMP_07474,2023-07-15,Contract End,Higher Studies,Yes,60
+EXIT_02344,EMP_07476,2023-12-06,Higher Studies,Contract End,No,90
+EXIT_02345,EMP_07477,2023-06-13,Career Growth,Retirement,Yes,60
+EXIT_02346,EMP_07481,2024-07-11,Work-Life Balance,,Yes,60
+EXIT_02347,EMP_07482,2023-01-28,Retirement,,Yes,60
+EXIT_02348,EMP_07492,2025-12-02,Better Compensation,Manager Issues,Yes,30
+EXIT_02349,EMP_07494,2025-06-11,Higher Studies,,Yes,45
+EXIT_02350,EMP_07495,2025-07-05,Career Growth,,Yes,30
+EXIT_02351,EMP_07496,2025-11-25,Contract End,Retirement,Yes,45
+EXIT_02352,EMP_07497,2024-01-28,Manager Issues,Better Compensation,No,30
+EXIT_02353,EMP_07501,2021-01-24,Work-Life Balance,,Yes,30
+EXIT_02354,EMP_07505,2021-03-03,Better Compensation,Career Growth,No,30
+EXIT_02355,EMP_07510,2021-07-20,Retirement,Career Growth,No,30
+EXIT_02356,EMP_07522,2025-06-13,Better Compensation,,No,30
+EXIT_02357,EMP_07523,2025-07-07,Work-Life Balance,Higher Studies,No,90
+EXIT_02358,EMP_07524,2024-02-05,Higher Studies,Contract End,Yes,30
+EXIT_02359,EMP_07532,2024-12-04,Work-Life Balance,Manager Issues,Yes,15
+EXIT_02360,EMP_07536,2022-06-25,Better Compensation,Retirement,Yes,30
+EXIT_02361,EMP_07537,2022-06-19,Academic Workload,Retirement,No,60
+EXIT_02362,EMP_07544,2023-01-08,Work-Life Balance,Contract End,Yes,15
+EXIT_02363,EMP_07545,2024-07-22,Work-Life Balance,Career Growth,Yes,30
+EXIT_02364,EMP_07546,2025-07-19,Manager Issues,,Yes,30
+EXIT_02365,EMP_07547,2025-08-21,Manager Issues,Relocation,No,15
+EXIT_02366,EMP_07550,2021-09-14,Better Compensation,Higher Studies,No,60
+EXIT_02367,EMP_07551,2021-06-17,Career Growth,,No,30
+EXIT_02368,EMP_07554,2023-05-25,Retirement,Academic Workload,Yes,45
+EXIT_02369,EMP_07555,2024-07-02,Better Compensation,Higher Studies,Yes,15
+EXIT_02370,EMP_07557,2021-02-25,Relocation,Career Growth,No,60
+EXIT_02371,EMP_07558,2025-12-24,Work-Life Balance,Contract End,Yes,45
+EXIT_02372,EMP_07561,2021-07-18,Academic Workload,Retirement,No,45
+EXIT_02373,EMP_07567,2023-12-02,Higher Studies,Work-Life Balance,Yes,30
+EXIT_02374,EMP_07571,2023-07-26,Contract End,Retirement,Yes,30
+EXIT_02375,EMP_07572,2024-09-02,Manager Issues,Contract End,No,45
+EXIT_02376,EMP_07577,2023-01-22,Manager Issues,Contract End,No,30
+EXIT_02377,EMP_07578,2025-08-07,Manager Issues,Contract End,No,30
+EXIT_02378,EMP_07579,2024-08-16,Academic Workload,Personal Reasons,No,60
+EXIT_02379,EMP_07582,2021-12-13,Academic Workload,Contract End,No,60
+EXIT_02380,EMP_07589,2024-07-06,Relocation,,No,45
+EXIT_02381,EMP_07594,2025-08-02,Contract End,Career Growth,Yes,90
+EXIT_02382,EMP_07597,2025-12-20,Relocation,Better Compensation,No,90
+EXIT_02383,EMP_07602,2025-03-18,Relocation,Career Growth,Yes,30
+EXIT_02384,EMP_07604,2025-09-27,Retirement,Work-Life Balance,Yes,30
+EXIT_02385,EMP_07608,2025-06-20,Retirement,,Yes,45
+EXIT_02386,EMP_07620,2025-01-19,Contract End,,Yes,45
+EXIT_02387,EMP_07625,2024-10-15,Work-Life Balance,Higher Studies,Yes,30
+EXIT_02388,EMP_07627,2022-10-20,Better Compensation,,Yes,60
+EXIT_02389,EMP_07628,2025-11-04,Manager Issues,Personal Reasons,No,45
+EXIT_02390,EMP_07633,2023-01-20,Better Compensation,Relocation,Yes,60
+EXIT_02391,EMP_07635,2025-04-07,Relocation,Work-Life Balance,Yes,30
+EXIT_02392,EMP_07637,2022-01-25,Better Compensation,Contract End,No,30
+EXIT_02393,EMP_07638,2025-08-03,Retirement,Career Growth,No,60
+EXIT_02394,EMP_07639,2025-06-24,Work-Life Balance,,Yes,45
+EXIT_02395,EMP_07641,2024-06-19,Better Compensation,Contract End,Yes,45
+EXIT_02396,EMP_07645,2024-12-07,Career Growth,,No,90
+EXIT_02397,EMP_07647,2022-06-03,Better Compensation,Work-Life Balance,Yes,90
+EXIT_02398,EMP_07648,2024-09-27,Higher Studies,Academic Workload,No,45
+EXIT_02399,EMP_07650,2025-09-28,Higher Studies,,Yes,60
+EXIT_02400,EMP_07654,2022-07-14,Contract End,,Yes,60
+EXIT_02401,EMP_07655,2023-01-16,Relocation,,Yes,30
+EXIT_02402,EMP_07660,2021-06-04,Manager Issues,Better Compensation,Yes,30
+EXIT_02403,EMP_07662,2021-06-11,Academic Workload,Manager Issues,No,30
+EXIT_02404,EMP_07664,2023-08-16,Better Compensation,Retirement,Yes,30
+EXIT_02405,EMP_07665,2023-12-21,Academic Workload,,Yes,30
+EXIT_02406,EMP_07667,2022-04-08,Work-Life Balance,,Yes,30
+EXIT_02407,EMP_07669,2025-01-21,Relocation,Better Compensation,Yes,30
+EXIT_02408,EMP_07670,2021-08-23,Better Compensation,Career Growth,Yes,30
+EXIT_02409,EMP_07671,2024-08-23,Relocation,Career Growth,Yes,60
+EXIT_02410,EMP_07672,2025-12-14,Relocation,,Yes,30
+EXIT_02411,EMP_07681,2021-12-14,Work-Life Balance,,No,30
+EXIT_02412,EMP_07682,2023-08-21,Relocation,,Yes,30
+EXIT_02413,EMP_07685,2023-06-01,Higher Studies,,No,90
+EXIT_02414,EMP_07686,2023-07-17,Academic Workload,Retirement,No,30
+EXIT_02415,EMP_07688,2023-08-02,Manager Issues,Relocation,No,60
+EXIT_02416,EMP_07694,2025-09-09,Relocation,,Yes,30
+EXIT_02417,EMP_07695,2023-12-14,Better Compensation,,No,30
+EXIT_02418,EMP_07698,2022-07-13,Career Growth,Higher Studies,Yes,60
+EXIT_02419,EMP_07705,2022-06-11,Academic Workload,,No,90
+EXIT_02420,EMP_07707,2022-03-20,Academic Workload,,Yes,15
+EXIT_02421,EMP_07709,2024-01-09,Manager Issues,Retirement,No,30
+EXIT_02422,EMP_07712,2024-06-19,Better Compensation,Manager Issues,No,45
+EXIT_02423,EMP_07715,2022-08-17,Better Compensation,Retirement,No,45
+EXIT_02424,EMP_07716,2021-07-16,Contract End,Career Growth,Yes,30
+EXIT_02425,EMP_07721,2024-06-11,Manager Issues,Retirement,No,90
+EXIT_02426,EMP_07723,2024-12-08,Relocation,Work-Life Balance,Yes,45
+EXIT_02427,EMP_07724,2022-05-25,Relocation,Academic Workload,Yes,15
+EXIT_02428,EMP_07729,2024-08-10,Academic Workload,Better Compensation,Yes,90
+EXIT_02429,EMP_07733,2025-12-17,Manager Issues,Higher Studies,No,60
+EXIT_02430,EMP_07734,2024-06-15,Contract End,Manager Issues,Yes,60
+EXIT_02431,EMP_07735,2024-06-27,Relocation,Career Growth,No,60
+EXIT_02432,EMP_07737,2024-06-21,Academic Workload,,No,30
+EXIT_02433,EMP_07738,2023-08-03,Work-Life Balance,Better Compensation,Yes,30
+EXIT_02434,EMP_07741,2025-01-08,Relocation,Work-Life Balance,Yes,60
+EXIT_02435,EMP_07745,2022-12-28,Retirement,,Yes,30
+EXIT_02436,EMP_07747,2025-08-15,Contract End,,Yes,45
+EXIT_02437,EMP_07748,2023-08-05,Contract End,,Yes,60
+EXIT_02438,EMP_07750,2023-12-13,Better Compensation,,Yes,30
+EXIT_02439,EMP_07756,2024-04-27,Retirement,Relocation,Yes,45
+EXIT_02440,EMP_07757,2021-07-01,Retirement,Contract End,Yes,30
+EXIT_02441,EMP_07759,2025-12-17,Better Compensation,,No,45
+EXIT_02442,EMP_07762,2024-12-07,Manager Issues,,Yes,30
+EXIT_02443,EMP_07763,2021-05-26,Academic Workload,,No,45
+EXIT_02444,EMP_07764,2024-06-11,Relocation,Personal Reasons,No,30
+EXIT_02445,EMP_07768,2021-06-15,Work-Life Balance,Personal Reasons,Yes,45
+EXIT_02446,EMP_07773,2023-10-11,Contract End,,Yes,15
+EXIT_02447,EMP_07774,2023-10-25,Career Growth,,No,15
+EXIT_02448,EMP_07775,2025-09-22,Better Compensation,,Yes,30
+EXIT_02449,EMP_07776,2021-08-11,Career Growth,,Yes,90
+EXIT_02450,EMP_07778,2023-07-06,Retirement,Relocation,Yes,30
+EXIT_02451,EMP_07780,2022-12-26,Retirement,Higher Studies,No,30
+EXIT_02452,EMP_07781,2023-06-15,Contract End,Higher Studies,Yes,30
+EXIT_02453,EMP_07784,2022-06-20,Manager Issues,Personal Reasons,No,60
+EXIT_02454,EMP_07786,2022-08-06,Work-Life Balance,Career Growth,Yes,45
+EXIT_02455,EMP_07795,2025-04-10,Relocation,Work-Life Balance,Yes,90
+EXIT_02456,EMP_07796,2024-07-15,Manager Issues,,No,45
+EXIT_02457,EMP_07797,2021-05-20,Career Growth,Higher Studies,Yes,60
+EXIT_02458,EMP_07800,2025-12-16,Higher Studies,,No,45
+EXIT_02459,EMP_07809,2025-12-11,Academic Workload,Relocation,No,30
+EXIT_02460,EMP_07811,2021-09-05,Better Compensation,Higher Studies,No,90
+EXIT_02461,EMP_07817,2025-06-28,Contract End,Better Compensation,Yes,45
+EXIT_02462,EMP_07819,2024-03-11,Better Compensation,Manager Issues,No,30
+EXIT_02463,EMP_07824,2024-06-07,Retirement,Contract End,Yes,90
+EXIT_02464,EMP_07829,2025-01-01,Manager Issues,Academic Workload,No,60
+EXIT_02465,EMP_07830,2024-11-20,Retirement,,Yes,45
+EXIT_02466,EMP_07840,2023-01-08,Higher Studies,Personal Reasons,No,30
+EXIT_02467,EMP_07849,2022-01-18,Higher Studies,Relocation,Yes,30
+EXIT_02468,EMP_07850,2023-12-13,Manager Issues,Personal Reasons,No,30
+EXIT_02469,EMP_07853,2024-09-26,Academic Workload,,No,30
+EXIT_02470,EMP_07855,2025-08-09,Manager Issues,Contract End,No,45
+EXIT_02471,EMP_07856,2025-12-10,Academic Workload,,No,30
+EXIT_02472,EMP_07858,2025-07-18,Better Compensation,Higher Studies,Yes,60
+EXIT_02473,EMP_07861,2024-07-21,Manager Issues,,No,30
+EXIT_02474,EMP_07864,2025-08-04,Retirement,Contract End,Yes,30
+EXIT_02475,EMP_07865,2025-12-23,Manager Issues,Contract End,No,30
+EXIT_02476,EMP_07866,2025-08-25,Better Compensation,,No,15
+EXIT_02477,EMP_07868,2025-07-12,Academic Workload,Personal Reasons,No,30
+EXIT_02478,EMP_07869,2025-12-26,Relocation,Retirement,Yes,30
+EXIT_02479,EMP_07871,2023-10-14,Retirement,Work-Life Balance,No,60
+EXIT_02480,EMP_07874,2023-01-04,Contract End,Better Compensation,Yes,30
+EXIT_02481,EMP_07877,2021-11-11,Better Compensation,Academic Workload,No,90
+EXIT_02482,EMP_07883,2024-06-18,Contract End,Work-Life Balance,Yes,90
+EXIT_02483,EMP_07884,2022-04-04,Contract End,,No,45
+EXIT_02484,EMP_07887,2022-01-08,Contract End,,No,30
+EXIT_02485,EMP_07891,2023-08-23,Academic Workload,,No,60
+EXIT_02486,EMP_07893,2024-11-23,Manager Issues,Personal Reasons,No,45
+EXIT_02487,EMP_07920,2024-06-20,Higher Studies,Retirement,Yes,30
+EXIT_02488,EMP_07922,2025-06-18,Retirement,Academic Workload,Yes,90
+EXIT_02489,EMP_07924,2025-06-30,Manager Issues,Better Compensation,Yes,30
+EXIT_02490,EMP_07930,2021-06-16,Manager Issues,Personal Reasons,Yes,30
+EXIT_02491,EMP_07931,2025-05-17,Retirement,,Yes,30
+EXIT_02492,EMP_07941,2022-07-16,Better Compensation,Personal Reasons,Yes,30
+EXIT_02493,EMP_07946,2025-09-06,Manager Issues,Work-Life Balance,No,30
+EXIT_02494,EMP_07947,2022-12-07,Manager Issues,,No,30
+EXIT_02495,EMP_07949,2024-08-28,Work-Life Balance,,Yes,45
+EXIT_02496,EMP_07955,2022-08-28,Better Compensation,,No,90
+EXIT_02497,EMP_07956,2024-12-19,Relocation,Retirement,Yes,30
+EXIT_02498,EMP_07957,2021-08-18,Better Compensation,Higher Studies,No,90
+EXIT_02499,EMP_07958,2025-12-13,Academic Workload,,No,60
+EXIT_02500,EMP_07959,2025-12-11,Contract End,,Yes,45
+EXIT_02501,EMP_07965,2021-08-12,Relocation,Contract End,Yes,30
+EXIT_02502,EMP_07968,2025-04-05,Better Compensation,Higher Studies,No,30
+EXIT_02503,EMP_07969,2025-05-28,Retirement,Higher Studies,No,60
+EXIT_02504,EMP_07972,2023-12-21,Academic Workload,Work-Life Balance,No,30
+EXIT_02505,EMP_07974,2023-07-10,Retirement,Higher Studies,Yes,30
+EXIT_02506,EMP_07980,2023-08-26,Work-Life Balance,,Yes,60
+EXIT_02507,EMP_07982,2023-01-07,Retirement,,Yes,15
+EXIT_02508,EMP_07985,2024-01-10,Academic Workload,,No,60
+EXIT_02509,EMP_07999,2024-04-11,Higher Studies,Work-Life Balance,Yes,90
+EXIT_02510,EMP_08000,2022-08-20,Manager Issues,,Yes,60
+EXIT_02511,EMP_08005,2025-12-03,Career Growth,,Yes,60
+EXIT_02512,EMP_08007,2024-08-11,Contract End,Work-Life Balance,Yes,30
+EXIT_02513,EMP_08008,2025-04-12,Manager Issues,Higher Studies,No,15
+EXIT_02514,EMP_08014,2025-01-04,Retirement,,Yes,60
+EXIT_02515,EMP_08015,2022-10-27,Manager Issues,Relocation,No,60
+EXIT_02516,EMP_08016,2025-01-07,Work-Life Balance,Personal Reasons,Yes,90
+EXIT_02517,EMP_08017,2024-01-22,Academic Workload,Personal Reasons,Yes,90
+EXIT_02518,EMP_08018,2022-12-04,Relocation,,No,30
+EXIT_02519,EMP_08024,2021-06-05,Academic Workload,Work-Life Balance,No,60
+EXIT_02520,EMP_08027,2024-08-23,Better Compensation,,Yes,60
+EXIT_02521,EMP_08028,2021-07-21,Contract End,Academic Workload,Yes,45
+EXIT_02522,EMP_08030,2021-08-10,Academic Workload,,No,30
+EXIT_02523,EMP_08031,2025-02-11,Better Compensation,,No,90
+EXIT_02524,EMP_08037,2023-01-15,Academic Workload,,No,45
+EXIT_02525,EMP_08043,2023-02-21,Retirement,Academic Workload,Yes,30
+EXIT_02526,EMP_08044,2025-01-15,Academic Workload,,No,15
+EXIT_02527,EMP_08048,2022-08-04,Manager Issues,,No,30
+EXIT_02528,EMP_08055,2023-10-21,Higher Studies,,Yes,60
+EXIT_02529,EMP_08056,2023-06-26,Retirement,,Yes,45
+EXIT_02530,EMP_08059,2022-09-10,Retirement,Career Growth,Yes,30
+EXIT_02531,EMP_08060,2022-10-05,Work-Life Balance,Career Growth,Yes,45
+EXIT_02532,EMP_08067,2024-07-10,Work-Life Balance,Manager Issues,Yes,30
+EXIT_02533,EMP_08075,2025-06-11,Better Compensation,Relocation,No,45
+EXIT_02534,EMP_08076,2025-07-17,Higher Studies,Personal Reasons,No,45
+EXIT_02535,EMP_08077,2025-06-14,Contract End,Manager Issues,No,15
+EXIT_02536,EMP_08078,2025-01-10,Manager Issues,,No,45
+EXIT_02537,EMP_08079,2024-06-09,Work-Life Balance,Retirement,Yes,30
+EXIT_02538,EMP_08104,2023-06-15,Higher Studies,Contract End,No,45
+EXIT_02539,EMP_08108,2025-08-12,Career Growth,Better Compensation,Yes,30
+EXIT_02540,EMP_08109,2025-07-03,Academic Workload,,Yes,90
+EXIT_02541,EMP_08113,2021-12-18,Academic Workload,Contract End,No,15
+EXIT_02542,EMP_08114,2025-04-14,Higher Studies,Retirement,Yes,30
+EXIT_02543,EMP_08116,2025-03-28,Work-Life Balance,,Yes,30
+EXIT_02544,EMP_08118,2022-04-10,Career Growth,Retirement,No,30
+EXIT_02545,EMP_08124,2024-03-08,Academic Workload,Contract End,No,90
+EXIT_02546,EMP_08125,2025-07-20,Better Compensation,Retirement,Yes,30
+EXIT_02547,EMP_08129,2021-06-08,Manager Issues,,No,30
+EXIT_02548,EMP_08130,2024-10-08,Retirement,Manager Issues,Yes,30
+EXIT_02549,EMP_08136,2024-08-13,Better Compensation,,Yes,30
+EXIT_02550,EMP_08141,2021-12-25,Academic Workload,Better Compensation,No,30
+EXIT_02551,EMP_08143,2025-06-01,Better Compensation,Academic Workload,Yes,45
+EXIT_02552,EMP_08145,2024-08-25,Retirement,Manager Issues,Yes,15
+EXIT_02553,EMP_08146,2022-01-29,Contract End,Academic Workload,Yes,60
+EXIT_02554,EMP_08148,2024-02-05,Manager Issues,Personal Reasons,No,30
+EXIT_02555,EMP_08150,2025-07-15,Manager Issues,Relocation,Yes,30
+EXIT_02556,EMP_08154,2024-12-12,Career Growth,Manager Issues,No,45
+EXIT_02557,EMP_08155,2024-06-11,Better Compensation,Relocation,Yes,90
+EXIT_02558,EMP_08159,2022-01-08,Career Growth,Better Compensation,Yes,60
+EXIT_02559,EMP_08160,2021-04-18,Academic Workload,Better Compensation,Yes,15
+EXIT_02560,EMP_08161,2021-01-27,Work-Life Balance,Academic Workload,Yes,90
+EXIT_02561,EMP_08162,2025-08-24,Retirement,Better Compensation,Yes,45
+EXIT_02562,EMP_08163,2024-08-27,Academic Workload,,No,30
+EXIT_02563,EMP_08171,2023-12-27,Academic Workload,Career Growth,No,30
+EXIT_02564,EMP_08176,2025-12-27,Better Compensation,Contract End,No,60
+EXIT_02565,EMP_08177,2022-04-04,Academic Workload,,No,30
+EXIT_02566,EMP_08179,2021-08-28,Retirement,Manager Issues,Yes,30
+EXIT_02567,EMP_08188,2025-07-03,Contract End,Personal Reasons,Yes,60
+EXIT_02568,EMP_08189,2023-10-18,Work-Life Balance,Relocation,Yes,45
+EXIT_02569,EMP_08190,2025-11-03,Relocation,Academic Workload,Yes,30
+EXIT_02570,EMP_08191,2025-12-22,Higher Studies,Contract End,Yes,30
+EXIT_02571,EMP_08192,2024-03-18,Contract End,Work-Life Balance,Yes,15
+EXIT_02572,EMP_08194,2023-11-05,Retirement,,Yes,60
+EXIT_02573,EMP_08195,2025-11-27,Retirement,Work-Life Balance,Yes,90
+EXIT_02574,EMP_08197,2025-08-26,Relocation,Contract End,No,90
+EXIT_02575,EMP_08199,2024-09-22,Better Compensation,,Yes,60
+EXIT_02576,EMP_08200,2021-07-15,Higher Studies,,Yes,30
+EXIT_02577,EMP_08201,2024-05-20,Retirement,Better Compensation,Yes,30
+EXIT_02578,EMP_08207,2025-12-26,Better Compensation,Personal Reasons,No,30
+EXIT_02579,EMP_08210,2024-06-12,Contract End,,No,60
+EXIT_02580,EMP_08212,2025-11-16,Better Compensation,Higher Studies,No,90
+EXIT_02581,EMP_08213,2025-01-15,Manager Issues,Retirement,No,60
+EXIT_02582,EMP_08217,2025-10-17,Relocation,Personal Reasons,Yes,15
+EXIT_02583,EMP_08220,2024-12-01,Academic Workload,,No,60
+EXIT_02584,EMP_08221,2024-10-18,Higher Studies,,No,30
+EXIT_02585,EMP_08229,2023-01-02,Manager Issues,Higher Studies,No,45
+EXIT_02586,EMP_08236,2021-09-07,Career Growth,,Yes,45
+EXIT_02587,EMP_08237,2024-12-15,Higher Studies,Manager Issues,Yes,30
+EXIT_02588,EMP_08240,2024-08-07,Contract End,,Yes,30
+EXIT_02589,EMP_08241,2023-03-23,Better Compensation,,Yes,45
+EXIT_02590,EMP_08243,2022-01-31,Manager Issues,,Yes,60
+EXIT_02591,EMP_08252,2025-12-20,Career Growth,Retirement,No,30
+EXIT_02592,EMP_08255,2024-07-13,Work-Life Balance,Personal Reasons,No,60
+EXIT_02593,EMP_08260,2021-12-17,Contract End,Personal Reasons,Yes,45
+EXIT_02594,EMP_08261,2024-02-07,Retirement,Career Growth,Yes,30
+EXIT_02595,EMP_08262,2021-01-13,Relocation,,No,60
+EXIT_02596,EMP_08264,2023-08-27,Manager Issues,Career Growth,Yes,15
+EXIT_02597,EMP_08265,2025-08-08,Better Compensation,,Yes,15
+EXIT_02598,EMP_08267,2025-12-18,Better Compensation,Higher Studies,Yes,30
+EXIT_02599,EMP_08268,2025-01-15,Career Growth,Personal Reasons,No,45
+EXIT_02600,EMP_08272,2025-01-06,Academic Workload,Higher Studies,No,60
+EXIT_02601,EMP_08274,2024-12-17,Career Growth,Higher Studies,Yes,30
+EXIT_02602,EMP_08283,2024-02-19,Academic Workload,,No,30
+EXIT_02603,EMP_08286,2024-07-01,Better Compensation,,Yes,15
+EXIT_02604,EMP_08292,2023-06-03,Work-Life Balance,Higher Studies,Yes,90
+EXIT_02605,EMP_08294,2023-12-18,Academic Workload,Career Growth,No,60
+EXIT_02606,EMP_08300,2024-12-18,Better Compensation,Higher Studies,No,15
+EXIT_02607,EMP_08308,2023-07-06,Academic Workload,Relocation,No,30
+EXIT_02608,EMP_08312,2024-07-10,Contract End,,No,15
+EXIT_02609,EMP_08314,2025-07-07,Better Compensation,Academic Workload,Yes,30
+EXIT_02610,EMP_08316,2023-06-10,Retirement,,Yes,45
+EXIT_02611,EMP_08318,2025-02-15,Relocation,Personal Reasons,Yes,45
+EXIT_02612,EMP_08319,2024-07-18,Contract End,Personal Reasons,No,45
+EXIT_02613,EMP_08320,2023-08-24,Relocation,Academic Workload,Yes,30
+EXIT_02614,EMP_08323,2023-07-26,Manager Issues,Retirement,No,30
+EXIT_02615,EMP_08324,2025-05-24,Retirement,,No,30
+EXIT_02616,EMP_08325,2022-12-09,Relocation,Manager Issues,Yes,30
+EXIT_02617,EMP_08332,2025-03-16,Retirement,Contract End,Yes,60
+EXIT_02618,EMP_08334,2025-03-22,Relocation,Academic Workload,No,30
+EXIT_02619,EMP_08346,2021-01-11,Career Growth,Better Compensation,Yes,60
+EXIT_02620,EMP_08350,2024-01-07,Manager Issues,,Yes,60
+EXIT_02621,EMP_08354,2023-11-21,Academic Workload,Career Growth,Yes,30
+EXIT_02622,EMP_08355,2024-10-12,Retirement,Personal Reasons,Yes,45
+EXIT_02623,EMP_08359,2021-11-17,Higher Studies,Career Growth,Yes,30
+EXIT_02624,EMP_08365,2024-12-20,Relocation,,No,60
+EXIT_02625,EMP_08372,2024-09-21,Retirement,Better Compensation,Yes,30
+EXIT_02626,EMP_08373,2021-03-01,Work-Life Balance,,Yes,30
+EXIT_02627,EMP_08378,2021-09-01,Academic Workload,,No,30
+EXIT_02628,EMP_08380,2023-04-25,Contract End,Retirement,No,45
+EXIT_02629,EMP_08381,2025-04-24,Manager Issues,,No,15
+EXIT_02630,EMP_08384,2023-05-28,Academic Workload,Better Compensation,No,60
+EXIT_02631,EMP_08386,2024-07-17,Manager Issues,Higher Studies,No,30
+EXIT_02632,EMP_08392,2022-01-07,Career Growth,Better Compensation,Yes,45
+EXIT_02633,EMP_08397,2023-06-02,Career Growth,Better Compensation,Yes,30
+EXIT_02634,EMP_08399,2021-08-23,Academic Workload,Higher Studies,No,15
+EXIT_02635,EMP_08402,2022-01-27,Contract End,Relocation,Yes,30
+EXIT_02636,EMP_08403,2021-06-01,Retirement,Academic Workload,Yes,30
+EXIT_02637,EMP_08406,2025-07-13,Relocation,Better Compensation,Yes,15
+EXIT_02638,EMP_08407,2025-12-04,Better Compensation,,Yes,45
+EXIT_02639,EMP_08409,2024-06-14,Contract End,,No,30
+EXIT_02640,EMP_08414,2023-11-22,Contract End,,Yes,30
+EXIT_02641,EMP_08415,2025-03-07,Retirement,,Yes,30
+EXIT_02642,EMP_08418,2024-06-21,Relocation,Contract End,No,90
+EXIT_02643,EMP_08419,2022-06-04,Work-Life Balance,,No,30
+EXIT_02644,EMP_08420,2025-07-22,Higher Studies,Work-Life Balance,Yes,30
+EXIT_02645,EMP_08424,2025-09-26,Relocation,Academic Workload,Yes,90
+EXIT_02646,EMP_08426,2024-12-15,Career Growth,Retirement,Yes,30
+EXIT_02647,EMP_08431,2022-11-07,Better Compensation,Contract End,Yes,60
+EXIT_02648,EMP_08448,2024-10-07,Relocation,Career Growth,Yes,15
+EXIT_02649,EMP_08452,2024-12-24,Contract End,Career Growth,Yes,30
+EXIT_02650,EMP_08456,2024-08-23,Manager Issues,Academic Workload,No,30
+EXIT_02651,EMP_08460,2022-11-13,Academic Workload,Work-Life Balance,No,45
+EXIT_02652,EMP_08462,2023-08-21,Better Compensation,Academic Workload,No,60
+EXIT_02653,EMP_08468,2025-01-19,Better Compensation,Manager Issues,Yes,30
+EXIT_02654,EMP_08472,2023-07-14,Work-Life Balance,,No,30
+EXIT_02655,EMP_08474,2025-11-13,Manager Issues,Career Growth,No,30
+EXIT_02656,EMP_08475,2025-12-15,Relocation,,No,15
+EXIT_02657,EMP_08478,2025-05-23,Retirement,Work-Life Balance,Yes,45
+EXIT_02658,EMP_08481,2022-10-10,Higher Studies,Contract End,Yes,60
+EXIT_02659,EMP_08482,2021-06-02,Contract End,Manager Issues,Yes,30
+EXIT_02660,EMP_08486,2025-12-05,Contract End,Work-Life Balance,No,60
+EXIT_02661,EMP_08487,2025-05-20,Academic Workload,Relocation,No,90
+EXIT_02662,EMP_08489,2025-06-25,Work-Life Balance,Contract End,Yes,60
+EXIT_02663,EMP_08490,2022-06-23,Contract End,Academic Workload,Yes,30
+EXIT_02664,EMP_08495,2025-07-26,Better Compensation,Personal Reasons,Yes,45
+EXIT_02665,EMP_08501,2025-10-06,Academic Workload,,Yes,15
+EXIT_02666,EMP_08504,2022-06-14,Contract End,Relocation,No,45
+EXIT_02667,EMP_08506,2025-06-08,Better Compensation,Higher Studies,Yes,30
+EXIT_02668,EMP_08507,2025-05-23,Retirement,Relocation,Yes,30
+EXIT_02669,EMP_08510,2025-03-03,Retirement,Contract End,Yes,90
+EXIT_02670,EMP_08512,2023-08-22,Academic Workload,,No,30
+EXIT_02671,EMP_08513,2022-07-04,Career Growth,,Yes,60
+EXIT_02672,EMP_08524,2025-11-06,Retirement,Career Growth,Yes,30
+EXIT_02673,EMP_08530,2025-08-08,Retirement,Relocation,Yes,45
+EXIT_02674,EMP_08534,2022-06-14,Contract End,,No,15
+EXIT_02675,EMP_08536,2023-02-10,Work-Life Balance,,Yes,90
+EXIT_02676,EMP_08537,2023-07-16,Better Compensation,Career Growth,Yes,60
+EXIT_02677,EMP_08538,2024-06-11,Contract End,Work-Life Balance,Yes,60
+EXIT_02678,EMP_08540,2025-02-28,Work-Life Balance,Higher Studies,No,30
+EXIT_02679,EMP_08541,2025-07-10,Better Compensation,Academic Workload,Yes,30
+EXIT_02680,EMP_08544,2023-07-04,Career Growth,,No,60
+EXIT_02681,EMP_08545,2023-06-17,Higher Studies,Personal Reasons,Yes,45
+EXIT_02682,EMP_08549,2024-07-24,Better Compensation,Academic Workload,Yes,90
+EXIT_02683,EMP_08552,2024-05-09,Career Growth,Relocation,No,30
+EXIT_02684,EMP_08554,2025-09-22,Better Compensation,,Yes,60
+EXIT_02685,EMP_08555,2025-06-17,Retirement,Better Compensation,No,45
+EXIT_02686,EMP_08556,2023-01-18,Career Growth,,No,15
+EXIT_02687,EMP_08557,2025-02-26,Work-Life Balance,Manager Issues,No,90
+EXIT_02688,EMP_08558,2023-01-02,Manager Issues,Better Compensation,No,90
+EXIT_02689,EMP_08561,2024-12-01,Retirement,Career Growth,Yes,15
+EXIT_02690,EMP_08564,2025-06-09,Academic Workload,Contract End,No,30
+EXIT_02691,EMP_08566,2025-07-02,Career Growth,Better Compensation,Yes,15
+EXIT_02692,EMP_08567,2025-11-24,Better Compensation,Academic Workload,Yes,30
+EXIT_02693,EMP_08568,2022-02-03,Better Compensation,,Yes,30
+EXIT_02694,EMP_08570,2022-04-15,Manager Issues,,Yes,30
+EXIT_02695,EMP_08571,2021-12-09,Career Growth,Relocation,Yes,30
+EXIT_02696,EMP_08576,2023-11-09,Contract End,Relocation,No,30
+EXIT_02697,EMP_08579,2024-06-16,Contract End,Relocation,Yes,15
+EXIT_02698,EMP_08580,2022-06-04,Better Compensation,Work-Life Balance,No,90
+EXIT_02699,EMP_08583,2022-06-14,Academic Workload,,No,30
+EXIT_02700,EMP_08585,2024-12-11,Contract End,,Yes,30
+EXIT_02701,EMP_08589,2024-09-24,Contract End,Relocation,Yes,60
+EXIT_02702,EMP_08595,2025-03-18,Manager Issues,Personal Reasons,No,45
+EXIT_02703,EMP_08601,2021-06-07,Work-Life Balance,Higher Studies,Yes,30
+EXIT_02704,EMP_08605,2025-01-12,Contract End,,No,45
+EXIT_02705,EMP_08606,2024-07-03,Academic Workload,,No,30
+EXIT_02706,EMP_08609,2025-03-24,Contract End,Personal Reasons,Yes,30
+EXIT_02707,EMP_08610,2024-07-25,Contract End,Retirement,No,60
+EXIT_02708,EMP_08612,2023-06-19,Retirement,,Yes,60
+EXIT_02709,EMP_08614,2025-09-05,Manager Issues,Career Growth,No,30
+EXIT_02710,EMP_08617,2022-12-21,Career Growth,Better Compensation,Yes,15
+EXIT_02711,EMP_08620,2021-04-09,Manager Issues,Retirement,No,90
+EXIT_02712,EMP_08622,2024-10-09,Academic Workload,,No,15
+EXIT_02713,EMP_08623,2021-12-23,Work-Life Balance,Higher Studies,Yes,30
+EXIT_02714,EMP_08624,2023-06-15,Relocation,Personal Reasons,No,30
+EXIT_02715,EMP_08629,2023-03-07,Work-Life Balance,,Yes,30
+EXIT_02716,EMP_08633,2025-08-14,Manager Issues,,No,30
+EXIT_02717,EMP_08634,2023-06-05,Contract End,,No,90
+EXIT_02718,EMP_08635,2023-12-08,Better Compensation,,Yes,30
+EXIT_02719,EMP_08636,2023-08-26,Contract End,Retirement,Yes,30
+EXIT_02720,EMP_08642,2025-01-15,Relocation,,Yes,30
+EXIT_02721,EMP_08645,2025-06-11,Academic Workload,,No,45
+EXIT_02722,EMP_08646,2021-09-06,Higher Studies,,No,30
+EXIT_02723,EMP_08651,2025-07-02,Career Growth,Academic Workload,Yes,45
+EXIT_02724,EMP_08659,2023-03-27,Academic Workload,Retirement,No,30
+EXIT_02725,EMP_08660,2021-02-02,Contract End,Manager Issues,No,45
+EXIT_02726,EMP_08661,2025-06-26,Academic Workload,Work-Life Balance,No,30
+EXIT_02727,EMP_08662,2025-12-04,Academic Workload,Higher Studies,Yes,45
+EXIT_02728,EMP_08668,2024-11-02,Relocation,Better Compensation,Yes,30
+EXIT_02729,EMP_08674,2023-01-11,Higher Studies,,Yes,15
+EXIT_02730,EMP_08675,2021-08-07,Better Compensation,,Yes,30
+EXIT_02731,EMP_08685,2023-05-14,Manager Issues,Retirement,No,30
+EXIT_02732,EMP_08688,2025-11-04,Academic Workload,,Yes,60
+EXIT_02733,EMP_08695,2025-11-04,Contract End,,Yes,30
+EXIT_02734,EMP_08698,2025-12-16,Better Compensation,,Yes,30
+EXIT_02735,EMP_08699,2021-08-23,Relocation,Retirement,Yes,30
+EXIT_02736,EMP_08712,2021-08-25,Work-Life Balance,,Yes,30
+EXIT_02737,EMP_08714,2025-06-18,Career Growth,Relocation,Yes,60
+EXIT_02738,EMP_08715,2024-01-06,Contract End,Academic Workload,Yes,30
+EXIT_02739,EMP_08718,2025-08-03,Academic Workload,,No,45
+EXIT_02740,EMP_08722,2023-12-10,Career Growth,Retirement,Yes,30
+EXIT_02741,EMP_08725,2024-09-28,Relocation,Retirement,Yes,30
+EXIT_02742,EMP_08727,2025-12-20,Relocation,,Yes,45
+EXIT_02743,EMP_08731,2024-08-18,Manager Issues,Relocation,Yes,30
+EXIT_02744,EMP_08732,2023-07-03,Better Compensation,,No,60
+EXIT_02745,EMP_08735,2025-07-17,Academic Workload,Career Growth,Yes,90
+EXIT_02746,EMP_08745,2022-05-11,Better Compensation,,No,30
+EXIT_02747,EMP_08746,2025-05-21,Relocation,Contract End,Yes,30
+EXIT_02748,EMP_08751,2021-07-13,Better Compensation,,Yes,30
+EXIT_02749,EMP_08752,2025-01-03,Manager Issues,Better Compensation,Yes,30
+EXIT_02750,EMP_08758,2025-07-27,Higher Studies,Manager Issues,No,45
+EXIT_02751,EMP_08761,2021-01-05,Manager Issues,Work-Life Balance,No,60
+EXIT_02752,EMP_08762,2022-03-21,Better Compensation,,No,60
+EXIT_02753,EMP_08763,2025-07-05,Higher Studies,Career Growth,No,30
+EXIT_02754,EMP_08764,2025-02-20,Manager Issues,Retirement,No,15
+EXIT_02755,EMP_08765,2025-08-10,Contract End,Better Compensation,No,60
+EXIT_02756,EMP_08767,2022-07-26,Relocation,Better Compensation,Yes,30
+EXIT_02757,EMP_08768,2023-12-02,Better Compensation,Personal Reasons,Yes,60
+EXIT_02758,EMP_08770,2022-10-11,Manager Issues,,No,60
+EXIT_02759,EMP_08774,2023-05-21,Career Growth,,No,30
+EXIT_02760,EMP_08775,2025-09-07,Career Growth,Contract End,Yes,60
+EXIT_02761,EMP_08784,2021-10-11,Academic Workload,,No,60
+EXIT_02762,EMP_08789,2025-12-21,Manager Issues,Better Compensation,Yes,30
+EXIT_02763,EMP_08792,2023-12-23,Academic Workload,Manager Issues,No,60
+EXIT_02764,EMP_08808,2022-11-02,Retirement,,Yes,30
+EXIT_02765,EMP_08810,2022-12-18,Manager Issues,,No,45
+EXIT_02766,EMP_08812,2022-06-28,Manager Issues,Career Growth,No,45
+EXIT_02767,EMP_08813,2024-08-25,Career Growth,Relocation,No,30
+EXIT_02768,EMP_08819,2024-06-24,Better Compensation,Contract End,No,60
+EXIT_02769,EMP_08823,2023-10-14,Academic Workload,,No,90
+EXIT_02770,EMP_08824,2025-01-18,Better Compensation,Relocation,Yes,45
+EXIT_02771,EMP_08828,2022-05-23,Better Compensation,,No,60
+EXIT_02772,EMP_08832,2025-12-08,Manager Issues,Work-Life Balance,No,30
+EXIT_02773,EMP_08834,2025-07-24,Manager Issues,Higher Studies,No,30
+EXIT_02774,EMP_08836,2023-12-04,Manager Issues,,No,30
+EXIT_02775,EMP_08837,2025-12-07,Academic Workload,Retirement,No,30
+EXIT_02776,EMP_08839,2023-11-21,Retirement,Personal Reasons,Yes,30
+EXIT_02777,EMP_08840,2023-06-25,Relocation,,No,30
+EXIT_02778,EMP_08844,2023-01-10,Contract End,Personal Reasons,Yes,30
+EXIT_02779,EMP_08845,2024-11-24,Retirement,,Yes,45
+EXIT_02780,EMP_08846,2021-06-24,Contract End,,Yes,30
+EXIT_02781,EMP_08847,2024-06-25,Better Compensation,Academic Workload,Yes,30
+EXIT_02782,EMP_08854,2025-02-03,Work-Life Balance,Retirement,Yes,30
+EXIT_02783,EMP_08856,2023-06-10,Career Growth,Work-Life Balance,Yes,30
+EXIT_02784,EMP_08869,2023-07-02,Work-Life Balance,Manager Issues,No,30
+EXIT_02785,EMP_08871,2024-11-23,Academic Workload,,No,15
+EXIT_02786,EMP_08874,2025-01-13,Higher Studies,Academic Workload,Yes,30
+EXIT_02787,EMP_08877,2024-07-26,Better Compensation,,Yes,30
+EXIT_02788,EMP_08879,2023-03-11,Retirement,Personal Reasons,Yes,60
+EXIT_02789,EMP_08881,2023-01-24,Contract End,,No,30
+EXIT_02790,EMP_08883,2025-06-11,Manager Issues,Career Growth,No,30
+EXIT_02791,EMP_08885,2025-10-21,Work-Life Balance,,Yes,15
+EXIT_02792,EMP_08886,2025-10-03,Contract End,Retirement,No,30
+EXIT_02793,EMP_08887,2021-01-27,Better Compensation,Career Growth,Yes,30
+EXIT_02794,EMP_08888,2023-04-11,Contract End,Personal Reasons,Yes,60
+EXIT_02795,EMP_08899,2025-08-26,Manager Issues,Academic Workload,Yes,60
+EXIT_02796,EMP_08900,2025-06-19,Work-Life Balance,Relocation,Yes,30
+EXIT_02797,EMP_08901,2025-07-12,Better Compensation,Personal Reasons,No,60
+EXIT_02799,EMP_08907,2023-10-22,Retirement,,No,30
+EXIT_02800,EMP_08910,2024-12-27,Work-Life Balance,Better Compensation,Yes,45
+EXIT_02801,EMP_08913,2021-07-31,Better Compensation,Relocation,Yes,90
+EXIT_02802,EMP_08915,2021-08-22,Relocation,Manager Issues,Yes,15
+EXIT_02803,EMP_08917,2022-07-12,Manager Issues,Higher Studies,No,60
+EXIT_02804,EMP_08918,2025-11-07,Higher Studies,,Yes,60
+EXIT_02805,EMP_08919,2021-09-04,Better Compensation,Retirement,Yes,60
+EXIT_02806,EMP_08922,2025-12-28,Contract End,Work-Life Balance,Yes,60
+EXIT_02807,EMP_08925,2025-10-27,Retirement,Better Compensation,Yes,60
+EXIT_02808,EMP_08926,2025-08-27,Better Compensation,Academic Workload,Yes,45
+EXIT_02809,EMP_08928,2024-07-28,Higher Studies,Manager Issues,No,30
+EXIT_02810,EMP_08929,2023-06-01,Contract End,Work-Life Balance,Yes,60
+EXIT_02811,EMP_08931,2025-10-11,Academic Workload,Work-Life Balance,Yes,30
+EXIT_02812,EMP_08932,2021-07-22,Academic Workload,,No,45
+EXIT_02813,EMP_08935,2024-06-09,Manager Issues,Retirement,Yes,60
+EXIT_02814,EMP_08936,2025-09-28,Better Compensation,,No,30
+EXIT_02815,EMP_08943,2023-08-12,Relocation,Personal Reasons,No,60
+EXIT_02816,EMP_08944,2023-08-13,Retirement,Work-Life Balance,No,30
+EXIT_02817,EMP_08955,2025-12-16,Academic Workload,Contract End,No,30
+EXIT_02818,EMP_08959,2025-09-04,Career Growth,Better Compensation,No,45
+EXIT_02819,EMP_08963,2025-11-12,Career Growth,Academic Workload,Yes,45
+EXIT_02820,EMP_08964,2024-03-03,Higher Studies,,Yes,90
+EXIT_02821,EMP_08968,2022-08-28,Contract End,,No,15
+EXIT_02822,EMP_08976,2022-08-15,Career Growth,,Yes,30
+EXIT_02823,EMP_08978,2024-08-18,Contract End,Career Growth,Yes,30
+EXIT_02824,EMP_08979,2024-01-13,Work-Life Balance,Manager Issues,Yes,30
+EXIT_02825,EMP_08983,2025-12-26,Manager Issues,Retirement,No,30
+EXIT_02826,EMP_08984,2023-10-22,Relocation,,No,45
+EXIT_02827,EMP_08985,2023-12-09,Career Growth,,Yes,45
+EXIT_02828,EMP_08988,2023-08-07,Career Growth,,Yes,30
+EXIT_02829,EMP_08990,2024-11-22,Better Compensation,,No,45
+EXIT_02830,EMP_08996,2023-02-14,Contract End,Personal Reasons,Yes,60

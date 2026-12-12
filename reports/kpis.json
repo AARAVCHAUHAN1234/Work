@@ -1,0 +1,343 @@
+{
+  "metadata": {
+    "data_source": "Synthetic multi-campus education HR dataset (2021-2025)",
+    "reference_date": "2025-12-31",
+    "denominator_note": "Annual and group attrition rates use average headcount = (opening + closing) / 2."
+  },
+  "headline_kpis": {
+    "total_employees_all_records": 8980,
+    "current_active_headcount": 5255,
+    "total_leavers": 3725,
+    "voluntary_leavers": 2350,
+    "mean_annual_attrition_rate_pct": 13.76,
+    "mean_annual_voluntary_attrition_rate_pct": 8.69,
+    "mean_annual_retention_rate_pct": 86.24,
+    "five_year_period_attrition_rate_pct": 75.94,
+    "five_year_period_voluntary_rate_pct": 47.91,
+    "early_first_year_attrition_rate_pct_2021_2024": 18.66,
+    "avg_tenure_leavers_years": 3.17,
+    "median_tenure_leavers_years": 2.69,
+    "avg_tenure_stayers_years": 5.0,
+    "regretted_attrition_pct": 43.21,
+    "avg_job_satisfaction_leavers": 2.63,
+    "avg_job_satisfaction_stayers": 2.88,
+    "overtime_attrition_rate_pct": 54.61,
+    "no_overtime_attrition_rate_pct": 36.87,
+    "overtime_attrition_gap_pp": 17.73,
+    "avg_compa_ratio_leavers": 0.992,
+    "avg_compa_ratio_stayers": 1.007,
+    "promotion_stagnation_rate_active_pct": 35.74
+  },
+  "annual_attrition_trend": [
+    {
+      "year": 2021,
+      "opening_headcount": 4555,
+      "closing_headcount": 4996,
+      "average_headcount": 4775.5,
+      "leavers": 470,
+      "voluntary_leavers": 287,
+      "attrition_rate_pct": 9.84,
+      "voluntary_attrition_rate_pct": 6.01,
+      "retention_rate_pct": 90.16
+    },
+    {
+      "year": 2022,
+      "opening_headcount": 4996,
+      "closing_headcount": 5415,
+      "average_headcount": 5205.5,
+      "leavers": 499,
+      "voluntary_leavers": 325,
+      "attrition_rate_pct": 9.59,
+      "voluntary_attrition_rate_pct": 6.24,
+      "retention_rate_pct": 90.41
+    },
+    {
+      "year": 2023,
+      "opening_headcount": 5415,
+      "closing_headcount": 5594,
+      "average_headcount": 5504.5,
+      "leavers": 706,
+      "voluntary_leavers": 441,
+      "attrition_rate_pct": 12.83,
+      "voluntary_attrition_rate_pct": 8.01,
+      "retention_rate_pct": 87.17
+    },
+    {
+      "year": 2024,
+      "opening_headcount": 5594,
+      "closing_headcount": 5682,
+      "average_headcount": 5638.0,
+      "leavers": 831,
+      "voluntary_leavers": 545,
+      "attrition_rate_pct": 14.74,
+      "voluntary_attrition_rate_pct": 9.67,
+      "retention_rate_pct": 85.26
+    },
+    {
+      "year": 2025,
+      "opening_headcount": 5682,
+      "closing_headcount": 5255,
+      "average_headcount": 5468.5,
+      "leavers": 1192,
+      "voluntary_leavers": 739,
+      "attrition_rate_pct": 21.8,
+      "voluntary_attrition_rate_pct": 13.51,
+      "retention_rate_pct": 78.2
+    }
+  ],
+  "attrition_by_department": [
+    {
+      "department_name": "Examination Cell",
+      "department_type": "Administrative",
+      "total_records": 471,
+      "active_headcount": 250,
+      "leavers": 221,
+      "avg_headcount": 360.5,
+      "attrition_rate_pct": 61.3
+    },
+    {
+      "department_name": "Sciences",
+      "department_type": "Academic",
+      "total_records": 1229,
+      "active_headcount": 690,
+      "leavers": 539,
+      "avg_headcount": 959.5,
+      "attrition_rate_pct": 56.18
+    },
+    {
+      "department_name": "IT Services",
+      "department_type": "Support",
+      "total_records": 730,
+      "active_headcount": 414,
+      "leavers": 316,
+      "avg_headcount": 572.0,
+      "attrition_rate_pct": 55.24
+    },
+    {
+      "department_name": "Management and Humanities",
+      "department_type": "Academic",
+      "total_records": 1222,
+      "active_headcount": 695,
+      "leavers": 527,
+      "avg_headcount": 958.5,
+      "attrition_rate_pct": 54.98
+    },
+    {
+      "department_name": "Engineering",
+      "department_type": "Academic",
+      "total_records": 1955,
+      "active_headcount": 1121,
+      "leavers": 834,
+      "avg_headcount": 1538.0,
+      "attrition_rate_pct": 54.23
+    },
+    {
+      "department_name": "Library and Research Support",
+      "department_type": "Support",
+      "total_records": 649,
+      "active_headcount": 382,
+      "leavers": 267,
+      "avg_headcount": 515.5,
+      "attrition_rate_pct": 51.79
+    },
+    {
+      "department_name": "Administration",
+      "department_type": "Administrative",
+      "total_records": 817,
+      "active_headcount": 504,
+      "leavers": 313,
+      "avg_headcount": 660.5,
+      "attrition_rate_pct": 47.39
+    },
+    {
+      "department_name": "Finance and Accounts",
+      "department_type": "Administrative",
+      "total_records": 628,
+      "active_headcount": 390,
+      "leavers": 238,
+      "avg_headcount": 509.0,
+      "attrition_rate_pct": 46.76
+    },
+    {
+      "department_name": "Admissions and Student Services",
+      "department_type": "Support",
+      "total_records": 832,
+      "active_headcount": 526,
+      "leavers": 306,
+      "avg_headcount": 679.0,
+      "attrition_rate_pct": 45.07
+    },
+    {
+      "department_name": "Human Resources",
+      "department_type": "Administrative",
+      "total_records": 447,
+      "active_headcount": 283,
+      "leavers": 164,
+      "avg_headcount": 365.0,
+      "attrition_rate_pct": 44.93
+    }
+  ],
+  "attrition_by_job_role": [
+    {
+      "job_role_title": "Professor",
+      "job_family": "Faculty",
+      "job_level": 5,
+      "total_records": 432,
+      "active_headcount": 226,
+      "leavers": 206,
+      "avg_headcount": 329.0,
+      "attrition_rate_pct": 62.61
+    },
+    {
+      "job_role_title": "Teaching Assistant",
+      "job_family": "Faculty",
+      "job_level": 1,
+      "total_records": 617,
+      "active_headcount": 330,
+      "leavers": 287,
+      "avg_headcount": 473.5,
+      "attrition_rate_pct": 60.61
+    },
+    {
+      "job_role_title": "Research Associate",
+      "job_family": "Research",
+      "job_level": 3,
+      "total_records": 379,
+      "active_headcount": 213,
+      "leavers": 166,
+      "avg_headcount": 296.0,
+      "attrition_rate_pct": 56.08
+    },
+    {
+      "job_role_title": "Student Counsellor",
+      "job_family": "Student Support",
+      "job_level": 2,
+      "total_records": 772,
+      "active_headcount": 441,
+      "leavers": 331,
+      "avg_headcount": 606.5,
+      "attrition_rate_pct": 54.58
+    },
+    {
+      "job_role_title": "HR Executive",
+      "job_family": "Administration",
+      "job_level": 2,
+      "total_records": 361,
+      "active_headcount": 209,
+      "leavers": 152,
+      "avg_headcount": 285.0,
+      "attrition_rate_pct": 53.33
+    },
+    {
+      "job_role_title": "Associate Professor",
+      "job_family": "Faculty",
+      "job_level": 4,
+      "total_records": 800,
+      "active_headcount": 467,
+      "leavers": 333,
+      "avg_headcount": 633.5,
+      "attrition_rate_pct": 52.57
+    },
+    {
+      "job_role_title": "Assistant Professor",
+      "job_family": "Faculty",
+      "job_level": 3,
+      "total_records": 1599,
+      "active_headcount": 934,
+      "leavers": 665,
+      "avg_headcount": 1266.5,
+      "attrition_rate_pct": 52.51
+    },
+    {
+      "job_role_title": "Librarian",
+      "job_family": "Student Support",
+      "job_level": 3,
+      "total_records": 600,
+      "active_headcount": 352,
+      "leavers": 248,
+      "avg_headcount": 476.0,
+      "attrition_rate_pct": 52.1
+    },
+    {
+      "job_role_title": "Administrative Officer",
+      "job_family": "Administration",
+      "job_level": 3,
+      "total_records": 1114,
+      "active_headcount": 661,
+      "leavers": 453,
+      "avg_headcount": 887.5,
+      "attrition_rate_pct": 51.04
+    },
+    {
+      "job_role_title": "Lab Technician",
+      "job_family": "Technical",
+      "job_level": 2,
+      "total_records": 1051,
+      "active_headcount": 636,
+      "leavers": 415,
+      "avg_headcount": 843.5,
+      "attrition_rate_pct": 49.2
+    },
+    {
+      "job_role_title": "IT Support Engineer",
+      "job_family": "Technical",
+      "job_level": 2,
+      "total_records": 805,
+      "active_headcount": 501,
+      "leavers": 304,
+      "avg_headcount": 653.0,
+      "attrition_rate_pct": 46.55
+    },
+    {
+      "job_role_title": "Accounts Executive",
+      "job_family": "Administration",
+      "job_level": 2,
+      "total_records": 450,
+      "active_headcount": 285,
+      "leavers": 165,
+      "avg_headcount": 367.5,
+      "attrition_rate_pct": 44.9
+    }
+  ],
+  "baseline_exploratory_model": {
+    "disclaimer": "Exploratory association model on synthetic data only. Must NOT be used for individual-level HR decisions.",
+    "model_type": "LogisticRegression (class_weight='balanced')",
+    "precision_leaver": 0.524,
+    "recall_leaver": 0.552,
+    "roc_auc": 0.642,
+    "top_features": [
+      {
+        "feature": "employment_type_Full-time",
+        "coefficient": -0.636
+      },
+      {
+        "feature": "overtime_flag",
+        "coefficient": 0.3348
+      },
+      {
+        "feature": "job_satisfaction",
+        "coefficient": -0.2188
+      },
+      {
+        "feature": "years_since_last_promotion",
+        "coefficient": 0.1847
+      },
+      {
+        "feature": "employment_type_Part-time",
+        "coefficient": -0.1551
+      },
+      {
+        "feature": "compa_ratio",
+        "coefficient": -0.1497
+      },
+      {
+        "feature": "distance_from_home_km",
+        "coefficient": 0.0867
+      },
+      {
+        "feature": "monthly_income",
+        "coefficient": 0.041
+      }
+    ]
+  }
+}

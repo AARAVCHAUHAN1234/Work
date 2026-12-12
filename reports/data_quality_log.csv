@@ -1,0 +1,19 @@
+issue,rule_applied,rows_affected
+Duplicate employee_id records,Retained first occurrence per employee_id,120
+Orphan department_id or job_role_id in employees,Excluded employee records with non-existent department_id or job_role_id,20
+Inconsistent gender labels/casing/whitespace,Mapped to Male/Female/Non-Binary,150
+Inconsistent campus casing/whitespace,Trimmed and mapped to canonical campus names,70
+Inconsistent attrition_flag (Y/N/Yes/No/1/0),Normalized to integer 0 or 1,755
+Mixed date formats across date columns,Parsed with format='mixed' to ISO YYYY-MM-DD,8980
+Invalid employment_status values,Reconciled to Resigned (if attrition=1) or Active (if attrition=0),13
+Invalid termination_type for leavers,Defaulted invalid leaver termination_type to Resignation,3
+Active employees with non-null termination_date,Cleared termination_date/type and set attrition_flag=0,25
+Negative tenure (termination_date < hire_date),"Adjusted termination_date to min(hire_date + 180d, 2025-12-31)",35
+Leavers missing termination_date,"Imputed termination_date as min(hire_date + 365d, 2025-12-31)",30
+Missing manager_id,Retained record; set manager_id='UNKNOWN' and manager_unknown_flag=1,180
+Zero or negative monthly_income,Imputed using median monthly_income of employee's job_role_id,30
+Unrealistic employee age (<18 or >70),Imputed date_of_birth and age using median valid workforce age,25
+Orphan employee_id in performance_reviews,Excluded review rows without matching cleaned employee_id,74
+Orphan employee_id in engagement_surveys,Excluded survey rows without matching cleaned employee_id,76
+Missing survey item scores,Retained NaN (separate from lowest score 1); added has_missing_scores=1,4845
+Orphan or non-leaver employee_id in exit_interviews,Excluded exit interviews not matching a cleaned leaver,3

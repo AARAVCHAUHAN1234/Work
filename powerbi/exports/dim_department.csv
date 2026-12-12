@@ -1,0 +1,11 @@
+department_id,department_name,department_type
+DEPT_01,Engineering,Academic
+DEPT_02,Sciences,Academic
+DEPT_03,Management and Humanities,Academic
+DEPT_04,Administration,Administrative
+DEPT_05,Admissions and Student Services,Support
+DEPT_06,Finance and Accounts,Administrative
+DEPT_07,IT Services,Support
+DEPT_08,Human Resources,Administrative
+DEPT_09,Library and Research Support,Support
+DEPT_10,Examination Cell,Administrative

@@ -1,0 +1,13 @@
+job_role_id,job_role_title,job_family,job_level,salary_band_min,salary_band_max
+ROLE_01,Professor,Faculty,5,130000,210000
+ROLE_02,Associate Professor,Faculty,4,95000,145000
+ROLE_03,Assistant Professor,Faculty,3,62000,100000
+ROLE_04,Teaching Assistant,Faculty,1,28000,46000
+ROLE_05,Lab Technician,Technical,2,32000,55000
+ROLE_06,Administrative Officer,Administration,3,52000,88000
+ROLE_07,Student Counsellor,Student Support,2,38000,65000
+ROLE_08,Librarian,Student Support,3,48000,80000
+ROLE_09,IT Support Engineer,Technical,2,36000,62000
+ROLE_10,HR Executive,Administration,2,38000,66000
+ROLE_11,Accounts Executive,Administration,2,36000,64000
+ROLE_12,Research Associate,Research,3,55000,92000

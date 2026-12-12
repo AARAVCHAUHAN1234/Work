@@ -1,0 +1,98 @@
+// =============================================================================
+// Power BI DAX Measures — Employee Attrition Analysis (Education Sector)
+// Model: FACT_EMPLOYMENT, FACT_ENGAGEMENT, FACT_PERFORMANCE, DIM_DATE (active
+//        relationship on hire_date; inactive relationship on termination_date)
+// =============================================================================
+
+Current Headcount =
+CALCULATE(
+    COUNTROWS('FACT_EMPLOYMENT'),
+    'FACT_EMPLOYMENT'[attrition_flag] = 0
+)
+
+Total Leavers =
+CALCULATE(
+    COUNTROWS('FACT_EMPLOYMENT'),
+    'FACT_EMPLOYMENT'[attrition_flag] = 1,
+    USERELATIONSHIP('DIM_DATE'[date], 'FACT_EMPLOYMENT'[termination_date])
+)
+
+Voluntary Leavers =
+CALCULATE(
+    [Total Leavers],
+    'FACT_EMPLOYMENT'[termination_type] = "Resignation"
+)
+
+Opening Headcount =
+VAR PeriodStart = MIN('DIM_DATE'[date]) - 1
+RETURN
+CALCULATE(
+    COUNTROWS('FACT_EMPLOYMENT'),
+    REMOVEFILTERS('DIM_DATE'),
+    'FACT_EMPLOYMENT'[hire_date] <= PeriodStart,
+    OR(
+        ISBLANK('FACT_EMPLOYMENT'[termination_date]),
+        'FACT_EMPLOYMENT'[termination_date] > PeriodStart
+    )
+)
+
+Closing Headcount =
+VAR PeriodEnd = MAX('DIM_DATE'[date])
+RETURN
+CALCULATE(
+    COUNTROWS('FACT_EMPLOYMENT'),
+    REMOVEFILTERS('DIM_DATE'),
+    'FACT_EMPLOYMENT'[hire_date] <= PeriodEnd,
+    OR(
+        ISBLANK('FACT_EMPLOYMENT'[termination_date]),
+        'FACT_EMPLOYMENT'[termination_date] > PeriodEnd
+    )
+)
+
+Average Headcount =
+DIVIDE([Opening Headcount] + [Closing Headcount], 2, 0)
+
+Attrition Rate % =
+DIVIDE([Total Leavers], [Average Headcount], 0) * 100
+
+Voluntary Attrition % =
+DIVIDE([Voluntary Leavers], [Average Headcount], 0) * 100
+
+Retention Rate % =
+100 - [Attrition Rate %]
+
+Early Attrition % =
+VAR CohortHires = COUNTROWS('FACT_EMPLOYMENT')
+VAR FirstYearLeavers =
+    CALCULATE(
+        COUNTROWS('FACT_EMPLOYMENT'),
+        'FACT_EMPLOYMENT'[attrition_flag] = 1,
+        'FACT_EMPLOYMENT'[tenure_years] < 1.0
+    )
+RETURN
+DIVIDE(FirstYearLeavers, CohortHires, 0) * 100
+
+Regretted Attrition % =
+VAR ReviewedLeavers =
+    CALCULATE(
+        COUNTROWS('FACT_EMPLOYMENT'),
+        'FACT_EMPLOYMENT'[attrition_flag] = 1,
+        NOT(ISBLANK('FACT_EMPLOYMENT'[latest_performance_rating]))
+    )
+VAR HighPerfLeavers =
+    CALCULATE(
+        COUNTROWS('FACT_EMPLOYMENT'),
+        'FACT_EMPLOYMENT'[attrition_flag] = 1,
+        'FACT_EMPLOYMENT'[latest_performance_rating] >= 4
+    )
+RETURN
+DIVIDE(HighPerfLeavers, ReviewedLeavers, 0) * 100
+
+Average Tenure =
+AVERAGE('FACT_EMPLOYMENT'[tenure_years])
+
+Average Job Satisfaction =
+AVERAGE('FACT_ENGAGEMENT'[job_satisfaction])
+
+Compa-Ratio =
+AVERAGE('FACT_EMPLOYMENT'[compa_ratio])

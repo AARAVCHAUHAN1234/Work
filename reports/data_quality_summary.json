@@ -1,0 +1,18 @@
+{
+  "original_employee_rows": 9120,
+  "cleaned_employee_rows": 8980,
+  "duplicates_removed": 120,
+  "missing_values_detected_raw": 16093,
+  "invalid_values_corrected": 916,
+  "records_retained_employees": 8980,
+  "records_excluded_employees": 140,
+  "exclusion_reasons": {
+    "duplicate_employee_id": 120,
+    "orphan_department_or_job_role_fk": 20
+  },
+  "child_records_excluded": {
+    "orphan_performance_reviews": 74,
+    "orphan_engagement_surveys": 76,
+    "orphan_exit_interviews": 3
+  }
+}
